@@ -2189,3 +2189,31 @@ Validation status snapshot live:
 - Section counts: local_ai=12, automation=9, open_source=12, knowledge=4, founder_ideas=10.
 - /tech/ render check: knowledge=True; founder_ideas=True.
 - Tests: `python tech/test_pipeline.py` and `python tech/validate_publication.py` passed.
+
+## 2026-11-28 - Technology & AI 72h live run
+
+- Tech72h generated_at=2026-11-28T21:01:15.381576+00:00
+- Scope: standalone `tech/`; Tin48h, Invest and World LIVE logic unchanged.
+- Format: AI Frontier Radar 72h.
+- Schedule: once every 3 days; data window: latest 72 hours.
+- Active sources: 63 / 84.
+- Clean web articles: 348.
+- Candidate live: 509; noise bi loai: 26; bai qua han 72h bi loai khoi section chinh: 39.
+- Event candidates: 52; GDELT ran_successfully=True; raw=120; ai_filtered=52; rejected_non_ai=68.
+- Query estimate: 1,491,823,005 bytes; processed: 1,491,823,005 bytes; bytes_status=known; cap: 2,000,000,000 bytes.
+- Published stories: 348; must_read=20; full_link_radar=150.
+- Must Read theo source type: {'independent': 16, 'official': 4}.
+- Must Read theo category: {'model': 1, 'local_ai': 3, 'tool': 11, 'automation': 1, 'opensource': 1, 'business': 1, 'industry': 1, 'mcp': 1}.
+- Frontier Watchlist entities: 26; candidates_from_watchlist=93; GLM-5.2 detected=no.
+- Data coverage: active_url_sources=63; active_api_sources=27; active_rss_sources=63; active_sitemap_sources=0; active_watchlist_entities=26; metadata_only_sources=46.
+- Source registry P0: configured=31; checked=31; success=31; failed=0; zero_hit=0; missing_critical=[].
+- Registry quality: verified_timestamp_ratio=1.0; content_quality_ratio={'full_text': 0.0, 'summary_only': 0.512, 'metadata_only': 0.488}; primary/independent/community=27/63/19.
+- API candidates: total=125; by_method={'hf_api': 27, 'github_api': 42, 'arxiv_api': 7, 'api': 8}; notes=['profile AMD AI Blog: HTTP Error 404: Not Found', 'profile Intel AI Blog: HTTP Error 403: Forbidden', 'profile Arm AI Blog: The read operation timed out'].
+- Input quality: real_candidate_count=509; manual_signal_count=0; weak_metadata_match_count=12; official_org_candidate_count=66.
+- candidates_by_method={'github_api': 42, 'hf_api': 27, 'api': 8, 'changelog_snapshot': 5, 'metadata': 3, 'html': 348, 'rss': 33, 'arxiv_api': 7, 'gdelt': 36}; content_quality_mix={'metadata_only': 61, 'summary_only': 100, 'full_text': 348}; remaining CAPTCHA/paywall/JS-only sources=0.
+- Source mix main candidates: official=5, independent=69, community=0.
+- Pages workflow includes Tech Radar: yes.
+- Gemini curator: success=30; fallback=70; ai_main=24; fallback_main=50.
+- Section counts: local_ai=12, automation=4, open_source=1, knowledge=4, founder_ideas=10.
+- /tech/ render check: knowledge=True; founder_ideas=True.
+- Tests: `python tech/test_pipeline.py` and `python tech/validate_publication.py` passed.
