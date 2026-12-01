@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-30T03:14:35.431714+00:00",
+  "generated_at": "2026-12-01T10:31:43.558259+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 592946,
+    "estimated_input_tokens": 837300,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
     "api_calls": 2,
     "refetch_urls": false,
-    "input_article_count": 447,
-    "sent_article_count": 447,
+    "input_article_count": 671,
+    "sent_article_count": 671,
     "window": {
-      "end_date": "2026-11-30",
+      "end_date": "2026-12-01",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,95 +25,82 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các chuyển động tài chính, công nghệ và chính sách trọng điểm trong 48 giờ qua, tập trung vào các biến số hạ tầng và dòng vốn.",
+    "editor_note": "Bản tin tổng hợp các biến động vĩ mô, chính sách và công nghệ trong 48 giờ qua.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Trong 48 giờ qua, thị trường tài chính thị trường chứng kiến sự tái định vị dòng vốn mạnh mẽ khi các quỹ ETF Bitcoin ghi nhận mức rút ròng kỷ lục 5,5 tỷ USD, trong khi vàng phục hồi nhờ lực mua bắt đáy. Tại Việt Nam, trọng tâm chuyển dịch sang việc cụ thể hóa các dự án hạ tầng chiến lược và điều chỉnh chính sách tài chính cuối năm, với các động thái từ TP.HCM về quy hoạch đô thị và nỗ lực kích cầu tín dụng.",
-        "most_mentioned": "Vàng và tài sản rủi ro là chủ đề được nhắc nhiều nhất. Biến động giá vàng thế giới và sự chênh lệch cao tại thị trường nội địa cho thấy tâm lý trú ẩn vẫn chiếm ưu thế, bất chấp những nỗ lực ổn định thị trường từ các cơ quan quản lý.",
-        "top_stories": "Câu chuyện nổi bật nhất là sự kết hợp giữa hạ tầng công nghệ và giao thông tại Việt Nam. Việc khởi công tuyến cáp quang biển VTS và nhà máy ô tô - chip bán dẫn tại Hưng Yên cho thấy Việt Nam đang đẩy mạnh tự chủ hạ tầng số và công nghiệp phụ trợ, tạo nền tảng cho tăng trưởng dài hạn.",
-        "sector_impacts": "Các chính sách về thuế quan từ Mỹ và quy định mới về an toàn hạ tầng số đang tạo áp lực lên doanh nghiệp xuất khẩu và các nền tảng thương mại điện tử, buộc các đơn vị này phải chuẩn hóa quy trình quản trị và bảo mật dữ liệu.",
-        "watch_24_72h": "Trong 24-72 giờ tới, cần theo dõi sát: diễn biến giá vàng trước kỳ họp Fed tháng 12, tiến độ các dự án hạ tầng trọng điểm tại TP.HCM, và phản ứng của thị trường chứng khoán trước các thông tin về thuế quan."
+        "main_picture": "Trong 48 giờ qua, thị trường tài chính thị trường đối mặt với áp lực rút vốn mạnh mẽ từ các quỹ ETF Bitcoin, trong khi tại Việt Nam, trọng tâm điều hành chuyển dịch sang việc hoàn thiện khung pháp lý cho tài sản số và siết chặt quản lý thuế thương mại điện tử. Sự phân hóa rõ rệt giữa các tài sản rủi ro và các nhóm cổ phiếu trụ cột như ngân hàng đang định hình lại tâm lý nhà đầu tư.",
+        "most_mentioned": "Chủ đề về quản lý thuế thương mại điện tử và tài sản mã hóa được nhắc đến dày đặc, phản ánh nỗ lực của Bộ Tài chính trong việc định danh và thu thuế trên không gian mạng với kho dữ liệu 14 tỷ giao dịch. Bên cạnh đó, các động thái từ Fed về lãi suất và phiên điều trần của CEO Nvidia Jensen Huang cũng là tâm điểm thu hút sự chú ý của giới đầu tư toàn cầu.",
+        "top_stories": "Vụ án Shark Thủy với cáo buộc chiếm đoạt hơn 8.459 tỷ đồng và nỗ lực của TP.HCM trong việc tháo gỡ 429 dự án bất động sản tồn đọng là những câu chuyện pháp lý kinh tế lớn nhất. Các tin tức này liên kết với nhau qua bức tranh về việc siết chặt quản trị rủi ro và khơi thông nguồn lực kinh tế trong giai đoạn cuối năm.",
+        "sector_impacts": "Ngành tài chính ngân hàng hưởng lợi từ việc Moody's nâng hạng tín nhiệm cho Techcombank, VPBank và SeABank, trong khi ngành công nghệ đối mặt với áp lực an ninh mạng gia tăng khi các vụ tấn công mã độc tống tiền tại Việt Nam tăng gấp 8 lần. Các doanh nghiệp sản xuất và xuất khẩu gỗ đang đứng trước thách thức về chuỗi cung ứng và giá trị gia tăng tại thị trường Mỹ.",
+        "watch_24_72h": "HCM và các thông tin mới từ phiên điều trần của Nvidia."
       },
-      "content": "Thị trường tài chính 48 giờ qua chứng kiến sự phân hóa mạnh mẽ. Dòng vốn ETF Bitcoin tại Mỹ rút ròng kỷ lục 5,5 tỷ USD trong tháng 11, cho thấy nhà đầu tư đang thoái lui khỏi các tài sản có tính đầu cơ cao. Ngược lại, giá vàng thế giới phục hồi mạnh mẽ vượt mốc 3.700 USD/ounce, phản ánh nhu cầu trú ẩn an toàn trước những bất ổn địa chính trị và kỳ vọng chính sách tiền tệ từ Fed. Tại Việt Nam, hệ thống ngân hàng đang tăng tốc bơm vốn ưu đãi, với hơn 506.000 tỷ đồng được giải ngân qua chương trình kết nối ngân hàng - doanh nghiệp tại TP.HCM, nhằm kích cầu sản xuất và tiêu dùng cuối năm.\n\nTrong lĩnh vực công nghệ, Việt Nam đạt những cột mốc quan trọng về hạ tầng. Liên doanh VTS đã khởi công tuyến cáp quang biển kết nối Việt Nam - Singapore, đánh dấu bước tiến trong việc tự chủ hạ tầng số. Đồng thời, dự án nhà máy ô tô và chip bán dẫn tại Hưng Yên cũng chính thức được triển khai, khẳng định vị thế của Việt Nam trong chuỗi cung ứng công nghệ cao toàn cầu. Tuy nhiên, các nền tảng số đang đối mặt với sự siết chặt quản lý từ Bộ Công Thương về trách nhiệm bảo vệ người tiêu dùng và minh bạch thông tin.",
+      "content": "Bức tranh 48 giờ qua được chi phối bởi sự thận trọng của dòng chú ý thị trường và nỗ lực ổn định vĩ mô tại Việt Nam. Bitcoin ETF ghi nhận dòng tiền rút kỷ lục 6,2 tỷ USD, cho thấy nhà đầu tư tổ chức đang tái định vị danh mục trước những bất ổn vĩ mô. Tại Việt Nam, VN-Index phục hồi mạnh mẽ nhờ nhóm ngân hàng, trong khi các chính sách mới về quản lý tài sản mã hóa và thuế thương mại điện tử bắt đầu có hiệu lực, tạo ra khung pháp lý rõ ràng hơn cho thị trường. Các dự án hạ tầng trọng điểm, đặc biệt là việc tháo gỡ 429 công trình tồn đọng tại TP.HCM, đang được đẩy nhanh như một nhiệm vụ chính trị cấp bách để thúc đẩy tăng trưởng. Trong lĩnh vực công nghệ, sự chú ý dồn vào các biện pháp an ninh AI của Anthropic và phiên điều trần của CEO Nvidia Jensen Huang, cho thấy ngành bán dẫn và AI đang bước vào giai đoạn kiểm soát chặt chẽ hơn về an ninh và quản trị.",
       "representative_sources": [
         {
-          "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-          "source": "decrypt_co",
-          "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
-        },
-        {
-          "title": "Thuế vào Mỹ 35% mới là đề xuất: Chứng khoán Việt Nam đối mặt áp lực nào?",
-          "source": "vietnamnet_vn",
-          "url": "https://vietnamnet.vn/thue-35-moi-la-de-xuat-chung-khoan-viet-nam-doi-mat-ap-luc-nao-2579939.html"
-        },
-        {
-          "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-          "source": "decrypt_co",
-          "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family"
+          "title": "Bitcoin ETFs Post Record $6.2B in November Outflows",
+          "source": "cointelegraph_com",
+          "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "excerpt": "Dòng tiền rút ròng kỷ lục phản ánh tâm lý thận trọng của nhà đầu tư tổ chức đối với tài sản rủi ro."
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "Biến động giá vàng",
-          "why_mentioned": "Phản ánh tâm lý trú ẩn an toàn và biến động tài sản rủi ro toàn cầu.",
-          "evidence_hint": "Lặp lại ở nhiều nguồn tin lớn về giá vàng thế giới và SJC."
-        },
-        {
-          "topic": "Hạ tầng giao thông và số",
-          "why_mentioned": "Tập trung vào các dự án trọng điểm tại TP.HCM và hạ tầng kết nối quốc tế.",
-          "evidence_hint": "Các dự án sân bay, đường vành đai và cáp quang biển."
+          "topic": "Quản lý thuế TMĐT và tài sản số",
+          "why_mentioned": "Các quy định mới về thuế và phòng chống rửa tiền được áp dụng đồng loạt từ tháng 12.",
+          "evidence_hint": "Nhiều bài báo từ Cafef, Dantri và Vietnamnet cùng đưa tin về kho dữ liệu 14 tỷ giao dịch."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Dòng vốn ETF Bitcoin",
-          "why_hot": "Ghi nhận tháng rút vốn kỷ lục 5,5 tỷ USD.",
-          "impact": "Tác động đến tâm lý nhà đầu tư tài sản số toàn cầu.",
-          "evidence_hint": "Dữ liệu từ các quỹ ETF Bitcoin giao ngay tại Mỹ."
+          "topic": "Vụ án Shark Thủy",
+          "why_hot": "Số lượng bị hại lớn và hậu quả tài chính nghiêm trọng gây chấn động dư luận.",
+          "impact": "Ảnh hưởng trực tiếp đến hàng nghìn nhà đầu tư cá nhân và uy tín của các doanh nghiệp giáo dục.",
+          "evidence_hint": "Các bài báo từ Cafef cập nhật chi tiết về phiên tòa và khả năng khắc phục hậu quả."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Chuyển dịch dòng vốn bất động sản",
-          "why_watch": "CapitaLand thoái vốn tại Trung Quốc để mở rộng tại Việt Nam."
+          "signal": "Siết chặt an ninh AI",
+          "why_watch": "Các công ty AI hàng đầu như Anthropic đang chủ động trì hoãn ra mắt mô hình mới để tăng cường an toàn."
         }
       ],
       "watch_next": [
-        "Diễn biến giá vàng trước kỳ họp Fed",
-        "Tiến độ dự án sân bay Long Thành",
-        "Phản ứng thị trường với thuế quan Mỹ"
+        "Diễn biến giá Bitcoin và tài sản số",
+        "Phản ứng của thị trường với các văn bản thuế mới",
+        "Tiến độ giải ngân đầu tư công tại TP.HCM",
+        "Thông tin mới từ phiên điều trần của Nvidia"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "Giá vàng thế giới phục hồi mạnh mẽ",
-        "one_sentence": "Giá vàng lấy lại mốc 3.600 USD/ounce nhờ lực mua bắt đáy và kỳ vọng chính sách tiền tệ linh hoạt hơn từ Fed sau đợt bán tháo.",
-        "why_it_matters": "Phản ánh biến động tài sản rủi ro và tâm lý thị trường trước kỳ họp Fed tháng 12.",
-        "watch_next": "Diễn biến giá vàng trong nước so với thế giới.",
+        "title": "Bitcoin ETF ghi nhận dòng tiền rút kỷ lục 6,2 tỷ USD",
+        "one_sentence": "Dòng tiền rút ròng kỷ lục trong tháng 11 cao hơn 37,5% so với kỷ lục trước đó, cho thấy sự dịch chuyển vốn mạnh mẽ khỏi tài sản rủi ro.",
+        "why_it_matters": "Phản ánh xu hướng rút vốn mạnh mẽ của nhà đầu tư tổ chức khỏi tài sản rủi ro trong bối cảnh vĩ mô bất ổn.",
+        "watch_next": "Theo dõi phản ứng của thị trường tiền số trong 24-72 giờ tới.",
         "source_urls": [
-          "https://vietnamnet.vn/gia-vang-bat-gan-230-usd-tu-day-15-thang-da-hoi-phuc-co-ben-2579654.html"
+          "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         ]
       },
       {
         "rank": 2,
-        "title": "Bitcoin ETFs ghi nhận tháng rút vốn kỷ lục",
-        "one_sentence": "Các quỹ ETF Bitcoin giao ngay tại Mỹ đã ghi nhận dòng vốn rút ròng khoảng 5,5 tỷ USD trong tháng 11, vượt qua kỷ lục cũ là 4,51 tỷ USD vào tháng 6/2026.",
-        "why_it_matters": "Phản ánh xu hướng rút vốn khỏi tài sản rủi ro trong bối cảnh thị trường tài chính toàn cầu biến động.",
-        "watch_next": "Phản ứng của thị trường tài sản số trong ngắn hạn.",
+        "title": "Bộ Tài chính siết quản lý thuế thương mại điện tử",
+        "one_sentence": "Cơ quan thuế đã xây dựng kho dữ liệu với hơn 14 tỷ giao dịch, tập trung định danh và thu thuế tại nguồn đối với người bán hàng online và KOLs.",
+        "why_it_matters": "Tác động trực tiếp đến hàng triệu cá nhân kinh doanh và thay đổi cách quản lý thuế trong kỷ nguyên số.",
+        "watch_next": "Các văn bản hướng dẫn chi tiết về việc thực thi thuế đối với KOL/KOC.",
         "source_urls": [
-          "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+          "https://cafef.vn/thu-truong-bo-tai-chinh-yeu-cau-siet-quan-ly-thue-voi-nguoi-ban-hang-online-cac-kol-koc-188261201145748891.chn"
         ]
       },
       {
         "rank": 3,
-        "title": "Việt Nam đối mặt áp lực thuế quan từ Mỹ",
-        "one_sentence": "USTR đề xuất xem xét áp thuế bổ sung lên tới 35% đối với hàng hóa Việt Nam, tuy nhiên có thể đàm phán giảm xuống 20% thông qua Hiệp định Thương mại đối ứng công bằng.",
-        "why_it_matters": "Tác động trực tiếp đến triển vọng xuất khẩu và tâm lý thị trường chứng khoán Việt Nam.",
-        "watch_next": "Kết quả đàm phán Hiệp định Thương mại công bằng (ART).",
+        "title": "Fed tăng lãi suất tháng 12: Thị trường lo ngại",
+        "one_sentence": "Xác suất Fed tăng lãi suất trong cuộc họp ngày 8-9/12 được định giá ở mức khoảng 99%, gây áp lực lên các tài sản rủi ro toàn cầu.",
+        "why_it_matters": "Đây là sự kiện vĩ mô quan trọng nhất ảnh hưởng đến dòng chú ý thị trường và tâm lý nhà đầu tư.",
+        "watch_next": "Các báo cáo việc làm sắp tới và phản ứng của thị trường chứng khoán.",
         "source_urls": [
-          "https://vietnamnet.vn/thue-35-moi-la-de-xuat-chung-khoan-viet-nam-doi-mat-ap-luc-nao-2579939.html"
+          "https://vietnamnet.vn/fed-tang-lai-suat-thang-12-vi-sao-thi-truong-lo-ngai-2580424.html"
         ]
       }
     ],
@@ -121,24 +108,24 @@
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự phân hóa dòng vốn: tài sản rủi ro như Bitcoin chịu áp lực bán tháo, trong khi vàng phục hồi mạnh mẽ. Tại Việt Nam, hệ thống ngân hàng đang đẩy mạnh tín dụng cuối năm, đồng thời các doanh nghiệp bất động sản lớn như CapitaLand đang có sự dịch chuyển chiến lược từ Trung Quốc sang Việt Nam. Điểm đáng chú ý là sự thận trọng của nhà đầu tư trước các biến số vĩ mô và chính sách thuế quan quốc tế.",
+        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự điều chỉnh của các tài sản rủi ro và nỗ lực hoàn thiện hành lang pháp lý tại Việt Nam. Thị trường chứng khoán Việt Nam ghi nhận sự phục hồi nhờ nhóm ngân hàng, trong khi các quy định mới về tài sản mã hóa và thuế thương mại điện tử bắt đầu có hiệu lực, tạo ra khung pháp lý rõ ràng hơn. Các ngân hàng lớn như Techcombank, VPBank và SeABank được Moody's nâng hạng tín nhiệm lên Ba2, phản ánh sự cải thiện về năng lực tài chính và triển vọng kinh tế quốc gia. Tuy nhiên, vụ án Shark Thủy với cáo buộc chiếm đoạt hơn 8.459 tỷ đồng và những khó khăn trong M&A bất động sản vẫn là những điểm nghẽn cần được xử lý dứt điểm để khơi thông nguồn lực.",
         "subsector_briefs": [
           {
-            "name": "Thị trường tài sản và Vàng",
-            "overview": "Thị trường tài sản toàn cầu đang đánh giá lại rủi ro, với vàng đóng vai trò trú ẩn chính trong khi tài sản số chịu áp lực rút vốn.",
+            "name": "Tài chính & Ngân hàng",
+            "overview": "Hệ thống ngân hàng Việt Nam đón nhận tín hiệu tích cực từ Moody's, đồng thời siết chặt quản lý phòng chống rửa tiền.",
             "key_points": [
-              "Bitcoin ETF rút vốn kỷ lục",
-              "Vàng phục hồi sau đáy 15 tháng"
+              "Moody's nâng hạng tín nhiệm cho nhiều ngân hàng lớn",
+              "Luật mới về tài sản mã hóa có hiệu lực từ 1/12"
             ],
             "key_story_titles": [
-              "Biến động tài sản rủi ro"
+              "Moody’s nâng xếp hạng tín nhiệm VPBank lên Ba2"
             ],
             "representative_sources": [
               {
-                "title": "Giá vàng thế giới khởi sắc đầu tuần, liệu đã đi lên từ vùng đáy?",
-                "source": "cafef_vn",
-                "url": "https://cafef.vn/gia-vang-the-gioi-khoi-sac-dau-tuan-lieu-da-di-len-tu-vung-day-188261130081447037.chn",
-                "excerpt": "Giá vàng phục hồi nhờ lực mua bắt đáy."
+                "title": "Moody’s nâng xếp hạng VPBank lên Ba2, thêm lợi thế trên thị trường quốc tế",
+                "source": "baochinhphu_vn",
+                "url": "https://baochinhphu.vn/moodys-nang-xep-hang-vpbank-len-ba2-them-loi-the-tren-thi-truong-quoc-te-102261201113506613.htm",
+                "excerpt": "Việc nâng hạng phản ánh sự cải thiện trong năng lực hỗ trợ hệ thống ngân hàng của Chính phủ Việt Nam."
               }
             ]
           }
@@ -147,28 +134,29 @@
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Thị trường tài sản",
-            "title": "Biến động tài sản rủi ro",
-            "summary": "Dòng vốn ETF Bitcoin rút kỷ lục 5,5 tỷ USD trong tháng 11, trong khi giá vàng thế giới phục hồi mạnh mẽ nhờ lực mua bắt đáy.",
+            "sub_sector": "Tài chính & Ngân hàng",
+            "title": "Vụ án Shark Thủy và hậu quả tài chính",
+            "summary": "Nguyễn Ngọc Thủy đối mặt với cáo buộc chiếm đoạt hơn 8.459 tỷ đồng của hơn 10.000 bị hại. Đây là vụ án kinh tế gây chấn động dư luận với số lượng bị hại lớn và khả năng khắc phục hậu quả rất thấp do bị cáo khai không còn tài sản.",
             "main_developments": [
-              "Bitcoin ETF ghi nhận dòng vốn rút ròng 5,5 tỷ USD trong tháng 11.",
-              "Giá vàng thế giới tăng 2,45% lên 3.655 USD/ounce.",
-              "Giá vàng miếng SJC trong nước tăng 2,5 triệu đồng/lượng."
+              "Bị cáo Nguyễn Ngọc Thủy thừa nhận sai phạm trong điều hành và chỉ đạo thực hiện 26.000 hợp đồng không có thật.",
+              "Tính đến ngày 5/10, bị cáo mới nộp 2,02 tỷ đồng để khắc phục hậu quả.",
+              "Phiên tòa đang tập trung làm rõ hành vi đưa hối lộ và chiếm đoạt tài sản của các bị cáo."
             ],
-            "why_it_matters": "Phản ánh tâm lý thận trọng của nhà đầu tư trước các biến động vĩ mô toàn cầu.",
+            "why_it_matters": "Vụ án ảnh hưởng trực tiếp đến hàng nghìn nhà đầu tư cá nhân và đặt ra yêu cầu cấp bách về quản trị rủi ro trong các doanh nghiệp giáo dục.",
             "affected_groups": [
               "Nhà đầu tư cá nhân",
-              "Quỹ đầu tư tài sản số"
+              "Doanh nghiệp giáo dục"
             ],
             "watch_next": [
-              "Diễn biến giá vàng trước kỳ họp Fed tháng 12"
+              "Kết quả tuyên án của tòa án",
+              "Khả năng thu hồi tài sản để bồi thường cho bị hại"
             ],
             "representative_sources": [
               {
-                "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-                "source": "decrypt_co",
-                "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-                "excerpt": "Dòng vốn rút ròng kỷ lục 5,5 tỷ USD trong tháng 11."
+                "title": "Chiếm đoạt hơn 8.459 tỉ, Shark Thủy 'đi vay, đi mượn' được hơn 2 tỉ khắc phục hậu quả",
+                "source": "cafef_vn",
+                "url": "https://cafef.vn/chiem-doat-hon-8459-ti-shark-thuy-di-vay-di-muon-duoc-hon-2-ti-khac-phuc-hau-qua-188261201141913171.chn",
+                "excerpt": "Bị cáo thừa nhận không còn tài sản để khắc phục hậu quả cho hơn 10.000 bị hại."
               }
             ]
           }
@@ -177,27 +165,28 @@
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ & AI trong 48 giờ qua tập trung vào việc tự chủ hạ tầng và quản trị đạo đức. Việt Nam đạt những bước tiến lớn với việc khởi công tuyến cáp quang biển VTS và nhà máy chip bán dẫn tại Hưng Yên. Đồng thời, các tập đoàn công nghệ lớn như Alibaba và OpenAI đang định hình lại chiến lược phát triển AI, từ việc ra mắt mô hình tham số lớn đến thay đổi tiêu chí tuyển dụng nhân sự, cho thấy AI đang chuyển dịch từ thử nghiệm sang ứng dụng thực tế.",
+        "sector_thesis": "Công nghệ & AI 48h qua tập trung vào các biện pháp an ninh và quản trị. Anthropic đã chủ động trì hoãn việc huấn luyện mô hình mới để tăng cường an toàn sau khi phát hiện lỗ hổng trong tiêu chuẩn mã hóa hậu lượng tử, trong khi CEO Nvidia Jensen Huang phải đối mặt với các phiên điều trần tại Hạ viện Mỹ về chuỗi cung ứng chip. Tại Việt Nam, các tập đoàn lớn như Foxconn và Chery tiếp tục mở rộng đầu tư, khẳng định vị thế trung tâm sản xuất công nghệ khu vực. Tuy nhiên, an ninh mạng vẫn là thách thức lớn khi các vụ tấn công mã độc tống tiền tại Việt Nam tăng gấp 8 lần trong 2 năm qua, đòi hỏi các doanh nghiệp phải nâng cao năng lực phòng thủ.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Hạ tầng số",
-            "title": "Tự chủ hạ tầng số",
-            "summary": "Việt Nam khởi công tuyến cáp quang biển VTS và nhà máy chip bán dẫn tại Hưng Yên, khẳng định vị thế trong chuỗi cung ứng công nghệ cao.",
+            "sub_sector": "AI & Bán dẫn",
+            "title": "Nvidia và thách thức chuỗi cung ứng toàn cầu",
+            "summary": "CEO Nvidia Jensen Huang đang đối mặt với các phiên điều trần kín tại Hạ viện Mỹ liên quan đến chuỗi cung ứng chip AI và các cáo buộc buôn lậu công nghệ. Sự kiện này phản ánh căng thẳng địa chính trị trong ngành bán dẫn và áp lực quản trị đối với tập đoàn công nghệ lớn nhất thế giới.",
             "main_developments": [
-              "Tuyến cáp VTS dài 2.500 km, dung lượng 600 Tbps.",
-              "Dự án chip bán dẫn tại Hưng Yên dự kiến sản xuất hàng loạt từ tháng 2/2028.",
-              "Việt Nam vươn lên vị trí thứ 8 thế giới về xuất khẩu chip."
+              "Jensen Huang điều trần về mối quan hệ với các đối tác nghi ngờ gián điệp Trung Quốc.",
+              "Quốc hội Mỹ điều tra cáo buộc công ty Megaspeed buôn lậu chip Nvidia vào Trung Quốc.",
+              "Nvidia cân nhắc cải tổ Hội đồng quản trị để khôi phục niềm tin của nhà đầu tư."
             ],
-            "why_it_matters": "Giảm phụ thuộc vào hạ tầng nước ngoài và thu hút đầu tư công nghệ cao.",
+            "why_it_matters": "Các phiên điều trần có thể dẫn đến những thay đổi trong chính sách xuất khẩu chip AI của Mỹ, ảnh hưởng trực tiếp đến doanh thu và vị thế của Nvidia.",
             "affected_groups": [
-              "Doanh nghiệp công nghệ",
-              "Ngành bán dẫn"
+              "Ngành bán dẫn",
+              "Nhà đầu tư công nghệ"
             ],
             "watch_next": [
-              "Tiến độ dự án chip bán dẫn tại Hưng Yên"
+              "Kết luận từ các ủy ban Hạ viện Mỹ",
+              "Diễn biến giá cổ phiếu Nvidia"
             ],
             "representative_sources": []
           }
@@ -206,27 +195,28 @@
       {
         "code": "news",
         "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự & Chính trị 48 giờ qua nổi bật với các nỗ lực khắc phục thiên tai tại miền Trung và các hoạt động ngoại giao quan trọng. Chính phủ Việt Nam đang đẩy mạnh quy hoạch 4 vùng kinh tế trọng điểm, đồng thời yêu cầu rà soát tiến độ dự án sân bay Long Thành. Trên bình diện quốc tế, các diễn biến chính trị tại Tây Ban Nha và Iran đang thu hút sự chú ý, phản ánh những thay đổi trong cấu trúc quyền lực và an ninh khu vực.",
+        "sector_thesis": "Thời sự & Chính trị ghi nhận các bước tiến ngoại giao quan trọng, đặc biệt là quan hệ Việt Nam - Vatican và chuyến thăm của lãnh đạo Triều Tiên tới Trung Quốc. Trong nước, Chính phủ đẩy mạnh các dự án hạ tầng trọng điểm với tổng vốn 162.000 tỷ đồng và định hướng phát triển Phú Quốc thành trung tâm y tế hàng đầu thế giới. Các chính sách an sinh xã hội cho đồng bào dân tộc thiểu số cũng được chú trọng thông qua các nghị định vay vốn ưu đãi mới, khẳng định cam kết của Chính phủ trong việc giảm nghèo bền vững và phát triển kinh tế vùng sâu vùng xa.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Chính sách",
-            "title": "Quy hoạch và hạ tầng quốc gia",
-            "summary": "Chính phủ ban hành kế hoạch thực hiện quy hoạch 4 vùng kinh tế trọng điểm và yêu cầu rà soát tiến độ dự án sân bay Long Thành.",
+            "sub_sector": "Ngoại giao & Hạ tầng",
+            "title": "Định hướng phát triển Phú Quốc",
+            "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm định hướng xây dựng Phú Quốc thành đô thị biển đảo đẳng cấp quốc tế, trung tâm y tế và đổi mới sáng tạo hàng đầu thế giới. Đây là chiến lược quốc gia nhằm tạo ra một đặc khu kinh tế có sức lan tỏa lớn sau APEC 2027.",
             "main_developments": [
-              "Ưu tiên hạ tầng liên vùng và chuyển đổi số cho 4 vùng kinh tế.",
-              "ACV được yêu cầu rà soát kỹ lưỡng tiến độ sân bay Long Thành.",
-              "Khắc phục sạt lở tại Quốc lộ 15D."
+              "Nghiên cứu cơ chế đặc thù để thu hút bác sĩ giỏi và công nghệ y tế tiên tiến.",
+              "Triển khai 21 dự án phục vụ APEC 2027 với tổng vốn hơn 186.000 tỷ đồng.",
+              "Chắt lọc bài học từ Singapore, Dubai và Thâm Quyến để phát triển đô thị xanh và có bản sắc."
             ],
-            "why_it_matters": "Định hướng chiến lược phát triển kinh tế quốc gia trong thập kỷ tới.",
+            "why_it_matters": "Định hướng này không chỉ nâng tầm vị thế của Phú Quốc mà còn tạo ra động lực tăng trưởng mới cho kinh tế Việt Nam thông qua du lịch và y tế chất lượng cao.",
             "affected_groups": [
-              "Doanh nghiệp hạ tầng",
-              "Địa phương"
+              "Nhà đầu tư quốc tế",
+              "Người dân Phú Quốc"
             ],
             "watch_next": [
-              "Tiến độ dự án sân bay Long Thành"
+              "Các văn bản về cơ chế đặc thù cho Phú Quốc",
+              "Tiến độ các dự án phục vụ APEC 2027"
             ],
             "representative_sources": []
           }
@@ -235,24 +225,24 @@
       {
         "code": "trends",
         "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng & Đời sống 48 giờ qua ghi nhận sự phát triển của công nghiệp văn hóa tại Việt Nam, với thành công của Lễ hội Thiết kế Sáng tạo Hà Nội. Tuy nhiên, các rào cản về hạ tầng giải trí và an toàn đời sống, đặc biệt là vấn đề sạc xe điện tại chung cư, đang trở thành những chủ đề nóng. Đồng thời, các nghiên cứu y tế về tác động của lối sống hiện đại cũng đưa ra những cảnh báo quan trọng cho cộng đồng.",
+        "sector_thesis": "Xu hướng & Đời sống 48h qua phản ánh sự quan tâm đến sức khỏe và tiêu dùng cuối năm. Tháng khuyến mại tập trung quốc gia đã chính thức bắt đầu, kích cầu tiêu dùng dịp Tết với mức giảm giá lên tới 100%. Trong khi đó, các nghiên cứu y học mới về dị ứng và phụ gia thực phẩm đang thu hút sự chú ý của cộng đồng, đặc biệt là cảnh báo về Xanthan Gum. Xu hướng người trẻ tìm đến vật lý trị liệu tại bệnh viện thay vì spa cũng cho thấy sự thay đổi trong hành vi chăm sóc sức khỏe, ưu tiên tính chuyên môn và bảo hiểm y tế.",
         "subsector_briefs": [
           {
-            "name": "Công nghiệp văn hóa và Đời sống",
-            "overview": "Phát triển công nghiệp văn hóa gắn liền với các rào cản về hạ tầng đô thị.",
+            "name": "Sức khỏe & Tiêu dùng",
+            "overview": "Người tiêu dùng Việt Nam đang thay đổi thói quen chăm sóc sức khỏe và chi tiêu cuối năm.",
             "key_points": [
-              "Lễ hội Thiết kế Sáng tạo Hà Nội",
-              "Quy định sạc xe điện tại chung cư"
+              "Tháng khuyến mại tập trung quốc gia bắt đầu",
+              "Người trẻ chuộng vật lý trị liệu tại bệnh viện"
             ],
             "key_story_titles": [
-              "Công nghiệp văn hóa và hạ tầng"
+              "Cả nước bước vào tháng khuyến mại tập trung quốc gia"
             ],
             "representative_sources": [
               {
-                "title": "Lễ hội Thiết kế sáng tạo Hà Nội 2026: Đánh thức nguồn lực kinh tế sáng tạo",
-                "source": "baoxaydung_vn",
-                "url": "https://baoxaydung.vn/le-hoi-thiet-ke-sang-tao-ha-noi-2026-danh-thuc-nguon-luc-kinh-te-sang-tao-192261129132909698.htm",
-                "excerpt": "Ghi nhận gần 500.000 lượt khách tham gia."
+                "title": "Cả nước bước vào tháng khuyến mại, doanh nghiệp được giảm giá tới 100%",
+                "source": "dantri_com_vn",
+                "url": "https://dantri.com.vn/kinh-doanh/ca-nuoc-buoc-vao-thang-khuyen-mai-doanh-nghiep-duoc-giam-gia-toi-100-20261201154348081.htm",
+                "excerpt": "Chương trình diễn ra từ 1/12/2026 đến 5/1/2027, kích cầu tiêu dùng dịp cuối năm."
               }
             ]
           }
@@ -261,81 +251,109 @@
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Đời sống",
-            "title": "Công nghiệp văn hóa và hạ tầng",
-            "summary": "Lễ hội Thiết kế Sáng tạo Hà Nội thu hút gần 500.000 lượt khách, trong khi các quy định mới về sạc xe điện tại chung cư đang gây khó khăn cho hạ tầng hiện hữu.",
+            "sub_sector": "Sức khỏe & Tiêu dùng",
+            "title": "Thay đổi tư duy về dị ứng và sức khỏe",
+            "summary": "Nghiên cứu mới từ Đại học Griffith đề xuất dị ứng có thể bắt nguồn từ sự suy giảm năng lượng trong tế bào rào cản thay vì hệ miễn dịch. Đồng thời, các cảnh báo về phụ gia thực phẩm Xanthan Gum gây viêm ruột đang thay đổi cách người tiêu dùng lựa chọn thực phẩm hằng ngày.",
             "main_developments": [
-              "Lễ hội Thiết kế Sáng tạo Hà Nội có gần 150 hoạt động.",
-              "Thông tư 31/2026/TT-BXD yêu cầu cải tạo hạ tầng sạc xe điện tại chung cư.",
-              "TP.HCM vào top 10 điểm đến mua sắm tốt nhất thế giới."
+              "Protein AHR được xác định là 'phanh phân tử' ngăn cản sự phục hồi thần kinh.",
+              "Xanthan Gum làm suy yếu hàng rào bảo vệ ruột và gây ra phản ứng viêm.",
+              "Người trẻ Việt chuyển hướng sang vật lý trị liệu tại bệnh viện để đảm bảo chuyên môn."
             ],
-            "why_it_matters": "Phản ánh sự phát triển của công nghiệp văn hóa và thách thức hạ tầng đô thị.",
+            "why_it_matters": "Những phát hiện này thay đổi tư duy y học về căn nguyên bệnh tật và thúc đẩy người dân chú trọng hơn đến an toàn thực phẩm và chăm sóc sức khỏe chuyên sâu.",
             "affected_groups": [
-              "Cư dân chung cư",
-              "Ngành du lịch"
+              "Người tiêu dùng",
+              "Bệnh nhân"
             ],
             "watch_next": [
-              "Hướng dẫn cụ thể về cải tạo hạ tầng sạc xe điện"
+              "Các nghiên cứu tiếp theo về phụ gia thực phẩm",
+              "Xu hướng chăm sóc sức khỏe tại bệnh viện"
             ],
-            "representative_sources": []
+            "representative_sources": [
+              {
+                "title": "Scientists may have discovered the hidden root cause of allergies",
+                "source": "sciencedaily_com",
+                "url": "https://sciencedaily.com/releases/2026/11/261128014255.htm"
+              }
+            ]
           }
         ]
       }
     ],
     "watchlist_24_72h": [
       {
-        "theme": "Chính sách tiền tệ",
-        "what_to_watch": "Kỳ họp Fed tháng 12 và phản ứng giá vàng",
-        "why": "Ảnh hưởng trực tiếp đến dòng vốn toàn cầu và tâm lý nhà đầu tư."
+        "theme": "Thị trường tài chính",
+        "what_to_watch": "Diễn biến giá Bitcoin và các tài sản số sau đợt rút vốn kỷ lục.",
+        "why": "Tâm lý nhà đầu tư tổ chức đang thay đổi mạnh mẽ."
       },
       {
-        "theme": "Hạ tầng giao thông",
-        "what_to_watch": "Tiến độ sân bay Long Thành và các dự án tại TP.HCM",
-        "why": "Tác động đến tăng trưởng kinh tế và giải ngân đầu tư công."
+        "theme": "Chính sách thuế",
+        "what_to_watch": "Các văn bản hướng dẫn thực thi thuế đối với thương mại điện tử.",
+        "why": "Tác động trực tiếp đến hàng triệu cá nhân kinh doanh."
       },
       {
-        "theme": "Thương mại quốc tế",
-        "what_to_watch": "Đàm phán thuế quan Mỹ - Việt",
-        "why": "Ảnh hưởng đến triển vọng xuất khẩu và thị trường chứng khoán."
+        "theme": "Hạ tầng Việt Nam",
+        "what_to_watch": "Tiến độ giải ngân đầu tư công và tháo gỡ dự án tại TP.HCM.",
+        "why": "Đây là nhiệm vụ chính trị cấp bách để thúc đẩy tăng trưởng."
       },
       {
-        "theme": "Giá vàng thế giới phục hồi mạnh mẽ",
-        "what_to_watch": "Diễn biến giá vàng trong nước so với thế giới.",
-        "why": "Phản ánh biến động tài sản rủi ro và tâm lý thị trường trước kỳ họp Fed tháng 12."
-      },
-      {
-        "theme": "Bitcoin ETFs ghi nhận tháng rút vốn kỷ lục",
-        "what_to_watch": "Phản ứng của thị trường tài sản số trong ngắn hạn.",
-        "why": "Phản ánh xu hướng rút vốn khỏi tài sản rủi ro trong bối cảnh thị trường tài chính toàn cầu biến động."
-      },
-      {
-        "theme": "Việt Nam đối mặt áp lực thuế quan từ Mỹ",
-        "what_to_watch": "Kết quả đàm phán Hiệp định Thương mại công bằng (ART).",
-        "why": "Tác động trực tiếp đến triển vọng xuất khẩu và tâm lý thị trường chứng khoán Việt Nam."
+        "theme": "An ninh công nghệ",
+        "what_to_watch": "Thông tin mới từ phiên điều trần của CEO Nvidia Jensen Huang.",
+        "why": "Ảnh hưởng đến chuỗi cung ứng chip AI toàn cầu."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bitcoin ETFs ghi nhận tháng rút vốn kỷ lục 5,5 tỷ USD trong tháng 11",
-        "why": "Phản ánh xu hướng rút vốn khỏi tài sản rủi ro trong bối cảnh thị trường tài chính toàn cầu biến động."
+        "what_to_watch": "Bitcoin ETF ghi nhận dòng tiền rút kỷ lục 6,2 tỷ USD trong tháng 11",
+        "why": "Phản ánh xu hướng rút vốn mạnh mẽ của nhà đầu tư tổ chức khỏi tài sản rủi ro."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "TP.HCM đẩy mạnh quy hoạch chống ngập và hạ tầng liên vùng",
-        "why": "Đây là các dự án hạ tầng chiến lược ảnh hưởng trực tiếp đến sự phát triển bền vững và năng lực cạnh tranh của TP.HCM."
+        "what_to_watch": "VN-Index phục hồi mạnh mẽ nhờ nhóm ngân hàng và Vingroup",
+        "why": "Phản ánh tâm lý thị trường tích cực đầu tháng 12 và vai trò trụ cột của nhóm ngân hàng."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Tọa đàm tài chính cá nhân cho sinh viên tại TP.HCM",
-        "why": "Sự kiện giáo dục tài chính thiết thực cho nhóm đối tượng sinh viên trong bối cảnh quản lý chi tiêu cá nhân trở nên quan trọng."
+        "what_to_watch": "TP.HCM yêu cầu tháo gỡ 429 công trình, dự án tồn đọng trước ngày 15/12",
+        "why": "Đây là chỉ đạo hành chính quan trọng ảnh hưởng trực tiếp đến nguồn cung bất động sản và tốc độ giải ngân đầu tư công tại trung tâm kinh tế lớn nhất cả nước."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Giá vàng thế giới phục hồi mạnh mẽ sau đợt bán tháo",
-        "why": "Phản ánh biến động tài sản rủi ro và tâm lý thị trường trước kỳ họp Fed tháng 12."
+        "what_to_watch": "SpaceX phủ nhận cáo buộc Iran sử dụng Starlink cho mục đích quân sự",
+        "why": "Sự kiện địa chính trị quan trọng liên quan đến công nghệ vệ tinh và an ninh quốc gia Mỹ."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Giá vàng miếng và vàng nhẫn SJC đồng loạt giảm 800.000 đồng/lượng",
+        "why": "Phản ánh biến động trực tiếp của tài sản trú ẩn trong bối cảnh vĩ mô toàn cầu."
+      },
+      {
+        "theme": "Công nghệ & AI",
+        "what_to_watch": "Anthropic trì hoãn huấn luyện mô hình AI mới để tăng cường an ninh",
+        "why": "Động thái quan trọng của một công ty AI hàng đầu nhằm thiết lập tiêu chuẩn an toàn cho ngành."
       }
     ],
-    "source_desk": [],
-    "gaps_and_limits": "Thiếu thông tin chi tiết về các tác động cụ thể của chính sách thuế mới đối với doanh nghiệp vừa và nhỏ.",
+    "source_desk": [
+      {
+        "topic": "Tài chính & Ngân hàng",
+        "representative_sources": [
+          {
+            "title": "Moody’s nâng xếp hạng VPBank lên Ba2, thêm lợi thế trên thị trường quốc tế",
+            "source": "baochinhphu_vn",
+            "url": "https://baochinhphu.vn/moodys-nang-xep-hang-vpbank-len-ba2-them-loi-the-tren-thi-truong-quoc-te-102261201113506613.htm"
+          }
+        ]
+      },
+      {
+        "topic": "Thời sự & Chính trị",
+        "representative_sources": [
+          {
+            "title": "Thúc đẩy chuyến thăm Việt Nam của Giáo hoàng Leo XIV",
+            "source": "tienphong_vn",
+            "url": "https://tienphong.vn/thuc-day-chuyen-tham-viet-nam-cua-giao-hoang-leo-xiv-post1899230.tpo"
+          }
+        ]
+      }
+    ],
+    "gaps_and_limits": "Thiếu thông tin chi tiết về tác động thực tế của các chính sách thuế mới đối với người bán hàng nhỏ lẻ tại Việt Nam.",
     "notable_articles": []
   }
 }
