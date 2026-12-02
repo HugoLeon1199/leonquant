@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-01T10:31:43.558259+00:00",
+  "generated_at": "2026-12-02T18:40:39.491100+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 837300,
+    "estimated_input_tokens": 634201,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
     "api_calls": 2,
     "refetch_urls": false,
-    "input_article_count": 671,
-    "sent_article_count": 671,
+    "input_article_count": 527,
+    "sent_article_count": 527,
     "window": {
-      "end_date": "2026-12-01",
+      "end_date": "2026-12-03",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,82 +25,101 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các biến động vĩ mô, chính sách và công nghệ trong 48 giờ qua.",
+    "editor_note": "Bản tin tổng hợp các sự kiện tài chính, công nghệ và chính sách trọng yếu trong 48 giờ qua, tập trung vào các tác động thực tế đối với thị trường và đời sống.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Trong 48 giờ qua, thị trường tài chính thị trường đối mặt với áp lực rút vốn mạnh mẽ từ các quỹ ETF Bitcoin, trong khi tại Việt Nam, trọng tâm điều hành chuyển dịch sang việc hoàn thiện khung pháp lý cho tài sản số và siết chặt quản lý thuế thương mại điện tử. Sự phân hóa rõ rệt giữa các tài sản rủi ro và các nhóm cổ phiếu trụ cột như ngân hàng đang định hình lại tâm lý nhà đầu tư.",
-        "most_mentioned": "Chủ đề về quản lý thuế thương mại điện tử và tài sản mã hóa được nhắc đến dày đặc, phản ánh nỗ lực của Bộ Tài chính trong việc định danh và thu thuế trên không gian mạng với kho dữ liệu 14 tỷ giao dịch. Bên cạnh đó, các động thái từ Fed về lãi suất và phiên điều trần của CEO Nvidia Jensen Huang cũng là tâm điểm thu hút sự chú ý của giới đầu tư toàn cầu.",
-        "top_stories": "Vụ án Shark Thủy với cáo buộc chiếm đoạt hơn 8.459 tỷ đồng và nỗ lực của TP.HCM trong việc tháo gỡ 429 dự án bất động sản tồn đọng là những câu chuyện pháp lý kinh tế lớn nhất. Các tin tức này liên kết với nhau qua bức tranh về việc siết chặt quản trị rủi ro và khơi thông nguồn lực kinh tế trong giai đoạn cuối năm.",
-        "sector_impacts": "Ngành tài chính ngân hàng hưởng lợi từ việc Moody's nâng hạng tín nhiệm cho Techcombank, VPBank và SeABank, trong khi ngành công nghệ đối mặt với áp lực an ninh mạng gia tăng khi các vụ tấn công mã độc tống tiền tại Việt Nam tăng gấp 8 lần. Các doanh nghiệp sản xuất và xuất khẩu gỗ đang đứng trước thách thức về chuỗi cung ứng và giá trị gia tăng tại thị trường Mỹ.",
-        "watch_24_72h": "HCM và các thông tin mới từ phiên điều trần của Nvidia."
+        "main_picture": "Trong 48 giờ qua, thị trường tài chính thị trường trải qua cú sốc tâm lý lớn khi huyền thoại đầu tư Warren Buffett qua đời, để lại di sản 1.200 tỷ USD tại Berkshire Hathaway. Tại Việt Nam, bức tranh kinh tế cuối năm được định hình bởi các thương vụ huy động vốn quốc tế quy mô lớn, nỗ lực tháo gỡ điểm nghẽn hạ tầng và sự chuyển dịch mạnh mẽ trong chính sách quản lý tài sản số.",
+        "most_mentioned": "Sự ra đi của Warren Buffett là tâm điểm truyền thông thị trường, kéo theo các phân tích về tương lai của Berkshire Hathaway dưới thời Greg Abel. Trong nước, các thông tin về giải ngân đầu tư công, huy động vốn quốc tế của Techcombank và các chính sách thuế, xuất nhập cảnh đang thu hút sự quan tâm lớn từ giới đầu tư và công chúng.",
+        "top_stories": "Thương vụ huy động 1,45 tỷ USD của Techcombank và việc Moody’s nâng xếp hạng tín nhiệm cho 13 ngân hàng Việt Nam là những chỉ dấu quan trọng về sức khỏe hệ thống tài chính. Song song đó, các dự án hạ tầng như cửa khẩu thông minh tại Lào Cai và sân bay Long Thành đang trở thành trọng tâm trong nỗ lực tăng trưởng kinh tế của Chính phủ.",
+        "sector_impacts": "Công nghệ AI tiếp tục mở rộng từ phần mềm sang hạ tầng vật lý với các dự án tích hợp chip AI vào vệ tinh SpaceX và cửa khẩu thông minh. Ngược lại, thị trường tài sản số đang đối mặt với áp lực điều chỉnh khi dòng vốn ETF Bitcoin rút ròng kỷ lục, phản ánh tâm lý thận trọng của nhà đầu tư trước các biến động vĩ mô."
       },
-      "content": "Bức tranh 48 giờ qua được chi phối bởi sự thận trọng của dòng chú ý thị trường và nỗ lực ổn định vĩ mô tại Việt Nam. Bitcoin ETF ghi nhận dòng tiền rút kỷ lục 6,2 tỷ USD, cho thấy nhà đầu tư tổ chức đang tái định vị danh mục trước những bất ổn vĩ mô. Tại Việt Nam, VN-Index phục hồi mạnh mẽ nhờ nhóm ngân hàng, trong khi các chính sách mới về quản lý tài sản mã hóa và thuế thương mại điện tử bắt đầu có hiệu lực, tạo ra khung pháp lý rõ ràng hơn cho thị trường. Các dự án hạ tầng trọng điểm, đặc biệt là việc tháo gỡ 429 công trình tồn đọng tại TP.HCM, đang được đẩy nhanh như một nhiệm vụ chính trị cấp bách để thúc đẩy tăng trưởng. Trong lĩnh vực công nghệ, sự chú ý dồn vào các biện pháp an ninh AI của Anthropic và phiên điều trần của CEO Nvidia Jensen Huang, cho thấy ngành bán dẫn và AI đang bước vào giai đoạn kiểm soát chặt chẽ hơn về an ninh và quản trị.",
+      "content": "Sự ra đi của Warren Buffett ở tuổi 96 đã khép lại một kỷ nguyên đầu tư giá trị, để lại đế chế Berkshire Hathaway trị giá 1.200 tỷ USD và những câu hỏi lớn về tương lai quyền kiểm soát tập đoàn. Sự kiện này không chỉ là mất mát của giới tài chính mà còn đặt ra những suy ngẫm về triết lý đầu tư bền vững trong bối cảnh thị trường biến động. Tại Việt Nam, nền kinh tế đang tập trung vào các mục tiêu tăng trưởng cuối năm với việc đẩy mạnh giải ngân đầu tư công và hoàn thiện hạ tầng. Các dự án như cửa khẩu thông minh tại Lào Cai hay việc tháo gỡ vướng mắc tại sân bay Long Thành cho thấy nỗ lực cụ thể hóa các mục tiêu phát triển hạ tầng chiến lược. Trong khi đó, hệ thống ngân hàng Việt Nam đang cho thấy sức chống chịu tốt khi Techcombank huy động thành công 1,45 tỷ USD từ thị trường quốc tế, khẳng định niềm tin của các định chế tài chính toàn cầu. Ngân hàng Nhà nước cũng đang chủ động điều hành chính sách tiền tệ, sẵn sàng can thiệp thị trường ngoại tệ để hỗ trợ thanh khoản cuối năm. Công nghệ AI tiếp tục là điểm sáng với sự ra đời của các mô hình mã nguồn mở mới từ Amazon và Google, cùng các dự án ứng dụng AI vào logistics và quản lý thị trường chứng khoán tại Việt Nam, cho thấy sự chuyển dịch mạnh mẽ sang nền kinh tế số.",
       "representative_sources": [
         {
-          "title": "Bitcoin ETFs Post Record $6.2B in November Outflows",
-          "source": "cointelegraph_com",
-          "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "excerpt": "Dòng tiền rút ròng kỷ lục phản ánh tâm lý thận trọng của nhà đầu tư tổ chức đối với tài sản rủi ro."
+          "title": "Warren Buffett qua đời ở tuổi 96",
+          "source": "vietnamnet_vn",
+          "url": "https://vietnamnet.vn/ty-phu-huyen-thoai-warren-buffett-qua-doi-2580914.html"
+        },
+        {
+          "title": "Techcombank huy động thành công 1,45 tỷ USD vốn quốc tế",
+          "source": "thanhnien_vn",
+          "url": "https://thanhnien.vn/techcombank-huy-dong-thanh-cong-145-ti-usd-thu-hut-nguon-von-quoc-te-vao-viet-nam-185261202202246226.htm"
+        },
+        {
+          "title": "Moody’s nâng xếp hạng tín nhiệm quốc gia và 13 ngân hàng Việt Nam",
+          "source": "dantri_com_vn",
+          "url": "https://dantri.com.vn/kinh-doanh/moodys-ratings-nang-xep-hang-tin-nhiem-cua-agribank-tu-ba2-len-ba1-20261202085857777.htm"
+        },
+        {
+          "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
+          "source": "cafef_vn",
+          "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
+          "excerpt": "CEO PNJ thừa nhận sai lầm chính sách trong việc xử lý yêu cầu thu đổi sản phẩm của khách hàng."
+        },
+        {
+          "title": "Bộ Tài chính nghiên cứu cơ chế bảo lãnh cho người bị tạm hoãn xuất cảnh",
+          "source": "dantri_com_vn",
+          "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-nghien-cuu-co-che-bao-lanh-cho-nguoi-bi-tam-hoan-xuat-canh-20261202151153493.htm",
+          "excerpt": "Bộ Tài chính nghiên cứu cơ chế bảo lãnh thuế cho người bị tạm hoãn xuất cảnh."
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "Quản lý thuế TMĐT và tài sản số",
-          "why_mentioned": "Các quy định mới về thuế và phòng chống rửa tiền được áp dụng đồng loạt từ tháng 12.",
-          "evidence_hint": "Nhiều bài báo từ Cafef, Dantri và Vietnamnet cùng đưa tin về kho dữ liệu 14 tỷ giao dịch."
+          "topic": "Sự ra đi của Warren Buffett",
+          "why_mentioned": "Tin tức nổi bật nhất trên toàn cầu, tác động tâm lý lớn đến thị trường tài chính.",
+          "evidence_hint": "Xuất hiện trên hầu hết các báo lớn quốc tế và Việt Nam."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Vụ án Shark Thủy",
-          "why_hot": "Số lượng bị hại lớn và hậu quả tài chính nghiêm trọng gây chấn động dư luận.",
-          "impact": "Ảnh hưởng trực tiếp đến hàng nghìn nhà đầu tư cá nhân và uy tín của các doanh nghiệp giáo dục.",
-          "evidence_hint": "Các bài báo từ Cafef cập nhật chi tiết về phiên tòa và khả năng khắc phục hậu quả."
+          "topic": "Huy động vốn quốc tế của Techcombank",
+          "why_hot": "Thương vụ quy mô lớn, ảnh hưởng tích cực đến thanh khoản hệ thống ngân hàng.",
+          "impact": "Tăng cường uy tín và năng lực thu xếp vốn của ngân hàng Việt Nam.",
+          "evidence_hint": "Được nhiều báo kinh tế lớn đưa tin chi tiết."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Siết chặt an ninh AI",
-          "why_watch": "Các công ty AI hàng đầu như Anthropic đang chủ động trì hoãn ra mắt mô hình mới để tăng cường an toàn."
+          "signal": "Dịch chuyển dòng vốn từ tài sản đầu cơ sang hạ tầng AI",
+          "why_watch": "Phản ánh sự thay đổi khẩu vị rủi ro của nhà đầu tư toàn cầu."
         }
       ],
       "watch_next": [
-        "Diễn biến giá Bitcoin và tài sản số",
-        "Phản ứng của thị trường với các văn bản thuế mới",
-        "Tiến độ giải ngân đầu tư công tại TP.HCM",
-        "Thông tin mới từ phiên điều trần của Nvidia"
+        "Phản ứng của thị trường tài chính sau sự kiện Warren Buffett",
+        "Diễn biến tỷ giá và thanh khoản ngân hàng Việt Nam",
+        "Các văn bản chính sách về tài sản mã hóa tại Việt Nam"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "Bitcoin ETF ghi nhận dòng tiền rút kỷ lục 6,2 tỷ USD",
-        "one_sentence": "Dòng tiền rút ròng kỷ lục trong tháng 11 cao hơn 37,5% so với kỷ lục trước đó, cho thấy sự dịch chuyển vốn mạnh mẽ khỏi tài sản rủi ro.",
-        "why_it_matters": "Phản ánh xu hướng rút vốn mạnh mẽ của nhà đầu tư tổ chức khỏi tài sản rủi ro trong bối cảnh vĩ mô bất ổn.",
-        "watch_next": "Theo dõi phản ứng của thị trường tiền số trong 24-72 giờ tới.",
+        "title": "Warren Buffett qua đời ở tuổi 96",
+        "one_sentence": "Sự ra đi của huyền thoại đầu tư Warren Buffett để lại đế chế Berkshire Hathaway trị giá 1.200 tỷ USD, đặt ra những câu hỏi về tương lai quyền kiểm soát tập đoàn dưới thời Greg Abel.",
+        "why_it_matters": "Sự kiện tài chính quan trọng nhất toàn cầu trong 48 giờ qua, ảnh hưởng lớn đến tâm lý thị trường.",
+        "watch_next": "Phản ứng của thị trường chứng khoán Mỹ và tương lai quản trị tại Berkshire Hathaway.",
         "source_urls": [
-          "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "https://vietnamnet.vn/ty-phu-huyen-thoai-warren-buffett-qua-doi-2580914.html"
         ]
       },
       {
         "rank": 2,
-        "title": "Bộ Tài chính siết quản lý thuế thương mại điện tử",
-        "one_sentence": "Cơ quan thuế đã xây dựng kho dữ liệu với hơn 14 tỷ giao dịch, tập trung định danh và thu thuế tại nguồn đối với người bán hàng online và KOLs.",
-        "why_it_matters": "Tác động trực tiếp đến hàng triệu cá nhân kinh doanh và thay đổi cách quản lý thuế trong kỷ nguyên số.",
-        "watch_next": "Các văn bản hướng dẫn chi tiết về việc thực thi thuế đối với KOL/KOC.",
+        "title": "Techcombank huy động thành công 1,45 tỷ USD vốn quốc tế",
+        "one_sentence": "Techcombank hoàn tất khoản vay hợp vốn quốc tế lớn nhất năm 2026 với sự tham gia của 28 định chế tài chính, khẳng định uy tín và năng lực thu xếp vốn của ngân hàng Việt Nam.",
+        "why_it_matters": "Thương vụ huy động vốn quy mô lớn, tác động tích cực đến thanh khoản hệ thống ngân hàng Việt Nam.",
+        "watch_next": "Tác động của nguồn vốn ngoại đến lãi suất và thanh khoản hệ thống ngân hàng cuối năm.",
         "source_urls": [
-          "https://cafef.vn/thu-truong-bo-tai-chinh-yeu-cau-siet-quan-ly-thue-voi-nguoi-ban-hang-online-cac-kol-koc-188261201145748891.chn"
+          "https://thanhnien.vn/techcombank-huy-dong-thanh-cong-145-ti-usd-thu-hut-nguon-von-quoc-te-vao-viet-nam-185261202202246226.htm"
         ]
       },
       {
         "rank": 3,
-        "title": "Fed tăng lãi suất tháng 12: Thị trường lo ngại",
-        "one_sentence": "Xác suất Fed tăng lãi suất trong cuộc họp ngày 8-9/12 được định giá ở mức khoảng 99%, gây áp lực lên các tài sản rủi ro toàn cầu.",
-        "why_it_matters": "Đây là sự kiện vĩ mô quan trọng nhất ảnh hưởng đến dòng chú ý thị trường và tâm lý nhà đầu tư.",
-        "watch_next": "Các báo cáo việc làm sắp tới và phản ứng của thị trường chứng khoán.",
+        "title": "Moody’s nâng xếp hạng tín nhiệm quốc gia và 13 ngân hàng Việt Nam",
+        "one_sentence": "Moody's nâng xếp hạng tín nhiệm của Việt Nam lên Ba1 và thực hiện hành động xếp hạng tích cực đối với 13 ngân hàng, phản ánh năng lực hỗ trợ hệ thống ngân hàng của Chính phủ đã được cải thiện.",
+        "why_it_matters": "Tác động trực tiếp đến uy tín quốc gia và khả năng huy động vốn của hệ thống ngân hàng Việt Nam.",
+        "watch_next": "Khả năng tiếp cận vốn quốc tế của các ngân hàng được nâng hạng.",
         "source_urls": [
-          "https://vietnamnet.vn/fed-tang-lai-suat-thang-12-vi-sao-thi-truong-lo-ngai-2580424.html"
+          "https://dantri.com.vn/kinh-doanh/moodys-ratings-nang-xep-hang-tin-nhiem-cua-agribank-tu-ba2-len-ba1-20261202085857777.htm"
         ]
       }
     ],
@@ -108,24 +127,24 @@
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự điều chỉnh của các tài sản rủi ro và nỗ lực hoàn thiện hành lang pháp lý tại Việt Nam. Thị trường chứng khoán Việt Nam ghi nhận sự phục hồi nhờ nhóm ngân hàng, trong khi các quy định mới về tài sản mã hóa và thuế thương mại điện tử bắt đầu có hiệu lực, tạo ra khung pháp lý rõ ràng hơn. Các ngân hàng lớn như Techcombank, VPBank và SeABank được Moody's nâng hạng tín nhiệm lên Ba2, phản ánh sự cải thiện về năng lực tài chính và triển vọng kinh tế quốc gia. Tuy nhiên, vụ án Shark Thủy với cáo buộc chiếm đoạt hơn 8.459 tỷ đồng và những khó khăn trong M&A bất động sản vẫn là những điểm nghẽn cần được xử lý dứt điểm để khơi thông nguồn lực.",
+        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự kiện Warren Buffett qua đời, thương vụ huy động vốn quốc tế lớn của Techcombank và các dữ liệu vĩ mô tích cực. Thị trường đang đánh giá lại rủi ro và dòng vốn, trong khi chính sách tiền tệ trong nước tập trung vào việc ổn định thanh khoản cuối năm. Sự phân hóa trong lãi suất ngân hàng và áp lực thu đổi sản phẩm tại PNJ cũng là những điểm đáng chú ý cần theo dõi.",
         "subsector_briefs": [
           {
-            "name": "Tài chính & Ngân hàng",
-            "overview": "Hệ thống ngân hàng Việt Nam đón nhận tín hiệu tích cực từ Moody's, đồng thời siết chặt quản lý phòng chống rửa tiền.",
+            "name": "Tài chính ngân hàng",
+            "overview": "Hệ thống ngân hàng Việt Nam ghi nhận sự cải thiện về uy tín quốc tế thông qua các thương vụ huy động vốn lớn và việc Moody's nâng xếp hạng tín nhiệm.",
             "key_points": [
-              "Moody's nâng hạng tín nhiệm cho nhiều ngân hàng lớn",
-              "Luật mới về tài sản mã hóa có hiệu lực từ 1/12"
+              "Techcombank huy động 1,45 tỷ USD",
+              "Moody's nâng hạng 13 ngân hàng Việt Nam"
             ],
             "key_story_titles": [
-              "Moody’s nâng xếp hạng tín nhiệm VPBank lên Ba2"
+              "Techcombank huy động thành công 1,45 tỷ USD vốn quốc tế"
             ],
             "representative_sources": [
               {
-                "title": "Moody’s nâng xếp hạng VPBank lên Ba2, thêm lợi thế trên thị trường quốc tế",
-                "source": "baochinhphu_vn",
-                "url": "https://baochinhphu.vn/moodys-nang-xep-hang-vpbank-len-ba2-them-loi-the-tren-thi-truong-quoc-te-102261201113506613.htm",
-                "excerpt": "Việc nâng hạng phản ánh sự cải thiện trong năng lực hỗ trợ hệ thống ngân hàng của Chính phủ Việt Nam."
+                "title": "Techcombank huy động thành công 1,45 tỉ USD, thu hút nguồn vốn quốc tế vào Việt Nam",
+                "source": "thanhnien_vn",
+                "url": "https://thanhnien.vn/techcombank-huy-dong-thanh-cong-145-ti-usd-thu-hut-nguon-von-quoc-te-vao-viet-nam-185261202202246226.htm",
+                "excerpt": "Thương vụ huy động vốn quốc tế lớn nhất năm 2026 của một ngân hàng Việt Nam."
               }
             ]
           }
@@ -134,29 +153,30 @@
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Tài chính & Ngân hàng",
-            "title": "Vụ án Shark Thủy và hậu quả tài chính",
-            "summary": "Nguyễn Ngọc Thủy đối mặt với cáo buộc chiếm đoạt hơn 8.459 tỷ đồng của hơn 10.000 bị hại. Đây là vụ án kinh tế gây chấn động dư luận với số lượng bị hại lớn và khả năng khắc phục hậu quả rất thấp do bị cáo khai không còn tài sản.",
+            "sub_sector": "Tài chính doanh nghiệp",
+            "title": "Áp lực thanh khoản tại PNJ",
+            "summary": "Công ty Vàng bạc đá quý Phú Nhuận (PNJ) đang đối mặt với khủng hoảng niềm tin và thanh khoản khi nghĩa vụ thu đổi sản phẩm vượt xa giá trị hàng tồn kho khả dụng, buộc CEO Phan Quốc Công phải thừa nhận sai lầm chính sách.",
             "main_developments": [
-              "Bị cáo Nguyễn Ngọc Thủy thừa nhận sai phạm trong điều hành và chỉ đạo thực hiện 26.000 hợp đồng không có thật.",
-              "Tính đến ngày 5/10, bị cáo mới nộp 2,02 tỷ đồng để khắc phục hậu quả.",
-              "Phiên tòa đang tập trung làm rõ hành vi đưa hối lộ và chiếm đoạt tài sản của các bị cáo."
+              "Giá trị sản phẩm thuộc phạm vi thu đổi tăng lên gần 26.000 tỷ đồng tính đến cuối tháng 11.",
+              "Hàng tồn kho khả dụng chỉ còn khoảng 8.300 tỷ đồng sau khi trừ tài sản bảo đảm ngân hàng.",
+              "Công ty đang xây dựng phương án dùng hàng tồn kho để bù đắp quyền lợi cho khách hàng thay vì tiền mặt."
             ],
-            "why_it_matters": "Vụ án ảnh hưởng trực tiếp đến hàng nghìn nhà đầu tư cá nhân và đặt ra yêu cầu cấp bách về quản trị rủi ro trong các doanh nghiệp giáo dục.",
+            "why_it_matters": "Vấn đề tài chính doanh nghiệp nghiêm trọng ảnh hưởng trực tiếp đến quyền lợi người tiêu dùng và uy tín của một trong những doanh nghiệp bán lẻ vàng bạc lớn nhất Việt Nam.",
             "affected_groups": [
-              "Nhà đầu tư cá nhân",
-              "Doanh nghiệp giáo dục"
+              "Nhà đầu tư PNJ",
+              "Người tiêu dùng",
+              "Hệ thống ngân hàng cho vay"
             ],
             "watch_next": [
-              "Kết quả tuyên án của tòa án",
-              "Khả năng thu hồi tài sản để bồi thường cho bị hại"
+              "Phương án xử lý hàng tồn kho của PNJ",
+              "Phản ứng của khách hàng và cơ quan quản lý"
             ],
             "representative_sources": [
               {
-                "title": "Chiếm đoạt hơn 8.459 tỉ, Shark Thủy 'đi vay, đi mượn' được hơn 2 tỉ khắc phục hậu quả",
+                "title": "CEO PNJ: Không đủ tiền mua lại vàng, kim cương, phải tính phương án đổi hàng",
                 "source": "cafef_vn",
-                "url": "https://cafef.vn/chiem-doat-hon-8459-ti-shark-thuy-di-vay-di-muon-duoc-hon-2-ti-khac-phuc-hau-qua-188261201141913171.chn",
-                "excerpt": "Bị cáo thừa nhận không còn tài sản để khắc phục hậu quả cho hơn 10.000 bị hại."
+                "url": "https://cafef.vn/ceo-pnj-khong-du-tien-mua-lai-vang-kim-cuong-phai-tinh-phuong-an-doi-hang-188261202213516144.chn",
+                "excerpt": "CEO PNJ thừa nhận sai lầm chính sách trong việc xử lý yêu cầu thu đổi sản phẩm của khách hàng."
               }
             ]
           }
@@ -165,84 +185,24 @@
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ & AI 48h qua tập trung vào các biện pháp an ninh và quản trị. Anthropic đã chủ động trì hoãn việc huấn luyện mô hình mới để tăng cường an toàn sau khi phát hiện lỗ hổng trong tiêu chuẩn mã hóa hậu lượng tử, trong khi CEO Nvidia Jensen Huang phải đối mặt với các phiên điều trần tại Hạ viện Mỹ về chuỗi cung ứng chip. Tại Việt Nam, các tập đoàn lớn như Foxconn và Chery tiếp tục mở rộng đầu tư, khẳng định vị thế trung tâm sản xuất công nghệ khu vực. Tuy nhiên, an ninh mạng vẫn là thách thức lớn khi các vụ tấn công mã độc tống tiền tại Việt Nam tăng gấp 8 lần trong 2 năm qua, đòi hỏi các doanh nghiệp phải nâng cao năng lực phòng thủ.",
-        "subsector_briefs": [],
-        "story_dossiers": [
-          {
-            "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "AI & Bán dẫn",
-            "title": "Nvidia và thách thức chuỗi cung ứng toàn cầu",
-            "summary": "CEO Nvidia Jensen Huang đang đối mặt với các phiên điều trần kín tại Hạ viện Mỹ liên quan đến chuỗi cung ứng chip AI và các cáo buộc buôn lậu công nghệ. Sự kiện này phản ánh căng thẳng địa chính trị trong ngành bán dẫn và áp lực quản trị đối với tập đoàn công nghệ lớn nhất thế giới.",
-            "main_developments": [
-              "Jensen Huang điều trần về mối quan hệ với các đối tác nghi ngờ gián điệp Trung Quốc.",
-              "Quốc hội Mỹ điều tra cáo buộc công ty Megaspeed buôn lậu chip Nvidia vào Trung Quốc.",
-              "Nvidia cân nhắc cải tổ Hội đồng quản trị để khôi phục niềm tin của nhà đầu tư."
-            ],
-            "why_it_matters": "Các phiên điều trần có thể dẫn đến những thay đổi trong chính sách xuất khẩu chip AI của Mỹ, ảnh hưởng trực tiếp đến doanh thu và vị thế của Nvidia.",
-            "affected_groups": [
-              "Ngành bán dẫn",
-              "Nhà đầu tư công nghệ"
-            ],
-            "watch_next": [
-              "Kết luận từ các ủy ban Hạ viện Mỹ",
-              "Diễn biến giá cổ phiếu Nvidia"
-            ],
-            "representative_sources": []
-          }
-        ]
-      },
-      {
-        "code": "news",
-        "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự & Chính trị ghi nhận các bước tiến ngoại giao quan trọng, đặc biệt là quan hệ Việt Nam - Vatican và chuyến thăm của lãnh đạo Triều Tiên tới Trung Quốc. Trong nước, Chính phủ đẩy mạnh các dự án hạ tầng trọng điểm với tổng vốn 162.000 tỷ đồng và định hướng phát triển Phú Quốc thành trung tâm y tế hàng đầu thế giới. Các chính sách an sinh xã hội cho đồng bào dân tộc thiểu số cũng được chú trọng thông qua các nghị định vay vốn ưu đãi mới, khẳng định cam kết của Chính phủ trong việc giảm nghèo bền vững và phát triển kinh tế vùng sâu vùng xa.",
-        "subsector_briefs": [],
-        "story_dossiers": [
-          {
-            "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "Ngoại giao & Hạ tầng",
-            "title": "Định hướng phát triển Phú Quốc",
-            "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm định hướng xây dựng Phú Quốc thành đô thị biển đảo đẳng cấp quốc tế, trung tâm y tế và đổi mới sáng tạo hàng đầu thế giới. Đây là chiến lược quốc gia nhằm tạo ra một đặc khu kinh tế có sức lan tỏa lớn sau APEC 2027.",
-            "main_developments": [
-              "Nghiên cứu cơ chế đặc thù để thu hút bác sĩ giỏi và công nghệ y tế tiên tiến.",
-              "Triển khai 21 dự án phục vụ APEC 2027 với tổng vốn hơn 186.000 tỷ đồng.",
-              "Chắt lọc bài học từ Singapore, Dubai và Thâm Quyến để phát triển đô thị xanh và có bản sắc."
-            ],
-            "why_it_matters": "Định hướng này không chỉ nâng tầm vị thế của Phú Quốc mà còn tạo ra động lực tăng trưởng mới cho kinh tế Việt Nam thông qua du lịch và y tế chất lượng cao.",
-            "affected_groups": [
-              "Nhà đầu tư quốc tế",
-              "Người dân Phú Quốc"
-            ],
-            "watch_next": [
-              "Các văn bản về cơ chế đặc thù cho Phú Quốc",
-              "Tiến độ các dự án phục vụ APEC 2027"
-            ],
-            "representative_sources": []
-          }
-        ]
-      },
-      {
-        "code": "trends",
-        "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng & Đời sống 48h qua phản ánh sự quan tâm đến sức khỏe và tiêu dùng cuối năm. Tháng khuyến mại tập trung quốc gia đã chính thức bắt đầu, kích cầu tiêu dùng dịp Tết với mức giảm giá lên tới 100%. Trong khi đó, các nghiên cứu y học mới về dị ứng và phụ gia thực phẩm đang thu hút sự chú ý của cộng đồng, đặc biệt là cảnh báo về Xanthan Gum. Xu hướng người trẻ tìm đến vật lý trị liệu tại bệnh viện thay vì spa cũng cho thấy sự thay đổi trong hành vi chăm sóc sức khỏe, ưu tiên tính chuyên môn và bảo hiểm y tế.",
+        "sector_thesis": "Công nghệ & AI trong 48 giờ qua nổi bật với cuộc đua mô hình AI mã nguồn mở và các dự án hạ tầng công nghệ cao tại Việt Nam. Sự hợp tác giữa các tập đoàn công nghệ lớn và các dự án cửa khẩu thông minh cho thấy AI đang dần trở thành nền tảng cốt lõi cho sản xuất và logistics. Tuy nhiên, các vấn đề về an ninh quốc gia và kiểm soát xuất khẩu chip vẫn là những thách thức lớn đối với các tập đoàn công nghệ toàn cầu.",
         "subsector_briefs": [
           {
-            "name": "Sức khỏe & Tiêu dùng",
-            "overview": "Người tiêu dùng Việt Nam đang thay đổi thói quen chăm sóc sức khỏe và chi tiêu cuối năm.",
+            "name": "AI và Bán dẫn",
+            "overview": "Các tập đoàn công nghệ lớn như Amazon và Google đang đẩy mạnh mô hình AI mã nguồn mở, trong khi Nvidia đối mặt với áp lực pháp lý về an ninh quốc gia.",
             "key_points": [
-              "Tháng khuyến mại tập trung quốc gia bắt đầu",
-              "Người trẻ chuộng vật lý trị liệu tại bệnh viện"
+              "Amazon ra mắt mô hình Ergo",
+              "Nvidia đối mặt với áp lực pháp lý tại Mỹ"
             ],
             "key_story_titles": [
-              "Cả nước bước vào tháng khuyến mại tập trung quốc gia"
+              "Amazon và Google đồng loạt ra mắt mô hình AI mã nguồn mở"
             ],
             "representative_sources": [
               {
-                "title": "Cả nước bước vào tháng khuyến mại, doanh nghiệp được giảm giá tới 100%",
-                "source": "dantri_com_vn",
-                "url": "https://dantri.com.vn/kinh-doanh/ca-nuoc-buoc-vao-thang-khuyen-mai-doanh-nghiep-duoc-giam-gia-toi-100-20261201154348081.htm",
-                "excerpt": "Chương trình diễn ra từ 1/12/2026 đến 5/1/2027, kích cầu tiêu dùng dịp cuối năm."
+                "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+                "source": "decrypt_co",
+                "url": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+                "excerpt": "Amazon và Google DeepMind cùng công bố các mô hình AI mã nguồn mở mới."
               }
             ]
           }
@@ -251,109 +211,139 @@
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Sức khỏe & Tiêu dùng",
-            "title": "Thay đổi tư duy về dị ứng và sức khỏe",
-            "summary": "Nghiên cứu mới từ Đại học Griffith đề xuất dị ứng có thể bắt nguồn từ sự suy giảm năng lượng trong tế bào rào cản thay vì hệ miễn dịch. Đồng thời, các cảnh báo về phụ gia thực phẩm Xanthan Gum gây viêm ruột đang thay đổi cách người tiêu dùng lựa chọn thực phẩm hằng ngày.",
+            "sub_sector": "Hạ tầng công nghệ",
+            "title": "Dự án cửa khẩu thông minh tại Lào Cai",
+            "summary": "Dự án cửa khẩu thông minh Kim Thành với vốn đầu tư 860 tỷ đồng chính thức được khởi công, ứng dụng phương tiện tự hành IGV và trí tuệ nhân tạo để tối ưu hóa quy trình thông quan hàng hóa giữa Việt Nam và Trung Quốc.",
             "main_developments": [
-              "Protein AHR được xác định là 'phanh phân tử' ngăn cản sự phục hồi thần kinh.",
-              "Xanthan Gum làm suy yếu hàng rào bảo vệ ruột và gây ra phản ứng viêm.",
-              "Người trẻ Việt chuyển hướng sang vật lý trị liệu tại bệnh viện để đảm bảo chuyên môn."
+              "Tổng mức đầu tư dự án là 860 tỷ đồng trên diện tích 9,38 ha.",
+              "Sử dụng phương tiện tự hành IGV để vận chuyển container hai chiều.",
+              "Ứng dụng AI để quản lý và tối ưu hóa luồng hàng hóa qua cửa khẩu."
             ],
-            "why_it_matters": "Những phát hiện này thay đổi tư duy y học về căn nguyên bệnh tật và thúc đẩy người dân chú trọng hơn đến an toàn thực phẩm và chăm sóc sức khỏe chuyên sâu.",
+            "why_it_matters": "Đây là dự án hạ tầng công nghệ trọng điểm, có tác động trực tiếp đến hiệu quả logistics xuyên biên giới và thúc đẩy thương mại Việt Nam - Trung Quốc.",
             "affected_groups": [
-              "Người tiêu dùng",
-              "Bệnh nhân"
+              "Doanh nghiệp logistics",
+              "Cơ quan hải quan",
+              "Doanh nghiệp xuất nhập khẩu"
             ],
             "watch_next": [
-              "Các nghiên cứu tiếp theo về phụ gia thực phẩm",
-              "Xu hướng chăm sóc sức khỏe tại bệnh viện"
+              "Tiến độ thi công hạ tầng",
+              "Hiệu quả vận hành thực tế của phương tiện tự hành"
+            ],
+            "representative_sources": []
+          }
+        ]
+      },
+      {
+        "code": "news",
+        "name": "Thời sự & Chính trị",
+        "sector_thesis": "Thời sự & Chính trị trong 48 giờ qua tập trung vào các hoạt động ngoại giao cấp cao, chỉ đạo điều hành của Chính phủ và các vấn đề hành chính được dư luận quan tâm. Việt Nam đang đẩy mạnh hợp tác quốc tế và hoàn thiện các cơ chế chính sách để tháo gỡ vướng mắc cho người dân và doanh nghiệp. Đồng thời, các diễn biến địa chính trị tại Trung Đông tiếp tục gây áp lực lên thị trường năng lượng toàn cầu.",
+        "subsector_briefs": [],
+        "story_dossiers": [
+          {
+            "rank": 1,
+            "depth_level": "deep",
+            "sub_sector": "Chính sách hành chính",
+            "title": "Cơ chế bảo lãnh thuế cho người bị tạm hoãn xuất cảnh",
+            "summary": "Bộ Tài chính đang nghiên cứu cơ chế bảo lãnh nghĩa vụ thuế để tạo điều kiện cho người nộp thuế bị tạm hoãn xuất cảnh có thể ra nước ngoài, nhằm tháo gỡ vướng mắc hành chính gây bức xúc dư luận trong thời gian qua.",
+            "main_developments": [
+              "Bộ Tài chính phối hợp với Bộ Công an tìm giải pháp tháo gỡ vướng mắc.",
+              "Nghiên cứu cơ chế bảo lãnh thực hiện nghĩa vụ thuế cho người bị tạm hoãn xuất cảnh.",
+              "Tích hợp thông tin tạm hoãn xuất cảnh trên ứng dụng VNeID để người dân chủ động xử lý."
+            ],
+            "why_it_matters": "Giải quyết vấn đề hành chính gây bức xúc dư luận, ảnh hưởng đến quyền lợi công dân và tạo điều kiện thuận lợi cho người nộp thuế chủ động xử lý nghĩa vụ tài chính.",
+            "affected_groups": [
+              "Người nộp thuế",
+              "Cơ quan quản lý thuế",
+              "Cơ quan quản lý xuất nhập cảnh"
+            ],
+            "watch_next": [
+              "Thời điểm ban hành cơ chế bảo lãnh",
+              "Hiệu quả triển khai trên ứng dụng VNeID"
             ],
             "representative_sources": [
               {
-                "title": "Scientists may have discovered the hidden root cause of allergies",
-                "source": "sciencedaily_com",
-                "url": "https://sciencedaily.com/releases/2026/11/261128014255.htm"
+                "title": "Bộ Tài chính nghiên cứu cơ chế bảo lãnh cho người bị tạm hoãn xuất cảnh",
+                "source": "dantri_com_vn",
+                "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-nghien-cuu-co-che-bao-lanh-cho-nguoi-bi-tam-hoan-xuat-canh-20261202151153493.htm",
+                "excerpt": "Bộ Tài chính nghiên cứu cơ chế bảo lãnh thuế cho người bị tạm hoãn xuất cảnh."
               }
             ]
           }
         ]
+      },
+      {
+        "code": "trends",
+        "name": "Xu hướng & Đời sống",
+        "sector_thesis": "Xu hướng & Đời sống trong 48 giờ qua ghi nhận các sự kiện văn hóa số, xu hướng tiêu dùng lành mạnh và các thay đổi trong chính sách xã hội. Người tiêu dùng ngày càng quan tâm đến sức khỏe và các trải nghiệm số, trong khi các chính sách mới về quản lý xã hội đang được điều chỉnh để phù hợp với thực tế. Các sự kiện văn hóa lớn cũng thu hút sự quan tâm của công chúng, góp phần thúc đẩy tiêu dùng nội địa.",
+        "subsector_briefs": [],
+        "story_dossiers": []
       }
     ],
     "watchlist_24_72h": [
       {
         "theme": "Thị trường tài chính",
-        "what_to_watch": "Diễn biến giá Bitcoin và các tài sản số sau đợt rút vốn kỷ lục.",
-        "why": "Tâm lý nhà đầu tư tổ chức đang thay đổi mạnh mẽ."
+        "what_to_watch": "Phản ứng của thị trường sau sự kiện Warren Buffett",
+        "why": "Tác động tâm lý lớn đến nhà đầu tư toàn cầu."
       },
       {
-        "theme": "Chính sách thuế",
-        "what_to_watch": "Các văn bản hướng dẫn thực thi thuế đối với thương mại điện tử.",
-        "why": "Tác động trực tiếp đến hàng triệu cá nhân kinh doanh."
+        "theme": "Chính sách tiền tệ",
+        "what_to_watch": "Diễn biến tỷ giá và thanh khoản ngân hàng Việt Nam",
+        "why": "Ảnh hưởng trực tiếp đến hoạt động kinh doanh cuối năm."
       },
       {
-        "theme": "Hạ tầng Việt Nam",
-        "what_to_watch": "Tiến độ giải ngân đầu tư công và tháo gỡ dự án tại TP.HCM.",
-        "why": "Đây là nhiệm vụ chính trị cấp bách để thúc đẩy tăng trưởng."
+        "theme": "Tài sản số",
+        "what_to_watch": "Các văn bản chính sách về tài sản mã hóa tại Việt Nam",
+        "why": "Định hình khung pháp lý cho thị trường tài sản số."
       },
       {
-        "theme": "An ninh công nghệ",
-        "what_to_watch": "Thông tin mới từ phiên điều trần của CEO Nvidia Jensen Huang.",
-        "why": "Ảnh hưởng đến chuỗi cung ứng chip AI toàn cầu."
+        "theme": "Warren Buffett qua đời ở tuổi 96",
+        "what_to_watch": "Phản ứng của thị trường chứng khoán Mỹ và tương lai quản trị tại Berkshire Hathaway.",
+        "why": "Sự kiện tài chính quan trọng nhất toàn cầu trong 48 giờ qua, ảnh hưởng lớn đến tâm lý thị trường."
       },
       {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bitcoin ETF ghi nhận dòng tiền rút kỷ lục 6,2 tỷ USD trong tháng 11",
-        "why": "Phản ánh xu hướng rút vốn mạnh mẽ của nhà đầu tư tổ chức khỏi tài sản rủi ro."
+        "theme": "Techcombank huy động thành công 1,45 tỷ USD vốn quốc tế",
+        "what_to_watch": "Tác động của nguồn vốn ngoại đến lãi suất và thanh khoản hệ thống ngân hàng cuối năm.",
+        "why": "Thương vụ huy động vốn quy mô lớn, tác động tích cực đến thanh khoản hệ thống ngân hàng Việt Nam."
       },
       {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "VN-Index phục hồi mạnh mẽ nhờ nhóm ngân hàng và Vingroup",
-        "why": "Phản ánh tâm lý thị trường tích cực đầu tháng 12 và vai trò trụ cột của nhóm ngân hàng."
-      },
-      {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "TP.HCM yêu cầu tháo gỡ 429 công trình, dự án tồn đọng trước ngày 15/12",
-        "why": "Đây là chỉ đạo hành chính quan trọng ảnh hưởng trực tiếp đến nguồn cung bất động sản và tốc độ giải ngân đầu tư công tại trung tâm kinh tế lớn nhất cả nước."
+        "theme": "Moody’s nâng xếp hạng tín nhiệm quốc gia và 13 ngân hàng Việt Nam",
+        "what_to_watch": "Khả năng tiếp cận vốn quốc tế của các ngân hàng được nâng hạng.",
+        "why": "Tác động trực tiếp đến uy tín quốc gia và khả năng huy động vốn của hệ thống ngân hàng Việt Nam."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "SpaceX phủ nhận cáo buộc Iran sử dụng Starlink cho mục đích quân sự",
-        "why": "Sự kiện địa chính trị quan trọng liên quan đến công nghệ vệ tinh và an ninh quốc gia Mỹ."
+        "what_to_watch": "Sự ra đi của huyền thoại đầu tư Warren Buffett ở tuổi 96",
+        "why": "Sự kiện tài chính quan trọng nhất trong 48 giờ qua, ảnh hưởng tâm lý toàn cầu."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Giá vàng miếng và vàng nhẫn SJC đồng loạt giảm 800.000 đồng/lượng",
-        "why": "Phản ánh biến động trực tiếp của tài sản trú ẩn trong bối cảnh vĩ mô toàn cầu."
+        "what_to_watch": "Warren Buffett qua đời ở tuổi 96, để lại di sản tài chính khổng lồ",
+        "why": "Sự kiện tài chính toàn cầu quan trọng nhất trong 48 giờ qua."
       },
       {
-        "theme": "Công nghệ & AI",
-        "what_to_watch": "Anthropic trì hoãn huấn luyện mô hình AI mới để tăng cường an ninh",
-        "why": "Động thái quan trọng của một công ty AI hàng đầu nhằm thiết lập tiêu chuẩn an toàn cho ngành."
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Khánh Hòa kêu gọi đầu tư khu đô thị hỗn hợp Bắc Vân Phong",
+        "why": "Dự án hạ tầng trọng điểm có tác động lớn đến kinh tế vùng Duyên hải Nam Trung Bộ."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Warren Buffett qua đời ở tuổi 96: Di sản của nhà đầu tư huyền thoại",
+        "why": "Sự kiện tài chính quan trọng nhất toàn cầu trong 48 giờ qua, ảnh hưởng lớn đến tâm lý thị trường."
       }
     ],
     "source_desk": [
       {
-        "topic": "Tài chính & Ngân hàng",
+        "topic": "Tài chính",
         "representative_sources": [
           {
-            "title": "Moody’s nâng xếp hạng VPBank lên Ba2, thêm lợi thế trên thị trường quốc tế",
-            "source": "baochinhphu_vn",
-            "url": "https://baochinhphu.vn/moodys-nang-xep-hang-vpbank-len-ba2-them-loi-the-tren-thi-truong-quoc-te-102261201113506613.htm"
-          }
-        ]
-      },
-      {
-        "topic": "Thời sự & Chính trị",
-        "representative_sources": [
-          {
-            "title": "Thúc đẩy chuyến thăm Việt Nam của Giáo hoàng Leo XIV",
-            "source": "tienphong_vn",
-            "url": "https://tienphong.vn/thuc-day-chuyen-tham-viet-nam-cua-giao-hoang-leo-xiv-post1899230.tpo"
+            "title": "Techcombank huy động thành công 1,45 tỉ USD, thu hút nguồn vốn quốc tế vào Việt Nam",
+            "source": "thanhnien_vn",
+            "url": "https://thanhnien.vn/techcombank-huy-dong-thanh-cong-145-ti-usd-thu-hut-nguon-von-quoc-te-vao-viet-nam-185261202202246226.htm"
           }
         ]
       }
     ],
-    "gaps_and_limits": "Thiếu thông tin chi tiết về tác động thực tế của các chính sách thuế mới đối với người bán hàng nhỏ lẻ tại Việt Nam.",
+    "gaps_and_limits": "Thiếu thông tin chi tiết về phản ứng của các ngân hàng trung ương lớn ngoài Fed; cần theo dõi thêm tác động thực tế của các quy định mới về thuế thương mại điện tử tại Việt Nam.",
     "notable_articles": []
   }
 }
