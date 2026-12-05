@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T11:08:30.389086+00:00",
+  "generated_at": "2026-12-05T03:26:19.586951+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 827419,
+    "estimated_input_tokens": 720867,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
-    "api_calls": 2,
+    "api_calls": 1,
     "refetch_urls": false,
-    "input_article_count": 659,
-    "sent_article_count": 659,
+    "input_article_count": 577,
+    "sent_article_count": 577,
     "window": {
-      "end_date": "2026-12-04",
+      "end_date": "2026-12-05",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,108 +25,85 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các biến động trọng yếu về an ninh mạng, thị trường tài chính và chính sách kinh tế Việt Nam trong 48 giờ qua.",
+    "editor_note": "Bản tin tổng hợp các biến động tài chính, công nghệ và chính sách hạ tầng trong 48 giờ qua, tập trung vào sự dịch chuyển dòng vốn và các quyết định điều hành trọng yếu.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Trong 48 giờ qua, bức tranh toàn cầu bị chi phối bởi cảnh báo an ninh mạng từ NSA về rủi ro AI đối với các tiêu chuẩn mã hóa truyền thống, gây ra làn sóng bán tháo mạnh trên thị trường tài sản số. Bitcoin đã rơi xuống mức thấp nhất trong 28 tháng, buộc các định chế tài chính lớn phải khẩn cấp nâng cấp hạ tầng bảo mật. Tại Việt Nam, trọng tâm điều hành chuyển dịch sang giai đoạn tăng tốc kinh tế cuối năm, với các quyết sách quan trọng về tái cấu trúc thị trường chứng khoán, tháo gỡ vướng mắc dự án bất động sản và đẩy mạnh hạ tầng phục vụ APEC 2027.",
-        "most_mentioned": "Chủ đề an ninh mạng và rủi ro mã hóa hậu lượng tử đang được nhắc đến dày đặc trên các nguồn tin công nghệ và tài chính quốc tế. Các tập đoàn như Nvidia, OpenAI và Coinbase đang chịu áp lực lớn về việc nâng cấp hạ tầng bảo mật, trong khi các nhà hoạch định chính sách Mỹ gia tăng giám sát đối với chuỗi cung ứng chip AI.",
-        "top_stories": "Câu chuyện nổi bật nhất là phiên điều trần của CEO Nvidia Jensen Huang trước Quốc hội Mỹ về cáo buộc tuân thủ xuất khẩu chip và các vấn đề an ninh quốc gia. Tại Việt Nam, việc hợp nhất hai sàn giao dịch chứng khoán HOSE và HNX cùng các chính sách thuế đất mới đang là tâm điểm thu hút sự quan tâm của giới đầu tư.",
-        "sector_impacts": "Tác động của các biến động thị trường đang lan tỏa đến thị trường tài chính Việt Nam thông qua áp lực tỷ giá và nhu cầu huy động vốn ngoại của các ngân hàng thương mại. Trong khi đó, các dự án hạ tầng trọng điểm như sân bay Long Thành và cao tốc Quảng Ngãi - Kon Tum đang được Chính phủ giám sát chặt chẽ để đảm bảo tiến độ."
+        "main_picture": "Trong 48 giờ qua, thị trường tài chính thị trường chứng kiến sự dịch chuyển dòng vốn mạnh mẽ từ các tài sản rủi ro sang tài sản trú ẩn, trong khi ngành công nghệ bán dẫn đối mặt với những thách thức lớn về quản trị và an ninh quốc gia. Tại Việt Nam, trọng tâm chính sách tập trung vào việc tháo gỡ vướng mắc hạ tầng giao thông và cải cách thủ tục thuế để hỗ trợ doanh nghiệp, kiều bào trong giai đoạn cuối năm.",
+        "most_mentioned": "Bitcoin và thị trường tiền mã hóa là chủ đề được nhắc đến nhiều nhất sau cú sập giá mạnh dưới mốc 50.000 USD, kéo theo lo ngại về an ninh mật mã trước sự phát triển của máy tính lượng tử. Song song đó, các phiên điều trần của CEO Nvidia Jensen Huang tại Quốc hội Mỹ cũng thu hút sự chú ý lớn từ giới đầu tư công nghệ.",
+        "top_stories": "Câu chuyện nổi bật nhất là sự đối lập giữa đà giảm của tài sản số và sự phục hồi của giá vàng, phản ánh tâm lý thận trọng của nhà đầu tư. Tại Việt Nam, việc Quốc hội thông qua chủ trương đầu tư 3 dự án cao tốc trọng điểm và nỗ lực của Cục Thuế trong việc hỗ trợ kiều bào là những điểm nhấn chính về chính sách.",
+        "sector_impacts": "Ngành bán dẫn đang chịu áp lực kiểm soát xuất khẩu chặt chẽ hơn, trong khi ngành bất động sản Việt Nam tiếp tục quá trình tái cấu trúc với các đợt phát hành trái phiếu lớn và nỗ lực tháo gỡ pháp lý tại các địa phương.",
+        "watch_24_72h": "000-50.000 USD, phản ứng của thị trường vàng trước dữ liệu kinh tế Mỹ, tiến độ các dự án cao tốc mới được phê duyệt và các văn bản hướng dẫn về tài sản số tại Việt Nam."
       },
-      "content": "Bức tranh 48 giờ qua cho thấy sự giao thoa giữa rủi ro công nghệ thị trường và nỗ lực ổn định kinh tế nội địa. Cảnh báo của NSA về lỗ hổng mã hóa do AI đã làm thay đổi khẩu vị rủi ro của nhà đầu tư, khiến xu hướng tài sản từ các tài sản đầu cơ sang các lĩnh vực có nền tảng thực. Tại Việt Nam, Chính phủ đang đẩy mạnh các chính sách khơi thông nguồn lực, từ việc tháo gỡ vướng mắc cho các dự án bất động sản tồn đọng đến việc tái cấu trúc thị trường chứng khoán nhằm nâng cao chất lượng niêm yết. Các doanh nghiệp lớn như Techcombank và Vietravel Airlines cũng đang tích cực mở rộng quy mô thông qua huy động vốn quốc tế, phản ánh sự tự tin nhất định vào triển vọng tăng trưởng kinh tế trong năm 2027.",
+      "content": "Thị trường tài chính thị trường đang trải qua giai đoạn biến động mạnh. Bitcoin ghi nhận mức giảm sâu nhất kể từ năm 2024, với hơn 4 tỷ USD giá trị bị thanh lý, khi nhà đầu tư lo ngại về rủi ro an ninh lượng tử. Ngược lại, giá vàng thế giới tiến sát mốc 3.800 USD/ounce, trở thành kênh trú ẩn an toàn. Tại Mỹ, CEO Nvidia Jensen Huang đối mặt với phiên điều trần căng thẳng tại Quốc hội liên quan đến việc chip AI bị tuồn sang Trung Quốc, gây áp lực lên cổ phiếu công nghệ. Tại Việt Nam, Chính phủ đang đẩy mạnh các chính sách kích cầu cuối năm, tiêu biểu là gói ưu đãi 270 tỷ đồng tại TP.HCM và việc Quốc hội thông qua 3 dự án cao tốc trọng điểm với tổng vốn hơn 162.000 tỷ đồng.",
       "representative_sources": [
         {
-          "title": "Bitcoin lao dốc xuống mức thấp nhất 28 tháng do lo ngại an ninh mạng",
-          "source": "decrypt_co",
-          "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
-        },
-        {
-          "title": "Báo quốc tế kinh ngạc pha cứu người thót tim trên đường ray ở Việt Nam",
-          "source": "tienphong_vn",
-          "url": "https://tienphong.vn/bao-quoc-te-kinh-ngac-pha-cuu-nguoi-thot-tim-tren-duong-ray-o-viet-nam-post1900118.tpo"
-        },
-        {
-          "title": "Toàn bộ cổ phiếu trên HNX giao dịch ngày cuối cùng vào 23.12 trước khi sang HOSE",
-          "source": "thanhnien_vn",
-          "url": "https://thanhnien.vn/toan-bo-co-phieu-tren-hnx-giao-dich-ngay-cuoi-cung-vao-2312-truoc-khi-sang-hose-185261204163439353.htm",
-          "excerpt": "Việc sắp xếp, phân loại cổ phiếu niêm yết tại HOSE sẽ hướng tới 4 mục tiêu chính, trong đó có hình thành cấu trúc thị trường nhiều tầng chất lượng."
-        },
-        {
-          "title": "Cục Thuế bố trí người hỗ trợ đặc biệt cho kiều bào, hủy bỏ tạm hoãn xuất cảnh trong 3-5 phút",
-          "source": "tuoitre_vn",
-          "url": "https://tuoitre.vn/cuc-thue-bo-tri-nguoi-ho-tro-dac-biet-cho-kieu-bao-huy-bo-tam-hoan-xuat-canh-trong-3-5-phut-100261204145210416.htm",
-          "excerpt": "Cục Thuế khẳng định sẽ ưu tiên bố trí nguồn lực tập trung đặc biệt hỗ trợ cho các cá nhân là kiều bào trong quá trình thực hiện nghĩa vụ nộp thuế."
-        },
-        {
-          "title": "Tất cả người dân chú ý: Một xu hướng lây nhiễm HIV đang được Bộ Y tế cảnh báo",
-          "source": "cafef_vn",
-          "url": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-mot-xu-huong-lay-nhiem-hiv-dang-duoc-bo-y-te-canh-bao-188261204145142096.chn",
-          "excerpt": "Lây truyền HIV qua đường tình dục hiện chiếm trên 80% số ca phát hiện mới hằng năm, với nhóm từ 16-39 tuổi chiếm trên 70% tổng số ca nhiễm."
+          "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+          "source": "cryptoslate_com",
+          "url": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation"
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "An ninh mạng và mã hóa hậu lượng tử",
-          "why_mentioned": "Cảnh báo từ NSA và các tập đoàn công nghệ về rủi ro AI đối với mã hóa truyền thống.",
-          "evidence_hint": "Lặp lại dày đặc trên các nguồn tin công nghệ và tài chính quốc tế."
+          "topic": "Bitcoin và tài sản số",
+          "why_mentioned": "Biến động giá mạnh và lo ngại an ninh lượng tử.",
+          "evidence_hint": "Dữ liệu từ Glassnode về mức thanh lý kỷ lục."
+        },
+        {
+          "topic": "CEO Nvidia Jensen Huang",
+          "why_mentioned": "Phiên điều trần tại Quốc hội Mỹ về an ninh và quản trị.",
+          "evidence_hint": "Các báo cáo từ TechCrunch và Wired."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Biến động thị trường tiền số",
-          "why_hot": "Bitcoin lao dốc mạnh nhất 4 năm do lo ngại an ninh mạng.",
-          "impact": "Thị trường tiền số toàn cầu bốc hơi 200 tỷ USD.",
-          "evidence_hint": "Phản ứng dây chuyền từ tin tức an ninh mạng."
+          "topic": "Giá vàng thế giới",
+          "why_hot": "Tiến sát mốc 3.800 USD/ounce.",
+          "impact": "Dòng tiền dịch chuyển từ tài sản rủi ro sang trú ẩn.",
+          "evidence_hint": "Dữ liệu từ Kitco và các báo cáo tài chính."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Chuyển dịch sang mã hóa hậu lượng tử",
-          "why_watch": "Các tổ chức tài chính lớn bắt đầu ưu tiên nâng cấp hạ tầng bảo mật."
+          "signal": "Chuyển đổi mã hóa hậu lượng tử",
+          "why_watch": "Các tổ chức công nghệ đẩy nhanh lộ trình bảo mật."
         }
       ],
       "watch_next": [
-        "Phản ứng của thị trường tiền số",
+        "Giá Bitcoin và thị trường tiền số",
         "Diễn biến giá vàng trong nước",
-        "Tiến độ các dự án hạ tầng trọng điểm"
+        "Tiến độ các dự án cao tốc trọng điểm"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "Bitcoin lao dốc xuống mức thấp nhất 28 tháng do lo ngại an ninh mạng",
-        "one_sentence": "Thị trường tiền số toàn cầu bốc hơi 200 tỷ USD khi các nhà đầu tư hoảng loạn trước cảnh báo của NSA về việc AI có khả năng bẻ khóa các hệ thống mã hóa hiện tại.",
-        "why_it_matters": "Sự kiện chi phối tâm lý thị trường toàn cầu, buộc các định chế tài chính phải đẩy nhanh lộ trình bảo mật hậu lượng tử.",
-        "watch_next": "Biến động giá Bitcoin và phản ứng của các sàn giao dịch lớn.",
+        "title": "Bitcoin giảm mạnh dưới 50.000 USD",
+        "one_sentence": "Thị trường tiền mã hóa ghi nhận mức thanh lý kỷ lục 4 tỷ USD trong 24 giờ do lo ngại rủi ro lượng tử và áp lực bán tháo từ nhà đầu tư dài hạn.",
+        "why_it_matters": "Đây là cú sập giá mạnh nhất kể từ tháng 8/2024, đánh dấu sự dịch chuyển dòng vốn lớn từ tài sản rủi ro sang các kênh trú ẩn an toàn.",
+        "watch_next": "Biến động giá Bitcoin quanh ngưỡng 43.000-50.000 USD và các đề xuất bảo mật hậu lượng tử từ cộng đồng phát triển.",
         "source_urls": [
-          "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
+          "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation"
         ]
       },
       {
         "rank": 2,
-        "title": "CEO Nvidia Jensen Huang điều trần trước Quốc hội Mỹ",
-        "one_sentence": "Jensen Huang đối mặt với phiên điều trần căng thẳng tại Thượng viện Mỹ về các vấn đề an ninh quốc gia, tuân thủ kiểm soát xuất khẩu chip sang Trung Quốc và các cáo buộc đời tư.",
-        "why_it_matters": "Sự kiện ảnh hưởng trực tiếp đến cổ phiếu Nvidia và chính sách kiểm soát xuất khẩu công nghệ của Mỹ.",
-        "watch_next": "Các quyết định pháp lý liên quan đến Nvidia và chính sách xuất khẩu chip của Bộ Thương mại Mỹ.",
-        "source_urls": []
+        "title": "Quốc hội thông qua 3 dự án cao tốc trọng điểm",
+        "one_sentence": "Với tổng vốn đầu tư hơn 162.000 tỷ đồng, ba tuyến cao tốc mới sẽ kết nối các vùng kinh tế trọng điểm, dự kiến hoàn thành vào năm 2031.",
+        "why_it_matters": "Đây là quyết định chiến lược nhằm khơi thông hạ tầng giao thông, tạo động lực tăng trưởng dài hạn cho các tỉnh Lai Châu, Điện Biên và Kon Tum.",
+        "watch_next": "Tiến độ giải phóng mặt bằng và các văn bản hướng dẫn triển khai dự án từ Bộ Giao thông Vận tải.",
+        "source_urls": [
+          "https://baoxaydung.vn/chu-tich-quoc-hoi-ky-ban-hanh-cac-nghi-quyet-ve-chu-truong-dau-tu-3-du-an-cao-toc-192261204185851518.htm"
+        ]
       },
       {
         "rank": 3,
-        "title": "Hợp nhất sàn giao dịch chứng khoán HOSE và HNX",
-        "one_sentence": "Thị trường chứng khoán Việt Nam tái cấu trúc, tập trung toàn bộ cổ phiếu niêm yết về Sở Giao dịch chứng khoán TP.HCM (HOSE) để phân bảng chất lượng từ cuối năm 2026.",
-        "why_it_matters": "Thay đổi cấu trúc hạ tầng quan trọng nhất của thị trường chứng khoán Việt Nam trong năm, hướng tới mục tiêu nâng hạng thị trường.",
-        "watch_next": "Tiến độ phân loại cổ phiếu vào bảng Prime và Standard tại HOSE.",
-        "source_urls": []
-      },
-      {
-        "rank": 4,
-        "title": "Báo quốc tế kinh ngạc pha cứu người thót tim trên đường ray ở Việt Nam",
-        "one_sentence": "",
-        "why_it_matters": "Hành động dũng cảm cứu người của ông Thân Nhơn được truyền thông quốc tế lan tỏa, tạo hiệu ứng tích cực về tinh thần nhân văn.",
-        "watch_next": "Hành động dũng cảm cứu người của ông Thân Nhơn được truyền thông quốc tế lan tỏa, tạo hiệu ứng tích cực về tinh thần nhâ",
+        "title": "CEO Nvidia Jensen Huang đối mặt với phiên điều trần tại Quốc hội Mỹ",
+        "one_sentence": "Ông Jensen Huang bị chất vấn gay gắt về các lỗ hổng kiểm soát xuất khẩu chip AI sang Trung Quốc và những cáo buộc liên quan đến quản trị cá nhân.",
+        "why_it_matters": "Sự kiện ảnh hưởng trực tiếp đến uy tín của tập đoàn bán dẫn lớn nhất thế giới và chính sách kiểm soát công nghệ của Mỹ.",
+        "watch_next": "Phản ứng của Hội đồng quản trị Nvidia và các động thái siết chặt quản lý chip AI từ Chính phủ Mỹ.",
         "source_urls": [
-          "https://tienphong.vn/bao-quoc-te-kinh-ngac-pha-cuu-nguoi-thot-tim-tren-duong-ray-o-viet-nam-post1900118.tpo"
+          "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
         ]
       }
     ],
@@ -134,56 +111,34 @@
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự biến động mạnh của tài sản rủi ro và nỗ lực tái cấu trúc thị trường trong nước. Việc Bitcoin lao dốc do lo ngại an ninh mạng đã kích hoạt làn sóng dịch chuyển dòng chú ý thị trường. Tại Việt Nam, các ngân hàng thương mại đang đẩy mạnh huy động vốn quốc tế, trong khi Chính phủ tập trung tháo gỡ vướng mắc cho các dự án bất động sản và tái cấu trúc thị trường chứng khoán để chuẩn bị cho giai đoạn tăng tốc 2027.",
-        "subsector_briefs": [
-          {
-            "name": "Thị trường vốn và ngân hàng",
-            "overview": "Hệ thống ngân hàng Việt Nam đẩy mạnh huy động vốn ngoại thông qua trái phiếu và vay hợp vốn quốc tế để củng cố nguồn vốn trung dài hạn.",
-            "key_points": [
-              "Techcombank huy động 1,45 tỷ USD",
-              "SHB niêm yết trái phiếu tại Singapore"
-            ],
-            "key_story_titles": [
-              "Các ngân hàng Việt dồn dập huy động tỷ USD vốn quốc tế"
-            ],
-            "representative_sources": [
-              {
-                "title": "Lý do ngân hàng Việt dồn dập huy động tỷ USD vốn quốc tế",
-                "source": "dantri_com_vn",
-                "url": "https://dantri.com.vn/kinh-doanh/ly-do-ngan-hang-viet-don-dap-huy-dong-ty-usd-von-quoc-te-20261203154436964.htm",
-                "excerpt": "Các ngân hàng thương mại Việt Nam đẩy mạnh huy động vốn ngoại thông qua trái phiếu và vay hợp vốn để củng cố nguồn vốn trung dài hạn."
-              }
-            ]
-          }
-        ],
+        "sector_thesis": "Ngành tài chính 48h qua bị chi phối bởi sự phân hóa dòng vốn. Trong khi tài sản số chịu áp lực bán tháo mạnh, vàng tiếp tục khẳng định vị thế trú ẩn. Tại Việt Nam, các chính sách thuế và tín dụng đang được điều chỉnh để hỗ trợ doanh nghiệp cuối năm, trong khi thị trường chứng khoán đối mặt với áp lực rút vốn ngoại. Việc Vinhomes huy động 3.000 tỷ đồng trái phiếu và PNJ thừa nhận sai lầm trong chính sách thu đổi kim cương cho thấy sự tái cấu trúc mạnh mẽ trong các doanh nghiệp lớn.",
+        "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Thị trường chứng khoán",
-            "title": "Tái cấu trúc thị trường chứng khoán Việt Nam",
-            "summary": "Sở Giao dịch chứng khoán Việt Nam thực hiện hợp nhất hai sàn HOSE và HNX, tập trung toàn bộ cổ phiếu niêm yết về HOSE để phân bảng chất lượng, nhằm nâng cao tính minh bạch và hiệu quả của thị trường.",
+            "sub_sector": "Tài chính doanh nghiệp",
+            "title": "Khủng hoảng thu đổi kim cương tại PNJ",
+            "summary": "Tổng giám đốc PNJ Phan Quốc Công thừa nhận sai lầm trong chính sách thu đổi kim cương, gây áp lực lớn lên thanh khoản và niềm tin nhà đầu tư.",
             "main_developments": [
-              "Ngày giao dịch cuối cùng trên HNX dự kiến là 23/12/2026",
-              "Toàn bộ cổ phiếu sẽ được phân loại thành bảng Prime và Standard tại HOSE",
-              "Mục tiêu hình thành cấu trúc thị trường nhiều tầng chất lượng"
+              "Giá trị hàng trang sức kim cương thuộc phạm vi thu đổi tăng lên 26.000 tỷ đồng tính đến 30/11.",
+              "Công ty không đủ nguồn tiền để bảo đảm thanh toán đồng loạt mọi hồ sơ đúng tiến độ."
             ],
-            "why_it_matters": "Đây là bước ngoặt quan trọng trong việc nâng cao chất lượng hàng hóa trên thị trường chứng khoán, thu hút dòng vốn đầu tư nước ngoài và chuẩn bị cho lộ trình nâng hạng thị trường.",
+            "why_it_matters": "Sự kiện ảnh hưởng trực tiếp đến uy tín thương hiệu bán lẻ trang sức lớn nhất Việt Nam và niềm tin của cổ đông.",
             "affected_groups": [
-              "Nhà đầu tư cá nhân",
-              "Công ty chứng khoán",
-              "Doanh nghiệp niêm yết"
+              "Nhà đầu tư PNJ",
+              "Khách hàng sở hữu trang sức kim cương"
             ],
             "watch_next": [
-              "Phản ứng của nhà đầu tư trước ngày giao dịch cuối cùng trên HNX",
-              "Tiêu chí phân loại bảng Prime và Standard"
+              "Phương án bù đắp quyền lợi khách hàng của PNJ",
+              "Diễn biến giá cổ phiếu PNJ trong các phiên tới"
             ],
             "representative_sources": [
               {
-                "title": "Toàn bộ cổ phiếu trên HNX giao dịch ngày cuối cùng vào 23.12 trước khi sang HOSE",
-                "source": "thanhnien_vn",
-                "url": "https://thanhnien.vn/toan-bo-co-phieu-tren-hnx-giao-dich-ngay-cuoi-cung-vao-2312-truoc-khi-sang-hose-185261204163439353.htm",
-                "excerpt": "Việc sắp xếp, phân loại cổ phiếu niêm yết tại HOSE sẽ hướng tới 4 mục tiêu chính, trong đó có hình thành cấu trúc thị trường nhiều tầng chất lượng."
+                "title": "Tổng giám đốc PNJ Phan Quốc Công: ‘Chúng tôi đã sai trong cách xử lý thu đổi sau khủng hoảng’",
+                "source": "tuoitre_vn",
+                "url": "https://tuoitre.vn/tong-giam-doc-pnj-phan-quoc-cong-chung-toi-da-sai-trong-cach-xu-ly-thu-doi-sau-khung-hoang-100261204120057822.htm",
+                "excerpt": "Ông Phan Quốc Công thừa nhận sai lầm trong cách xử lý thu đổi sau khủng hoảng."
               }
             ]
           }
@@ -192,29 +147,48 @@
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ & AI trong 48 giờ qua bị chi phối bởi các vấn đề an ninh mạng và sự giám sát chặt chẽ đối với các tập đoàn công nghệ lớn. Cảnh báo của NSA về rủi ro mã hóa đã thúc đẩy làn sóng chuyển đổi sang mật mã hậu lượng tử. Đồng thời, các ông lớn như Nvidia đang đối mặt với áp lực pháp lý về tuân thủ xuất khẩu chip, trong khi Việt Nam khẳng định vị thế trong chuỗi cung ứng bán dẫn toàn cầu thông qua các sự kiện như SEMIEXPO 2026.",
-        "subsector_briefs": [],
+        "sector_thesis": "Ngành công nghệ 48h qua tập trung vào hai thái cực: sự bùng nổ năng lực tấn công mạng của AI và những rắc rối quản trị tại các tập đoàn bán dẫn lớn. Việc OpenAI công bố năng lực tấn công mạng của GPT-6.2 Astra và các phiên điều trần của Nvidia cho thấy AI đang trở thành biến số địa chính trị quan trọng. Đồng thời, SpaceX đang đẩy mạnh kế hoạch đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink, mở ra cơ hội lớn cho hạ tầng số quốc gia.",
+        "subsector_briefs": [
+          {
+            "name": "Bán dẫn và AI",
+            "overview": "Nvidia đối mặt với áp lực pháp lý và quản trị, trong khi AI tạo sinh đang nâng cao năng lực tấn công mạng.",
+            "key_points": [
+              "CEO Nvidia Jensen Huang điều trần tại Quốc hội Mỹ",
+              "GPT-6.2 Astra phá bài thi an ninh mạng trong 5 giờ",
+              "SpaceX cam kết đầu tư lâu dài tại Việt Nam"
+            ],
+            "key_story_titles": [
+              "CEO Nvidia Jensen Huang đối mặt với phiên điều trần tại Quốc hội Mỹ",
+              "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink"
+            ],
+            "representative_sources": [
+              {
+                "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+                "source": "techcrunch_com",
+                "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
+              }
+            ]
+          }
+        ],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "An ninh mạng",
-            "title": "Cảnh báo an ninh mạng từ NSA và rủi ro mã hóa",
-            "summary": "Cơ quan An ninh Quốc gia Mỹ (NSA) cùng các tập đoàn công nghệ lớn đã đưa ra cảnh báo khẩn cấp về việc AI và máy tính lượng tử có khả năng đe dọa các tiêu chuẩn mã hóa hiện tại, thúc đẩy nhu cầu chuyển đổi sang mật mã hậu lượng tử.",
+            "sub_sector": "Công nghệ không gian",
+            "title": "SpaceX mở rộng đầu tư tại Việt Nam",
+            "summary": "Tập đoàn SpaceX cam kết đầu tư lâu dài, xác định Việt Nam là đối tác chiến lược trong chuỗi cung ứng thiết bị Starlink toàn cầu.",
             "main_developments": [
-              "NSA khuyến cáo các đơn vị vận hành hệ thống an ninh quốc gia đẩy nhanh chuyển đổi sang mật mã hậu lượng tử",
-              "Các tập đoàn công nghệ như Anthropic, OpenAI và Cloudflare ủng hộ hướng dẫn chuyển đổi bảo mật",
-              "Thị trường tiền số chịu áp lực bán tháo do lo ngại về lỗ hổng mã hóa"
+              "SpaceX hướng tới đưa Việt Nam trở thành trung tâm sản xuất thiết bị Starlink trong khu vực.",
+              "Cam kết hợp tác trong các lĩnh vực công nghệ chiến lược như trí tuệ nhân tạo và kinh tế không gian."
             ],
-            "why_it_matters": "Đây là vấn đề an ninh hệ thống toàn cầu, ảnh hưởng trực tiếp đến hạ tầng dữ liệu, tài chính và an ninh quốc gia, buộc các tổ chức phải tái cấu trúc hạ tầng bảo mật.",
+            "why_it_matters": "Dự án công nghệ cao quy mô lớn, có tác động lan tỏa mạnh mẽ đến hạ tầng viễn thông và kinh tế số Việt Nam.",
             "affected_groups": [
-              "Tổ chức tài chính",
-              "Công ty công nghệ",
-              "Chính phủ"
+              "Ngành viễn thông Việt Nam",
+              "Chuỗi cung ứng công nghệ cao"
             ],
             "watch_next": [
-              "Tiến độ chuyển đổi sang mật mã hậu lượng tử tại các ngân hàng",
-              "Phản ứng của thị trường trước các lỗ hổng mã hóa mới"
+              "Lộ trình cụ thể của các dự án sản xuất thiết bị Starlink",
+              "Tỷ lệ nội địa hóa công nghệ trong các dự án hợp tác"
             ],
             "representative_sources": []
           }
@@ -223,81 +197,55 @@
       {
         "code": "news",
         "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự & Chính trị trong 48 giờ qua tập trung vào các hoạt động ngoại giao và chuẩn bị hạ tầng cho các sự kiện quốc tế. Việt Nam đang đẩy mạnh hợp tác công nghệ cao với các tập đoàn như SpaceX và chuẩn bị hạ tầng cho APEC 2027. Bên cạnh đó, các vấn đề dân sinh như hỗ trợ kiều bào trước Tết và công tác nhân sự tại địa phương cũng được Chính phủ quan tâm sát sao.",
+        "sector_thesis": "Thời sự 48h qua ghi nhận các quyết định quan trọng về hạ tầng giao thông tại Việt Nam và những biến động địa chính trị tại Trung Đông. Việc Quốc hội thông qua 3 dự án cao tốc trọng điểm là bước đi chiến lược nhằm thúc đẩy kinh tế vùng, trong khi căng thẳng tại eo biển Hormuz tiếp tục là rủi ro lớn cho an ninh năng lượng. Ngoài ra, các chính sách hỗ trợ kiều bào về nước dịp Tết đang được các cơ quan chức năng ưu tiên giải quyết.",
         "subsector_briefs": [
           {
-            "name": "Ngoại giao và hạ tầng",
-            "overview": "Việt Nam đẩy mạnh hợp tác quốc tế và hoàn thiện hạ tầng giao thông, năng lượng để chuẩn bị cho Hội nghị cấp cao APEC 2027.",
+            "name": "Hạ tầng và Chính sách",
+            "overview": "Quốc hội thông qua các dự án cao tốc trọng điểm, đồng thời đẩy mạnh cải cách thủ tục hành chính.",
             "key_points": [
-              "Tổng thống Tajikistan sắp thăm Việt Nam",
-              "Đẩy mạnh hạ tầng phục vụ APEC 2027"
+              "Thông qua 3 dự án cao tốc trọng điểm",
+              "Cục Thuế mở luồng xanh hỗ trợ kiều bào",
+              "Căng thẳng tại eo biển Hormuz"
             ],
             "key_story_titles": [
-              "Việt Nam đẩy mạnh hạ tầng phục vụ APEC 2027"
+              "Quốc hội thông qua chủ trương đầu tư 3 dự án cao tốc trọng điểm",
+              "Căng thẳng eo biển Hormuz và nỗ lực phá vỡ phong tỏa của Iran"
             ],
             "representative_sources": [
               {
-                "title": "Đổi mới cách làm, thi công đột phá để sân bay Gia Bình và các tuyến kết nối đúng tiến độ, an toàn, chất lượng",
-                "source": "baochinhphu_vn",
-                "url": "https://baochinhphu.vn/doi-moi-cach-lam-thi-cong-dot-pha-de-san-bay-gia-binh-va-cac-tuyen-ket-noi-dung-tien-do-an-toan-chat-luong-102261203134827795.htm",
-                "excerpt": "Chính phủ chỉ đạo quyết liệt việc hoàn thiện hạ tầng giao thông và năng lượng để chuẩn bị cho Hội nghị cấp cao APEC 2027."
+                "title": "Chủ tịch Quốc hội ký ban hành các nghị quyết về chủ trương đầu tư 3 dự án cao tốc",
+                "source": "baoxaydung_vn",
+                "url": "https://baoxaydung.vn/chu-tich-quoc-hoi-ky-ban-hanh-cac-nghi-quyet-ve-chu-truong-dau-tu-3-du-an-cao-toc-192261204185851518.htm",
+                "excerpt": "Nghị quyết đầu tư 3 tuyến cao tốc với tổng vốn hơn 162.000 tỷ đồng."
               }
             ]
           }
         ],
-        "story_dossiers": [
-          {
-            "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "Chính sách dân sinh",
-            "title": "Hỗ trợ kiều bào giải quyết thủ tục thuế trước Tết",
-            "summary": "Cục Thuế triển khai 'luồng xanh' hỗ trợ đặc biệt cho kiều bào gặp vướng mắc về mã số thuế, giúp giải quyết nhanh chóng các thủ tục để kịp thời xuất cảnh và về quê đón Tết Nguyên đán.",
-            "main_developments": [
-              "Cục Thuế bố trí nguồn lực tập trung hỗ trợ kiều bào",
-              "Thời gian hủy bỏ tạm hoãn xuất cảnh được rút ngắn xuống 3-5 phút",
-              "Ưu tiên xử lý các trường hợp người đại diện doanh nghiệp đã ngừng hoạt động"
-            ],
-            "why_it_matters": "Đây là chính sách an sinh quan trọng, thể hiện sự quan tâm của Chính phủ đối với cộng đồng người Việt ở nước ngoài, đặc biệt trong dịp lễ quan trọng nhất năm.",
-            "affected_groups": [
-              "Kiều bào",
-              "Cơ quan thuế"
-            ],
-            "watch_next": [
-              "Hiệu quả triển khai luồng xanh tại các địa phương",
-              "Số lượng kiều bào được hỗ trợ xuất cảnh"
-            ],
-            "representative_sources": [
-              {
-                "title": "Cục Thuế bố trí người hỗ trợ đặc biệt cho kiều bào, hủy bỏ tạm hoãn xuất cảnh trong 3-5 phút",
-                "source": "tuoitre_vn",
-                "url": "https://tuoitre.vn/cuc-thue-bo-tri-nguoi-ho-tro-dac-biet-cho-kieu-bao-huy-bo-tam-hoan-xuat-canh-trong-3-5-phut-100261204145210416.htm",
-                "excerpt": "Cục Thuế khẳng định sẽ ưu tiên bố trí nguồn lực tập trung đặc biệt hỗ trợ cho các cá nhân là kiều bào trong quá trình thực hiện nghĩa vụ nộp thuế."
-              }
-            ]
-          }
-        ]
+        "story_dossiers": []
       },
       {
         "code": "trends",
         "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng & Đời sống trong 48 giờ qua nổi bật với các sự kiện văn hóa - kinh tế như Festival OCOP và các nỗ lực kích cầu du lịch địa phương. Bên cạnh đó, các vấn đề y tế cộng đồng và bảo vệ người tiêu dùng trên nền tảng số cũng được Chính phủ chú trọng thông qua các đề án mới. Các câu chuyện nhân văn và khám phá khoa học cũng thu hút sự quan tâm lớn của công chúng.",
+        "sector_thesis": "Xu hướng 48h qua tập trung vào các hoạt động kích cầu tiêu dùng cuối năm tại TP.HCM và những thay đổi trong đời sống cư dân chung cư. Việc áp dụng công nghệ QR vào mua sắm và các quy định mới về trạm sạc xe điện cho thấy sự chuyển dịch mạnh mẽ sang lối sống số và xanh. Bên cạnh đó, các địa phương đang nỗ lực quảng bá nông sản OCOP và du lịch địa phương để thúc đẩy kinh tế nông thôn, dù vẫn đối mặt với thách thức về chi phí sản xuất và chuyển đổi bền vững.",
         "subsector_briefs": [
           {
-            "name": "Văn hóa và tiêu dùng",
-            "overview": "Các sự kiện văn hóa - kinh tế như Festival OCOP tại TP.HCM đang góp phần thúc đẩy tiêu dùng nội địa và tôn vinh sản phẩm bản địa.",
+            "name": "Tiêu dùng và Đời sống",
+            "overview": "TP.HCM triển khai các chiến dịch kích cầu số hóa, trong khi các quy định mới về hạ tầng chung cư đang được áp dụng.",
             "key_points": [
-              "Festival OCOP Việt Nam 2026",
-              "Kích cầu du lịch địa phương"
+              "TP.HCM kích hoạt chương trình quét QR kích cầu",
+              "Chung cư bắt buộc bố trí trạm sạc xe điện",
+              "Festival OCOP Việt Nam 2026"
             ],
             "key_story_titles": [
-              "Festival OCOP Việt Nam 2026 khai mạc tại TP.HCM"
+              "TP.HCM kích hoạt chương trình quét QR kích cầu mua sắm",
+              "Chung cư bắt buộc bố trí trạm sạc xe điện theo quy chuẩn mới"
             ],
             "representative_sources": [
               {
-                "title": "Phó Thủ tướng Hồ Quốc Dũng dự khai mạc Festival OCOP tại TPHCM",
-                "source": "dantri_com_vn",
-                "url": "https://dantri.com.vn/kinh-doanh/pho-thu-tuong-ho-quoc-dung-du-khai-mac-festival-ocop-tai-tphcm-20261203222330149.htm",
-                "excerpt": "Sự kiện tôn vinh sản phẩm bản địa và kết nối giao thương, thúc đẩy kinh tế nông thôn."
+                "title": "TPHCM đặt mục tiêu phủ 10.000 điểm chạm QR ngay trong tháng 12",
+                "source": "tienphong_vn",
+                "url": "https://tienphong.vn/tphcm-dat-muc-tieu-phu-10000-diem-cham-qr-ngay-trong-thang-12-post1900229.tpo",
+                "excerpt": "TP.HCM triển khai chương trình quét mã QR tại 10.000 điểm chạm để thúc đẩy tiêu dùng."
               }
             ]
           }
@@ -306,29 +254,28 @@
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Y tế cộng đồng",
-            "title": "Cảnh báo xu hướng lây nhiễm HIV ở người trẻ",
-            "summary": "Bộ Y tế cảnh báo về xu hướng lây nhiễm HIV qua đường tình dục đang gia tăng mạnh trong nhóm người trẻ và tại các khu công nghiệp, chiếm trên 80% số ca phát hiện mới hằng năm.",
+            "sub_sector": "Tiêu dùng số",
+            "title": "Chiến dịch kích cầu cuối năm tại TP.HCM",
+            "summary": "TP.HCM triển khai chương trình 'Quét QR - Mở mùa mua sắm' với sự tham gia của 12.000 doanh nghiệp nhằm thúc đẩy tiêu dùng cuối năm.",
             "main_developments": [
-              "Nhóm tuổi 16-39 chiếm trên 70% tổng số ca nhiễm mới",
-              "Lây truyền qua đường tình dục là phương thức chủ đạo",
-              "Cần tăng cường các biện pháp truyền thông và phòng ngừa tại khu công nghiệp"
+              "Triển khai 10.000 điểm chạm QR trên toàn thành phố.",
+              "Kết nối người tiêu dùng với các ưu đãi từ doanh nghiệp và ngân hàng."
             ],
-            "why_it_matters": "Đây là vấn đề y tế cộng đồng cấp thiết, đòi hỏi sự vào cuộc mạnh mẽ của các cơ quan chức năng và sự thay đổi nhận thức của giới trẻ để kiểm soát dịch bệnh.",
+            "why_it_matters": "Đây là hoạt động kinh tế - xã hội quan trọng nhằm đạt mục tiêu tăng trưởng kinh tế hai con số tại trung tâm kinh tế lớn nhất Việt Nam.",
             "affected_groups": [
-              "Giới trẻ",
-              "Công nhân khu công nghiệp"
+              "Doanh nghiệp bán lẻ",
+              "Người tiêu dùng TP.HCM"
             ],
             "watch_next": [
-              "Các chiến dịch truyền thông phòng chống HIV mới",
-              "Số liệu ca nhiễm mới trong quý tới"
+              "Hiệu quả thực tế của chương trình đối với doanh thu bán lẻ",
+              "Khả năng nhân rộng mô hình tại các địa phương khác"
             ],
             "representative_sources": [
               {
-                "title": "Tất cả người dân chú ý: Một xu hướng lây nhiễm HIV đang được Bộ Y tế cảnh báo",
-                "source": "cafef_vn",
-                "url": "https://cafef.vn/tat-ca-nguoi-dan-chu-y-mot-xu-huong-lay-nhiem-hiv-dang-duoc-bo-y-te-canh-bao-188261204145142096.chn",
-                "excerpt": "Lây truyền HIV qua đường tình dục hiện chiếm trên 80% số ca phát hiện mới hằng năm, với nhóm từ 16-39 tuổi chiếm trên 70% tổng số ca nhiễm."
+                "title": "TPHCM đặt mục tiêu phủ 10.000 điểm chạm QR ngay trong tháng 12",
+                "source": "tienphong_vn",
+                "url": "https://tienphong.vn/tphcm-dat-muc-tieu-phu-10000-diem-cham-qr-ngay-trong-thang-12-post1900229.tpo",
+                "excerpt": "Chương trình dự kiến thu hút gần 6 triệu lượt người dân và du khách."
               }
             ]
           }
@@ -338,57 +285,57 @@
     "watchlist_24_72h": [
       {
         "theme": "Thị trường tiền số",
-        "what_to_watch": "Phản ứng của Bitcoin và các tài sản số sau cảnh báo an ninh mạng",
-        "why": "Tác động trực tiếp đến dòng vốn toàn cầu và tâm lý nhà đầu tư."
+        "what_to_watch": "Biến động giá Bitcoin và phản ứng của các doanh nghiệp nắm giữ tài sản số.",
+        "why": "Áp lực thanh lý kỷ lục đang gây rủi ro lớn cho các doanh nghiệp Bitcoin Treasury."
       },
       {
-        "theme": "Chính sách thuế đất",
-        "what_to_watch": "Các văn bản hướng dẫn tiêu chí xác định đất bỏ hoang",
-        "why": "Ảnh hưởng trực tiếp đến thị trường bất động sản và hành vi sử dụng đất."
+        "theme": "Địa chính trị Trung Đông",
+        "what_to_watch": "Diễn biến tại eo biển Hormuz và phản ứng giá dầu Brent.",
+        "why": "Căng thẳng quân sự đe dọa trực tiếp đến an ninh năng lượng toàn cầu."
       },
       {
-        "theme": "Chuỗi cung ứng bán dẫn",
-        "what_to_watch": "Các thông tin mới về hợp tác bán dẫn tại Việt Nam",
-        "why": "Định hình chiến lược phát triển ngành công nghiệp bán dẫn quốc gia."
+        "theme": "Chính sách hạ tầng Việt Nam",
+        "what_to_watch": "Tiến độ triển khai các dự án cao tốc trọng điểm.",
+        "why": "Đây là động lực tăng trưởng kinh tế vùng quan trọng trong giai đoạn tới."
       },
       {
-        "theme": "Hạ tầng giao thông",
-        "what_to_watch": "Tiến độ các dự án sân bay và cao tốc trọng điểm",
-        "why": "Đảm bảo mục tiêu tăng trưởng kinh tế và phục vụ các sự kiện quốc tế."
-      },
-      {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bitcoin lao dốc xuống mức thấp nhất 28 tháng do lo ngại an ninh mạng",
-        "why": "Sự kiện chi phối tâm lý thị trường toàn cầu trong 48 giờ qua."
+        "theme": "Quản trị công nghệ",
+        "what_to_watch": "Kết quả các phiên điều trần của Nvidia và chính sách kiểm soát chip AI.",
+        "why": "Ảnh hưởng trực tiếp đến chuỗi cung ứng bán dẫn và tâm lý nhà đầu tư toàn cầu."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Hà Nội tập trung tháo gỡ vướng mắc 38 dự án tồn đọng, kéo dài trong tháng 12",
-        "why": "Phản ánh nỗ lực của chính quyền trong việc khơi thông nguồn lực kinh tế từ các dự án treo."
+        "what_to_watch": "Bitcoin giảm mạnh dưới 50.000 USD trong bối cảnh lo ngại an ninh mật mã",
+        "why": "Sự kiện quan trọng nhất ảnh hưởng đến tâm lý thị trường tài sản số toàn cầu trong 48 giờ qua."
       },
       {
         "theme": "Kinh tế & Tài chính",
         "what_to_watch": "Giá vàng trong nước tăng mạnh theo đà thế giới",
-        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư và tài sản trú ẩn tại Việt Nam."
+        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư và thị trường tài chính nội địa."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Giá vàng trong nước đảo chiều giảm mạnh sau đợt tăng nóng",
-        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư và người tiêu dùng trong nước."
+        "what_to_watch": "Tháo gỡ vướng mắc dự án BĐS kéo dài tại Bắc Ninh và Đắk Lắk",
+        "why": "Phản ánh nỗ lực của chính quyền trong việc khơi thông nguồn lực đất đai và xử lý các dự án treo."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Thị trường tiền số chao đảo trước cảnh báo an ninh mạng từ NSA",
-        "why": "Sự kiện tác động trực tiếp đến tài sản rủi ro và an ninh hệ thống tài chính toàn cầu."
+        "what_to_watch": "Giá vàng trong nước biến động mạnh theo thị trường thế giới",
+        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư và người tiêu dùng Việt Nam."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Giá bạc thế giới và trong nước đồng loạt giảm mạnh",
+        "why": "Phản ánh xu hướng thận trọng của nhà đầu tư đối với kim loại quý trong bối cảnh lãi suất toàn cầu chưa hạ nhiệt."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "CEO Nvidia Jensen Huang điều trần trước Quốc hội Mỹ về vấn đề chip bị tuồn sang Trung Quốc",
-        "why": "Sự kiện địa chính trị công nghệ quan trọng ảnh hưởng đến chuỗi cung ứng bán dẫn toàn cầu."
+        "what_to_watch": "Giới công nghệ và Bitcoin chạy đua nâng cấp bảo mật hậu lượng tử",
+        "why": "Đây là chủ đề kỹ thuật then chốt đang định hình lại chiến lược bảo mật của toàn bộ ngành công nghệ và tài chính số."
       }
     ],
     "source_desk": [],
-    "gaps_and_limits": "Thiếu thông tin chi tiết về các phản ứng chính sách cụ thể của các ngân hàng trung ương lớn đối với rủi ro an ninh mạng ngoài các cảnh báo kỹ thuật.",
+    "gaps_and_limits": "Thiếu thông tin chi tiết về phản ứng cụ thể của các ngân hàng trung ương ngoài Fed đối với biến động tiền mã hóa.",
     "notable_articles": []
   }
 }
