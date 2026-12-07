@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-06T03:04:24.710877+00:00",
+  "generated_at": "2026-12-07T03:09:28.055196+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 557695,
+    "estimated_input_tokens": 556061,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
     "api_calls": 1,
     "refetch_urls": false,
-    "input_article_count": 443,
-    "sent_article_count": 443,
+    "input_article_count": 441,
+    "sent_article_count": 441,
     "window": {
-      "end_date": "2026-12-06",
+      "end_date": "2026-12-07",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,117 +25,137 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các biến động tài chính, công nghệ và chính sách quan trọng trong 48 giờ qua, tập trung vào sự dịch chuyển dòng vốn và các cột mốc hạ tầng số.",
+    "editor_note": "Bản tin tổng hợp các biến động tài chính, công nghệ và chính trị quan trọng trong 48 giờ qua, tập trung vào các tác động thực tế đối với thị trường và chính sách.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Thị trường tài chính thị trường trải qua 48 giờ biến động mạnh khi Bitcoin giảm sâu dưới mốc 42.000 USD, kích hoạt làn sóng thanh lý vị thế phái sinh quy mô lớn. Dòng vốn có xu hướng dịch chuyển sang vàng, đẩy giá kim loại quý này áp sát mốc 3.800 USD/ounce trong bối cảnh dữ liệu việc làm Mỹ yếu đi. Tại Việt Nam, các nỗ lực kích cầu cuối năm đang được đẩy mạnh thông qua các gói tín dụng lớn và chiến dịch tiêu dùng tại TP.HCM, song song với việc hoàn thiện hạ tầng dữ liệu quốc gia.",
-        "most_mentioned": "Chủ đề Bitcoin và tài sản số chiếm ưu thế trong các nguồn tin tài chính, phản ánh tâm lý hoảng loạn của nhà đầu tư trước các lo ngại về bảo mật lượng tử và áp lực bán tháo. Song song đó, các chính sách kích cầu nội địa và hạ tầng số tại Việt Nam cũng là tâm điểm thu hút sự chú ý của giới quan sát.",
-        "top_stories": "Sự kiện Bitcoin thủng mốc 42.000 USD và đà tăng của giá vàng là hai câu chuyện chi phối tâm lý thị trường. Tại Việt Nam, việc vận hành Sàn dữ liệu quốc gia và các gói kích cầu 13.500 tỷ đồng tại TP.HCM cho thấy sự tập trung vào mục tiêu tăng trưởng kinh tế cuối năm.",
-        "sector_impacts": "Biến động tài sản số đang gây áp lực lên các doanh nghiệp có liên quan đến crypto, trong khi đà tăng của vàng phản ánh nhu cầu trú ẩn an toàn. Các chính sách hạ tầng số tại Việt Nam đang tạo ra cơ hội cho các doanh nghiệp công nghệ và logistics."
+        "main_picture": "Trong 48 giờ qua, thị trường tài chính toàn cầu đối mặt với làn sóng bán tháo tài sản số mạnh mẽ, khi Bitcoin rơi xuống dưới ngưỡng 42.000 USD do lo ngại về lỗ hổng an ninh mật mã hậu lượng tử. Sự kiện này không chỉ gây áp lực lên các nhà đầu tư cá nhân mà còn ảnh hưởng trực tiếp đến rủi ro tài chính của các doanh nghiệp lớn như Trump Media. Song song đó, chính phủ các nước, dẫn đầu là Mỹ và Anh, đã bắt đầu can thiệp sâu vào nghiên cứu AI thông qua các quy định kiểm toán an toàn nghiêm ngặt.",
+        "most_mentioned": "Chủ đề an ninh mật mã và rủi ro AI được nhắc đến dày đặc trên các nguồn tin quốc tế, phản ánh sự lo ngại về khả năng các mô hình AI hiện đại có thể giải mã các hệ thống bảo mật truyền thống. Tại Việt Nam, các sự kiện kinh tế như cột mốc thu ngân sách 1 triệu tỷ đồng của TP.HCM và các dự án hạ tầng giao thông trọng điểm đang là tâm điểm thu hút sự quan tâm của giới đầu tư và dư luận.",
+        "top_stories": "Sự kiện Bitcoin thủng đáy 3 năm và các cảnh báo từ NSA về an ninh mật mã hậu lượng tử đang định hình lại kỳ vọng của giới đầu tư. Tại Việt Nam, việc Hà Nội dự kiến phát hành 121.000 tỷ đồng trái phiếu cho 5 tuyến metro là tín hiệu cho thấy quyết tâm đẩy mạnh đầu tư công trong giai đoạn cuối năm 2026.",
+        "sector_impacts": "Các thay đổi chính sách về AI tại Mỹ và Anh đang tạo ra tiền lệ cho quản lý công nghệ toàn cầu, trong khi tại Việt Nam, việc nghiên cứu cơ chế bảo lãnh thuế và đồng bộ dữ liệu đất đai cho thấy nỗ lực tháo gỡ điểm nghẽn hành chính, hỗ trợ doanh nghiệp và người dân.",
+        "watch_24_72h": "HCM, cùng các quyết định chính sách tiền tệ từ Fed trong kỳ họp sắp tới."
       },
-      "content": "Thị trường tài chính 48 giờ qua chứng kiến sự phân hóa rõ rệt khi các tài sản rủi ro như Bitcoin chịu áp lực bán tháo mạnh mẽ, trong khi vàng tiếp tục khẳng định vị thế trú ẩn an toàn. Sự kiện Bitcoin giảm dưới 42.000 USD không chỉ là vấn đề giá cả, mà còn phản ánh nỗi lo ngại về lỗ hổng mật mã học trước sự phát triển của điện toán lượng tử. Tại Việt Nam, bức tranh kinh tế tập trung vào các nỗ lực kích cầu cuối năm với gói tín dụng 13.500 tỷ đồng tại TP.HCM và việc vận hành Sàn dữ liệu quốc gia, cho thấy sự chủ động trong điều hành chính sách. Trong 24–72 giờ tới, nhà đầu tư cần theo dõi sát sao phản ứng của thị trường tiền số tại các ngưỡng hỗ trợ kỹ thuật, biến động giá vàng trong nước và các văn bản hướng dẫn mới về an ninh mạng.",
+      "content": "Thị trường tài sản số đang trải qua giai đoạn điều chỉnh sâu, với Bitcoin mất hơn 66% giá trị từ đỉnh lịch sử do lo ngại về an ninh mật mã và làn sóng bán tháo trên thị trường phái sinh. Sự kiện này không chỉ ảnh hưởng đến các nhà đầu tư cá nhân mà còn tác động trực tiếp đến rủi ro tài chính của các doanh nghiệp lớn như Trump Media, khi công ty này phải bổ sung 25 triệu USD ký quỹ. Trong khi đó, các tập đoàn AI hàng đầu như OpenAI, Anthropic và Google đang phải đối mặt với áp lực từ NSA về việc hạn chế nghiên cứu mật mã học, cho thấy sự can thiệp ngày càng sâu của chính phủ vào lĩnh vực công nghệ cao.\n\nTại Việt Nam, bức tranh kinh tế cuối năm 2026 ghi nhận những gam màu sáng. TP.HCM đạt cột mốc thu ngân sách 1 triệu tỷ đồng, khẳng định vị thế đầu tàu kinh tế. Các dự án hạ tầng như đường sắt đô thị tại Hà Nội và các công trình y tế, giao thông trọng điểm đang được dồn lực thi công. Festival OCOP Việt Nam 2026 cũng đạt doanh thu ấn tượng 400 tỷ đồng, mở ra cơ hội xuất khẩu nông sản và thúc đẩy thương hiệu quốc gia.\n\nTrong 24-72 giờ tới, thị trường sẽ tập trung vào phản ứng của các nhà đầu tư trước biến động của Bitcoin, tiến độ triển khai các dự án hạ tầng trọng điểm tại Việt Nam và các thông tin mới về chính sách quản lý AI toàn cầu.",
       "representative_sources": [
         {
-          "title": "Bitcoin thủng đáy xuống dưới 42.000 USD, mất hơn 66% giá trị và bốc hơi hơn 1.600 tỷ USD vốn hóa kể từ đỉnh lịch sử 126.000 USD tháng 10/2025",
-          "source": "genk_vn",
-          "url": "https://genk.vn/bitcoin-thung-day-xuong-duoi-42000-usd-mat-hon-66-gia-tri-va-boc-hoi-hon-1600-ty-usd-von-hoa-ke-tu-dinh-lich-su-126000-usd-thang-10-2025-16526120608103663.chn",
-          "excerpt": "Bitcoin rơi xuống ngưỡng 42.000 USD, xóa sạch thành quả tăng trưởng từ đầu năm 2024, kích hoạt hiệu ứng domino thanh lý vị thế."
+          "title": "Bitcoin thủng đáy 3 năm: Vì sao chuyên gia khuyên chưa nên bán tháo?",
+          "source": "dantri_com_vn",
+          "url": "https://dantri.com.vn/kinh-doanh/bitcoin-thung-day-3-nam-vi-sao-chuyen-gia-khuyen-chua-nen-ban-thao-20261206001221404.htm",
+          "excerpt": "Bitcoin giảm sâu về vùng 41.800 USD do lo ngại về an ninh mật mã và làn sóng bán tháo trên thị trường phái sinh."
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "Biến động Bitcoin và tài sản số",
-          "why_mentioned": "Sự sụt giảm mạnh gây hoảng loạn và ảnh hưởng đến tâm lý nhà đầu tư toàn cầu.",
-          "evidence_hint": "Lặp lại ở hầu hết các nguồn tin tài chính quốc tế và trong nước."
+          "topic": "Biến động thị trường tiền số",
+          "why_mentioned": "Sự sụt giảm mạnh của Bitcoin và các rủi ro an ninh mật mã liên quan.",
+          "evidence_hint": "Lặp lại trên nhiều nguồn tin tài chính quốc tế và Việt Nam."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Giá vàng tăng vọt",
-          "why_hot": "Dòng vốn trú ẩn đổ vào vàng khi thị trường tài sản số biến động.",
-          "impact": "Ảnh hưởng trực tiếp đến tâm lý nhà đầu tư và chênh lệch giá vàng trong nước.",
-          "evidence_hint": "Được đưa tin bởi nhiều báo lớn như SJC, Dantri, Tuoitre."
+          "topic": "Hạ tầng giao thông Việt Nam",
+          "why_hot": "Các dự án metro và vành đai tại Hà Nội được đẩy mạnh đầu tư.",
+          "impact": "Tác động trực tiếp đến tăng trưởng kinh tế và an sinh xã hội.",
+          "evidence_hint": "Các bài viết về trái phiếu metro và vành đai 4,5."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Chuyển đổi sang mật mã hậu lượng tử",
-          "why_watch": "Các dự án blockchain lớn đang chạy đua nâng cấp bảo mật trước nguy cơ từ máy tính lượng tử."
+          "signal": "Siết chặt quản lý nghiên cứu AI",
+          "why_watch": "Các chính phủ bắt đầu can thiệp vào nghiên cứu mật mã học của các công ty AI."
         }
       ],
       "watch_next": [
-        "Phản ứng của Bitcoin tại vùng hỗ trợ 41.000 - 42.000 USD",
-        "Diễn biến giá vàng SJC trong nước",
-        "Tiến độ giải ngân đầu tư công tại TP.HCM"
+        "Biến động giá Bitcoin và tài sản số",
+        "Tiến độ giải ngân vốn đầu tư công tại các dự án hạ tầng lớn",
+        "Phản ứng của thị trường trước kỳ họp Fed"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "Bitcoin thủng mốc 42.000 USD",
-        "one_sentence": "Thị trường tiền số bốc hơi hơn 1.600 tỷ USD vốn hóa khi làn sóng thanh lý vị thế đòn bẩy diễn ra trên diện rộng, kéo theo nỗi lo về lỗ hổng bảo mật lượng tử.",
-        "why_it_matters": "Sự kiện này đánh dấu bước ngoặt tâm lý nhà đầu tư toàn cầu, chuyển dịch từ tài sản rủi ro sang các kênh trú ẩn truyền thống.",
-        "watch_next": "Theo dõi ngưỡng hỗ trợ 41.000 USD và các thông báo nâng cấp bảo mật từ các dự án blockchain lớn.",
+        "title": "Bitcoin thủng đáy 3 năm do lo ngại an ninh mật mã",
+        "one_sentence": "Bitcoin mất hơn 66% giá trị từ đỉnh lịch sử, thổi bay 1.600 tỷ USD vốn hóa khi nỗi lo về an ninh mật mã hậu lượng tử kích hoạt làn sóng bán tháo.",
+        "why_it_matters": "Sự kiện này đánh dấu bước ngoặt trong tâm lý nhà đầu tư tiền số và đặt ra thách thức lớn về bảo mật trong kỷ nguyên AI.",
+        "watch_next": "Theo dõi phản ứng của các quỹ đầu tư lớn và diễn biến giá tại vùng hỗ trợ 40.000 USD.",
         "source_urls": [
-          "https://genk.vn/bitcoin-thung-day-xuong-duoi-42000-usd-mat-hon-66-gia-tri-va-boc-hoi-hon-1600-ty-usd-von-hoa-ke-tu-dinh-lich-su-126000-usd-thang-10-2025-16526120608103663.chn"
+          "https://dantri.com.vn/kinh-doanh/bitcoin-thung-day-3-nam-vi-sao-chuyen-gia-khuyen-chua-nen-ban-thao-20261206001221404.htm"
         ]
       },
       {
         "rank": 2,
-        "title": "Giá vàng trong nước tăng mạnh theo đà thế giới",
-        "one_sentence": "Giá vàng miếng SJC thiết lập mức cao nhất 3 tuần, đạt 138 triệu đồng/lượng, khi dòng vốn trú ẩn đổ mạnh sau cú sốc từ thị trường tiền số.",
-        "why_it_matters": "Sự phục hồi của vàng phản ánh kỳ vọng Fed giữ nguyên lãi suất và nhu cầu bảo toàn tài sản của nhà đầu tư Việt Nam.",
-        "watch_next": "Theo dõi chênh lệch giá vàng nội - ngoại và dữ liệu việc làm Mỹ trong tuần tới.",
+        "title": "TP.HCM thu ngân sách vượt mốc 1 triệu tỷ đồng",
+        "one_sentence": "Kinh tế TP.HCM phục hồi mạnh mẽ với GRDP ước tăng 10,12%, lần đầu tiên thu ngân sách vượt 1 triệu tỷ đồng, vượt 24,5% dự toán được giao.",
+        "why_it_matters": "Đây là cột mốc quan trọng khẳng định vị thế đầu tàu kinh tế của TP.HCM trong bối cảnh kinh tế Việt Nam đang nỗ lực tăng trưởng cuối năm.",
+        "watch_next": "Theo dõi tiến độ giải ngân vốn đầu tư công và các chính sách hỗ trợ doanh nghiệp trong quý I/2027.",
         "source_urls": [
-          "https://baoxaydung.vn/gia-vang-tang-manh-vang-mieng-sjc-tang-25-trieu-dong-luong-192261205103619448.htm"
+          "https://tienphong.vn/tphcm-lan-dau-thu-ngan-sach-vuot-1-trieu-ty-dong-post1900748.tpo"
         ]
       },
       {
         "rank": 3,
-        "title": "TP.HCM tung gói kích cầu 13.500 tỷ đồng",
-        "one_sentence": "Chiến dịch Shopping Season quy mô lớn với sự tham gia của 12.000 doanh nghiệp nhằm đạt mục tiêu tăng trưởng kinh tế hai con số trong quý cuối năm.",
-        "why_it_matters": "Đây là động thái chính sách quan trọng nhất của trung tâm kinh tế lớn nhất Việt Nam nhằm thúc đẩy tiêu dùng nội địa.",
-        "watch_next": "Theo dõi tiến độ giải ngân tín dụng và hiệu quả của các chương trình khuyến mại tại các trung tâm thương mại.",
-        "source_urls": [
-          "https://vietnamnet.vn/tphcm-tung-goi-uu-dai-270-ty-dong-va-tin-dung-13-500-ty-kich-cau-cuoi-nam-2582000.html"
-        ]
+        "title": "Hà Nội huy động 121.000 tỷ đồng cho 5 tuyến metro",
+        "one_sentence": "Hà Nội dự kiến phát hành hơn 121.667 tỷ đồng trái phiếu trong năm 2027 để đẩy nhanh tiến độ 5 tuyến đường sắt đô thị, với tổng mức đầu tư gần 900.000 tỷ đồng.",
+        "why_it_matters": "Dự án hạ tầng có quy mô vốn lớn nhất lịch sử thủ đô, đóng vai trò then chốt trong việc giải quyết ùn tắc giao thông và thúc đẩy phát triển đô thị.",
+        "watch_next": "Theo dõi tiến độ phát hành trái phiếu và các nhà thầu tham gia dự án.",
+        "source_urls": []
       }
     ],
     "sector_deep_briefs": [
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế & Tài chính 48 giờ qua nổi bật bởi sự điều chỉnh mạnh của tài sản số và đà tăng của vàng. Dòng vốn đang có xu hướng rời bỏ các tài sản đầu cơ cao để tìm đến các kênh trú ẩn an toàn. Tại Việt Nam, chính sách tài chính đang tập trung vào việc kích cầu tiêu dùng và giải ngân đầu tư công, phản ánh nỗ lực đạt mục tiêu tăng trưởng cuối năm trong bối cảnh thị trường bất động sản vẫn đối mặt với thách thức thanh khoản.",
-        "subsector_briefs": [],
-        "story_dossiers": [
+        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự biến động mạnh của thị trường tài sản số và các cột mốc hạ tầng tại Việt Nam. Bitcoin giảm sâu do lo ngại an ninh mật mã, trong khi Việt Nam ghi nhận sự phục hồi kinh tế tích cực với thu ngân sách TP.HCM vượt mốc 1 triệu tỷ đồng. Các dự án hạ tầng trọng điểm như metro tại Hà Nội đang được đẩy mạnh đầu tư, tạo động lực tăng trưởng quan trọng cho giai đoạn cuối năm. Thị trường đang đánh giá lại rủi ro và kỳ vọng chính sách trong bối cảnh lãi suất Fed sắp có quyết định mới.",
+        "subsector_briefs": [
           {
-            "rank": 1,
-            "depth_level": "major",
-            "sub_sector": "Tài sản số",
-            "title": "Cú sốc thanh lý trên thị trường tiền số",
-            "summary": "Thị trường tiền mã hóa toàn cầu chứng kiến sự sụt giảm mạnh khi Bitcoin rơi xuống dưới mốc 42.000 USD, xóa sạch thành quả tăng trưởng từ đầu năm 2024. Áp lực bán tháo ồ ạt đã kích hoạt hiệu ứng domino, khiến hơn 7 tỷ USD vị thế giao dịch bị thanh lý chỉ trong vòng 48 giờ, gây ra tâm lý hoảng loạn cho nhà đầu tư cá nhân và tổ chức.",
-            "main_developments": [
-              "Bitcoin giảm xuống ngưỡng 41.800 USD trước khi xuất hiện lực cầu bắt đáy.",
-              "Tổng vốn hóa thị trường tiền mã hóa bốc hơi hơn 200 tỷ USD.",
-              "Trump Media & Technology Group phải chuyển 25 triệu USD để bổ sung tài sản đảm bảo cho khoản vay Bitcoin."
+            "name": "Thị trường tài sản số",
+            "overview": "Thị trường tiền mã hóa trải qua đợt bán tháo kỷ lục do lo ngại về an ninh mật mã hậu lượng tử và áp lực thanh lý vị thế phái sinh.",
+            "key_points": [
+              "Bitcoin giảm sâu dưới 42.000 USD",
+              "Hơn 3,9 tỷ USD vị thế bị thanh lý trong 24 giờ",
+              "Tác động tiêu cực đến cổ phiếu doanh nghiệp liên quan đến tiền số"
             ],
-            "why_it_matters": "Sự kiện này cho thấy rủi ro đòn bẩy cao trong thị trường crypto và sự nhạy cảm của tài sản số trước các lo ngại về bảo mật lượng tử.",
-            "affected_groups": [
-              "Nhà đầu tư cá nhân",
-              "Sàn giao dịch phái sinh",
-              "Doanh nghiệp có tài sản đảm bảo bằng Bitcoin"
-            ],
-            "watch_next": [
-              "Phản ứng của Bitcoin tại vùng hỗ trợ 41.000 USD",
-              "Các thông báo nâng cấp bảo mật từ các dự án blockchain lớn"
+            "key_story_titles": [
+              "Bitcoin thủng đáy 3 năm và làn sóng bán tháo"
             ],
             "representative_sources": [
               {
-                "title": "Bitcoin thủng mốc 42.000 USD, bốc hơi gần 70% từ đỉnh lịch sử",
+                "title": "Bitcoin thủng đáy 3 năm: Vì sao chuyên gia khuyên chưa nên bán tháo?",
                 "source": "dantri_com_vn",
-                "url": "https://dantri.com.vn/kinh-doanh/bitcoin-thung-moc-42000-usd-boc-hoi-gan-70-tu-dinh-lich-su-20261205140842656.htm",
-                "excerpt": "Phân tích về áp lực bán tháo và hiệu ứng thanh lý vị thế trên thị trường phái sinh."
+                "url": "https://dantri.com.vn/kinh-doanh/bitcoin-thung-day-3-nam-vi-sao-chuyen-gia-khuyen-chua-nen-ban-thao-20261206001221404.htm",
+                "excerpt": "Bitcoin giảm sâu về vùng 41.800 USD do lo ngại về an ninh mật mã và làn sóng bán tháo trên thị trường phái sinh."
+              }
+            ]
+          }
+        ],
+        "story_dossiers": [
+          {
+            "rank": 1,
+            "depth_level": "deep",
+            "sub_sector": "Thị trường tài sản số",
+            "title": "Biến động thị trường tài sản số toàn cầu",
+            "summary": "Thị trường tiền mã hóa đang đối mặt với đợt điều chỉnh mạnh nhất trong 3 năm qua, với Bitcoin mất hơn 66% giá trị từ đỉnh lịch sử. Nguyên nhân chính đến từ nỗi lo ngại về lỗ hổng bảo mật trong mật mã hậu lượng tử và áp lực bán tháo từ các nhà đầu tư dài hạn, gây ra thiệt hại hàng tỷ USD trên thị trường phái sinh.",
+            "main_developments": [
+              "Bitcoin rơi xuống vùng 41.800 USD, thổi bay 1.600 tỷ USD vốn hóa.",
+              "Hơn 3,9 tỷ USD vị thế giao dịch bị thanh lý trong 24 giờ.",
+              "Công ty Trump Media phải bổ sung 25 triệu USD ký quỹ do biến động giá tiền số."
+            ],
+            "why_it_matters": "Sự kiện này phản ánh rủi ro hệ thống khi các tài sản số trở nên gắn kết chặt chẽ với thị trường tài chính truyền thống và các công nghệ mới.",
+            "affected_groups": [
+              "Nhà đầu tư tiền số",
+              "Doanh nghiệp công nghệ",
+              "Thị trường phái sinh"
+            ],
+            "watch_next": [
+              "Phản ứng của các quỹ đầu tư lớn",
+              "Diễn biến giá tại vùng hỗ trợ 40.000 USD"
+            ],
+            "representative_sources": [
+              {
+                "title": "Bitcoin lao dốc, công ty của ông Trump bất ngờ bị ‘call margin’ 25 triệu USD",
+                "source": "genk_vn",
+                "url": "https://genk.vn/bitcoin-lao-doc-cong-ty-cua-ong-trump-bat-ngo-bi-call-margin-25-trieu-usd-165261207080921261.chn",
+                "excerpt": "Sự sụt giảm của Bitcoin kích hoạt lệnh gọi ký quỹ đối với công ty của ông Donald Trump, phản ánh rủi ro của các khoản vay thế chấp bằng tiền số."
               }
             ]
           }
@@ -144,35 +164,57 @@
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ & AI trong 48 giờ qua tập trung vào hạ tầng dữ liệu và an ninh mạng. Việc vận hành Sàn dữ liệu quốc gia tại Việt Nam là bước tiến quan trọng trong chuyển đổi số. Đồng thời, các cảnh báo về lỗ hổng mật mã học từ OpenAI và Anthropic cho thấy tầm quan trọng của việc chuyển đổi sang mật mã hậu lượng tử trong bối cảnh an ninh mạng toàn cầu đang đối mặt với những thách thức mới.",
-        "subsector_briefs": [],
+        "sector_thesis": "Công nghệ & AI trong 48 giờ qua tập trung vào cuộc đua an ninh hậu lượng tử và sự mở rộng hạ tầng bán dẫn toàn cầu. Các tập đoàn lớn như OpenAI, Google và Nvidia đang chịu áp lực từ chính phủ về việc kiểm soát an toàn mô hình AI. Đồng thời, các đột phá trong vật liệu bán dẫn và công nghệ vận tải như tàu cao tốc 400 km/h của Trung Quốc cho thấy sự phát triển không ngừng của công nghệ ứng dụng. Việt Nam cũng đang nỗ lực tham gia chuỗi cung ứng toàn cầu thông qua các cam kết đầu tư từ SpaceX.",
+        "subsector_briefs": [
+          {
+            "name": "An ninh AI và Bán dẫn",
+            "overview": "Cuộc đua an ninh hậu lượng tử đang trở thành ưu tiên hàng đầu của các tập đoàn AI và chính phủ Mỹ.",
+            "key_points": [
+              "NSA siết chặt nghiên cứu mật mã AI",
+              "TSMC nâng vốn đầu tư tại Mỹ lên 265 tỷ USD",
+              "SpaceX cam kết đưa Việt Nam vào chuỗi cung ứng Starlink"
+            ],
+            "key_story_titles": [
+              "Cuộc đua an ninh hậu lượng tử"
+            ],
+            "representative_sources": [
+              {
+                "title": "NSA Weighs Restrictions on AI Cryptography Research",
+                "source": "cointelegraph_com",
+                "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "excerpt": "NSA đang cân nhắc các hạn chế đối với nghiên cứu mật mã học bằng AI do lo ngại về an ninh quốc gia."
+              }
+            ]
+          }
+        ],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "An ninh mạng",
-            "title": "Chạy đua nâng cấp bảo mật hậu lượng tử",
-            "summary": "Trước cảnh báo từ các cơ quan an ninh Mỹ và nghiên cứu từ OpenAI, Anthropic, các dự án blockchain hàng đầu như Bitcoin và Ethereum đang đẩy nhanh lộ trình chuyển đổi sang mật mã học hậu lượng tử. Đây là nỗ lực sống còn nhằm bảo vệ hạ tầng tài chính số trước nguy cơ bị giải mã bởi máy tính lượng tử trong tương lai gần.",
+            "sub_sector": "An ninh AI và Bán dẫn",
+            "title": "Cuộc đua an ninh hậu lượng tử",
+            "summary": "Các tập đoàn AI hàng đầu như OpenAI, Anthropic và Google đang đối mặt với sự giám sát chặt chẽ từ NSA về các nghiên cứu mật mã học. Mối lo ngại chính là các tiến bộ trong AI có thể làm suy yếu các hệ thống bảo mật internet hiện nay, buộc chính phủ Mỹ phải can thiệp để thiết lập các tiêu chuẩn an toàn mới.",
             "main_developments": [
-              "OpenAI và Anthropic xác nhận các mô hình AI đã tìm thấy lỗ hổng trong toán học mật mã nền tảng của Internet.",
-              "Các dự án crypto bắt đầu triển khai các thuật toán kháng lượng tử.",
-              "Công an Việt Nam cảnh báo thủ đoạn lừa đảo mới qua thao tác CAPTCHA."
+              "NSA cân nhắc hạn chế nghiên cứu mật mã học bằng AI.",
+              "Các công ty AI cam kết thuê kiểm toán viên an toàn trước 31/12/2026.",
+              "Google và Mozilla loại bỏ chuẩn mã hóa cũ P-256."
             ],
-            "why_it_matters": "Việc nâng cấp bảo mật là yếu tố then chốt để duy trì niềm tin vào hạ tầng số toàn cầu.",
+            "why_it_matters": "Việc kiểm soát an ninh AI không chỉ là vấn đề kỹ thuật mà còn là vấn đề an ninh quốc gia, ảnh hưởng đến toàn bộ hạ tầng internet toàn cầu.",
             "affected_groups": [
-              "Người dùng internet",
-              "Các dự án blockchain",
-              "Doanh nghiệp tài chính"
+              "Các tập đoàn AI",
+              "Cơ quan an ninh quốc gia",
+              "Người dùng internet"
             ],
             "watch_next": [
-              "Tiến độ triển khai thuật toán kháng lượng tử trên các mạng lưới chính",
-              "Các cảnh báo an ninh mạng mới từ cơ quan chức năng"
+              "Các quy định mới từ chính phủ Mỹ",
+              "Phản ứng của các tập đoàn công nghệ"
             ],
             "representative_sources": [
               {
-                "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-                "source": "techcrunch_com",
-                "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+                "title": "White House says AI labs will hire auditors to ‘monitor model safety’",
+                "source": "thenextweb_com",
+                "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
+                "excerpt": "Các công ty AI lớn đã đồng ý thuê kiểm toán viên an toàn bên ngoài trước cuối năm 2026."
               }
             ]
           }
@@ -181,138 +223,177 @@
       {
         "code": "news",
         "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự & Chính trị 48 giờ qua ghi nhận các diễn biến quan trọng trong quan hệ quốc tế và chính sách hạ tầng trong nước. Việc Tổng thống Nga Putin từ chối dự Thượng đỉnh G20 tại Mỹ cho thấy những giới hạn trong nỗ lực cải thiện quan hệ Nga - Mỹ. Trong nước, Quốc hội quyết chủ trương xây dựng 3 tuyến cao tốc mới, khẳng định quyết tâm đẩy mạnh hạ tầng giao thông kết nối các vùng kinh tế trọng điểm.",
+        "sector_thesis": "Thời sự & Chính trị ghi nhận những biến động lớn tại Trung Đông và chính trường Mỹ. Sự cố quân sự tại eo biển Hormuz và nỗ lực phế truất Thủ tướng Israel Netanyahu đang làm gia tăng căng thẳng khu vực. Tại Mỹ, thông báo nghỉ hưu của Thượng nghị sĩ Chuck Schumer đánh dấu sự thay đổi trong cán cân quyền lực. Tại Việt Nam, các nỗ lực đồng bộ dữ liệu đất đai và thủ tục hành chính vẫn là ưu tiên hàng đầu để tháo gỡ khó khăn cho người dân.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Địa chính trị",
-            "title": "Thay đổi trong quan hệ ngoại giao Nga - Mỹ",
-            "summary": "Việc Tổng thống Nga Vladimir Putin từ chối lời mời dự Thượng đỉnh G20 tại Mỹ cho thấy những giới hạn trong nỗ lực cải thiện quan hệ Nga - Mỹ dưới thời Tổng thống Donald Trump. Thay vào đó, Nga cử Ngoại trưởng Lavrov tham dự, phản ánh chiến lược duy trì kênh đối thoại nhưng tránh các cam kết ngoại giao không có lợi về vấn đề Ukraine.",
+            "sub_sector": "Địa chính trị Trung Đông",
+            "title": "Căng thẳng địa chính trị Trung Đông",
+            "summary": "Khu vực Trung Đông đang đối mặt với sự bất ổn gia tăng sau sự cố quân sự tại eo biển Hormuz và những biến động chính trị sâu sắc tại Israel. Việc Mỹ xác nhận bắn nhầm máy bay F-16 và nỗ lực phế truất Thủ tướng Benjamin Netanyahu đang tạo ra những thách thức mới cho an ninh khu vực.",
             "main_developments": [
-              "Tổng thống Putin từ chối lời mời trực tiếp từ Tổng thống Trump.",
-              "Ngoại trưởng Lavrov sẽ đại diện Nga tham dự hội nghị tại Miami.",
-              "Căng thẳng tại eo biển Hormuz tiếp tục là điểm nóng địa chính trị."
+              "Mỹ xác nhận máy bay F-16 rơi do bắn nhầm.",
+              "Ông Gadi Eisenkot tuyên bố thành lập chính phủ mới tại Israel.",
+              "Khả năng bỏ phiếu tín nhiệm phế truất Thủ tướng Netanyahu."
             ],
-            "why_it_matters": "Sự kiện này ảnh hưởng trực tiếp đến triển vọng đàm phán xung đột Ukraine và ổn định địa chính trị toàn cầu.",
+            "why_it_matters": "Sự bất ổn tại Trung Đông có thể ảnh hưởng trực tiếp đến giá năng lượng toàn cầu và an ninh hàng hải tại eo biển Hormuz.",
             "affected_groups": [
-              "Chính phủ Nga",
-              "Chính phủ Mỹ",
-              "Các nước thành viên G20"
+              "Các quốc gia Trung Đông",
+              "Thị trường năng lượng toàn cầu"
             ],
             "watch_next": [
-              "Phản ứng của Mỹ trước quyết định của Nga",
-              "Diễn biến đàm phán xung đột Ukraine tại G20"
+              "Kết quả bỏ phiếu tín nhiệm tại Israel",
+              "Phản ứng của các bên liên quan tại eo biển Hormuz"
             ],
-            "representative_sources": [
-              {
-                "title": "Vì sao ông Putin không nhận lời mời dự Thượng đỉnh G20 của ông Trump?",
-                "source": "cafef_vn",
-                "url": "https://cafef.vn/vi-sao-ong-putin-khong-nhan-loi-moi-du-thuong-dinh-g20-cua-ong-trump-188261206081346308.chn",
-                "excerpt": "Phân tích về giới hạn trong nỗ lực cải thiện quan hệ Nga - Mỹ."
-              }
-            ]
+            "representative_sources": []
           }
         ]
       },
       {
         "code": "trends",
         "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng & Đời sống 48 giờ qua nổi bật với các hoạt động văn hóa - kinh tế như Lễ hội cá tra Đồng Tháp và Festival OCOP Việt Nam. Sự kết hợp giữa quảng bá nông sản và công nghệ livestream đang trở thành xu hướng chủ đạo trong xúc tiến thương mại. Bên cạnh đó, các sự kiện thể thao như Marathon Quốc tế TP.HCM tiếp tục khẳng định vai trò trong việc quảng bá du lịch và lối sống khỏe mạnh.",
-        "subsector_briefs": [],
+        "sector_thesis": "Xu hướng & Đời sống 48 giờ qua nổi bật với các giải pháp xanh và sự kiện văn hóa kinh tế. Nghiên cứu về vi khuẩn trong kim chi giúp đào thải vi nhựa và các dự án khởi nghiệp từ vỏ cam cho thấy xu hướng bền vững đang lan tỏa. Festival OCOP Việt Nam 2026 thành công rực rỡ, khẳng định sức hút của nông sản Việt và mở ra cơ hội xuất khẩu mới. Đồng thời, các cảnh báo về an ninh tài chính cá nhân và an toàn thực phẩm cũng được cơ quan chức năng đẩy mạnh.",
+        "subsector_briefs": [
+          {
+            "name": "Sức khỏe và Môi trường",
+            "overview": "Các nghiên cứu mới về sức khỏe và giải pháp môi trường đang thu hút sự quan tâm của cộng đồng.",
+            "key_points": [
+              "Vi khuẩn trong kim chi giúp đào thải vi nhựa",
+              "Startup sinh viên biến vỏ cam thành bao bì tự phân hủy",
+              "Cảnh báo lừa đảo qua biên lai chuyển khoản giả"
+            ],
+            "key_story_titles": [
+              "Sự kiện Festival OCOP Việt Nam 2026"
+            ],
+            "representative_sources": [
+              {
+                "title": "This popular fermented food could help flush nanoplastics from your body",
+                "source": "sciencedaily_com",
+                "url": "https://sciencedaily.com/releases/2026/12/261202040834.htm"
+              }
+            ]
+          }
+        ],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Tiêu dùng",
-            "title": "Xu hướng chuyển đổi số trong nông sản",
-            "summary": "Festival OCOP Việt Nam 2026 tại TP.HCM đã chứng minh sức mạnh của chuyển đổi số khi thu hút hơn 30 triệu lượt tương tác trên mạng xã hội. Sự kết hợp giữa các phiên livestream trên TikTok và bán hàng trực tiếp đã giúp các đặc sản vùng miền tiếp cận rộng rãi người tiêu dùng cả nước, tạo ra mô hình xúc tiến thương mại mới hiệu quả.",
+            "sub_sector": "Sức khỏe và Môi trường",
+            "title": "Sự kiện Festival OCOP Việt Nam 2026",
+            "summary": "Festival OCOP Việt Nam 2026 tại TP.HCM đã khép lại với thành công vượt kỳ vọng, thu hút 300.000 lượt khách và đạt doanh thu 400 tỷ đồng. Sự kiện không chỉ tôn vinh nông sản Việt mà còn là cầu nối quan trọng để các chủ thể OCOP tiếp cận thị trường quốc tế và các kênh phân phối hiện đại.",
             "main_developments": [
-              "Bộ Nông nghiệp và Môi trường phối hợp cùng TikTok tổ chức các phiên livestream bán hàng.",
-              "Trung bình mỗi phiên livestream thu hút 1 triệu lượt người xem.",
-              "Các sản phẩm OCOP 5 sao trở thành tâm điểm kết nối cung cầu."
+              "Tổng doanh thu bán hàng và hợp đồng ký kết đạt 400 tỷ đồng.",
+              "Thu hút 300.000 lượt khách tham quan.",
+              "Kết nối đặc sản địa phương với các tập đoàn phân phối lớn."
             ],
-            "why_it_matters": "Đây là bước tiến quan trọng trong việc hiện đại hóa kênh phân phối nông sản, giúp tăng giá trị sản phẩm địa phương.",
+            "why_it_matters": "Sự kiện khẳng định sức hút của thương hiệu nông sản Việt và vai trò của chương trình OCOP trong việc thúc đẩy kinh tế nông thôn.",
             "affected_groups": [
+              "Nông dân",
               "Doanh nghiệp nông nghiệp",
-              "Người tiêu dùng",
-              "Nền tảng thương mại điện tử"
+              "Người tiêu dùng"
             ],
             "watch_next": [
-              "Khả năng duy trì doanh số sau lễ hội",
-              "Mở rộng mô hình livestream cho các sản phẩm nông sản khác"
+              "Tiến độ thực hiện các hợp đồng xuất khẩu",
+              "Kế hoạch tổ chức các kỳ Festival tiếp theo"
             ],
-            "representative_sources": []
+            "representative_sources": [
+              {
+                "title": "4 ngày diễn ra Festival OCOP Việt Nam 2026 thu về gần 400 tỷ đồng",
+                "source": "vietnamnet_vn",
+                "url": "https://vietnamnet.vn/4-ngay-dien-ra-festival-ocop-viet-nam-2026-thu-ve-gan-400-ty-dong-2582541.html",
+                "excerpt": "Sự kiện xúc tiến thương mại nông sản tại TP.HCM ghi nhận sức mua vượt kỳ vọng."
+              }
+            ]
           }
         ]
       }
     ],
     "watchlist_24_72h": [
       {
-        "theme": "Thị trường tiền số",
-        "what_to_watch": "Phản ứng của Bitcoin tại ngưỡng hỗ trợ 41.000 USD",
-        "why": "Xác định xu hướng hồi phục hay tiếp tục bán tháo sau cú sốc thanh lý."
+        "theme": "Thị trường tài sản số",
+        "what_to_watch": "Biến động giá Bitcoin và các thông tin an ninh mật mã mới.",
+        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư và rủi ro tài chính toàn cầu."
       },
       {
-        "theme": "Giá vàng",
-        "what_to_watch": "Diễn biến giá vàng SJC so với thế giới",
-        "why": "Đánh giá nhu cầu trú ẩn và tác động của chính sách tiền tệ Mỹ."
+        "theme": "Hạ tầng Việt Nam",
+        "what_to_watch": "Tiến độ giải ngân vốn đầu tư công và các dự án metro tại Hà Nội.",
+        "why": "Động lực tăng trưởng kinh tế quan trọng cuối năm 2026."
       },
       {
-        "theme": "Địa chính trị",
-        "what_to_watch": "Phản ứng của Mỹ trước quyết định của Nga tại G20",
-        "why": "Ảnh hưởng đến triển vọng đàm phán xung đột Ukraine."
+        "theme": "Địa chính trị Trung Đông",
+        "what_to_watch": "Kết quả bỏ phiếu tín nhiệm tại Israel và tình hình eo biển Hormuz.",
+        "why": "Ảnh hưởng đến an ninh khu vực và giá năng lượng toàn cầu."
       },
       {
-        "theme": "Kích cầu kinh tế",
-        "what_to_watch": "Tiến độ giải ngân đầu tư công tại TP.HCM",
-        "why": "Đánh giá khả năng đạt mục tiêu tăng trưởng cuối năm."
-      },
-      {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bitcoin giảm sâu dưới 42.000 USD, kích hoạt làn sóng thanh lý hơn 7 tỷ USD",
-        "why": "Sự kiện thanh lý quy mô lớn ảnh hưởng trực tiếp đến tâm lý nhà đầu tư toàn cầu."
+        "theme": "Chính sách quản lý AI",
+        "what_to_watch": "Các quy định mới từ chính phủ Mỹ và phản ứng của các tập đoàn công nghệ.",
+        "why": "Định hình tương lai phát triển và an toàn của công nghệ AI."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Giá vàng trong nước tăng vọt theo đà thế giới",
-        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư và dòng vốn trú ẩn trong bối cảnh kinh tế biến động."
+        "what_to_watch": "Thị trường tiền mã hóa chao đảo trước lo ngại an ninh mật mã và làn sóng bán tháo Bitcoin",
+        "why": "Sự kiện ảnh hưởng trực tiếp đến tâm lý thị trường tài sản số toàn cầu và đặt ra thách thức về an ninh mạng trong kỷ nguyên AI."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bitcoin thủng mốc 42.000 USD, vốn hóa bốc hơi hơn 1.600 tỷ USD",
-        "why": "Sự kiện tài chính quan trọng nhất trong 48 giờ qua, ảnh hưởng trực tiếp đến tâm lý nhà đầu tư toàn cầu."
+        "what_to_watch": "Bất động sản Thuận An gia tăng nguồn cung và cạnh tranh chất lượng",
+        "why": "Phản ánh xu hướng chuyển dịch từ cạnh tranh giá sang cạnh tranh chất lượng và chính sách tài chính trong BĐS."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Glucosamine liên quan đến nguy cơ tiến triển sa sút trí tuệ cao hơn 25%",
+        "why": "Tác động trực tiếp đến sức khỏe cộng đồng và thị trường thực phẩm chức năng."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "Các dự án Blockchain chạy đua nâng cấp bảo mật chống lại máy tính lượng tử",
-        "why": "Sự thay đổi mang tính sống còn đối với hạ tầng tài chính số."
+        "what_to_watch": "Các tập đoàn AI và NSA chạy đua với an ninh hậu lượng tử",
+        "why": "Tác động sâu rộng đến hạ tầng bảo mật internet toàn cầu và sự can thiệp của chính phủ vào nghiên cứu AI."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "Vận hành Sàn dữ liệu quốc gia và Nền tảng chuỗi khối",
-        "why": "Bước tiến quan trọng trong hạ tầng dữ liệu số quốc gia."
+        "what_to_watch": "Phát hiện cơ chế di truyền chung trong 20% các loại ung thư",
+        "why": "Đột phá y học có tác động toàn cầu đến phương pháp điều trị ung thư."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "Cảnh báo thủ đoạn đánh cắp thông tin ngân hàng qua thao tác CAPTCHA",
-        "why": "Cảnh báo an ninh mạng cấp thiết cho người dùng tại Việt Nam."
+        "what_to_watch": "Vật liệu bán dẫn mới phá vỡ giới hạn hấp thụ năng lượng mặt trời",
+        "why": "Đột phá quan trọng trong công nghệ năng lượng sạch."
       }
     ],
     "source_desk": [
       {
-        "topic": "Công nghệ & An ninh mạng",
+        "topic": "Tài chính & Tiền số",
         "representative_sources": [
           {
-            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-            "source": "techcrunch_com",
-            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+            "title": "Bitcoin thủng đáy 3 năm: Vì sao chuyên gia khuyên chưa nên bán tháo?",
+            "source": "dantri_com_vn",
+            "url": "https://dantri.com.vn/kinh-doanh/bitcoin-thung-day-3-nam-vi-sao-chuyen-gia-khuyen-chua-nen-ban-thao-20261206001221404.htm"
+          }
+        ]
+      },
+      {
+        "topic": "Công nghệ & AI",
+        "representative_sources": [
+          {
+            "title": "NSA Weighs Restrictions on AI Cryptography Research",
+            "source": "cointelegraph_com",
+            "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          }
+        ]
+      },
+      {
+        "topic": "Kinh tế Việt Nam",
+        "representative_sources": [
+          {
+            "title": "TPHCM lần đầu thu ngân sách vượt 1 triệu tỷ đồng",
+            "source": "tienphong_vn",
+            "url": "https://tienphong.vn/tphcm-lan-dau-thu-ngan-sach-vuot-1-trieu-ty-dong-post1900748.tpo"
           }
         ]
       }
     ],
-    "gaps_and_limits": "Thiếu thông tin chi tiết về các phản ứng chính sách cụ thể của Ngân hàng Nhà nước trước biến động tỷ giá và giá vàng trong nước.",
+    "gaps_and_limits": "Thiếu thông tin chi tiết về tác động cụ thể của các chính sách thuế mới đối với doanh nghiệp nhỏ và vừa tại Việt Nam.",
     "notable_articles": []
   }
 }
