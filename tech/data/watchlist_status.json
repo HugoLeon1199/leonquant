@@ -1,6 +1,6 @@
 {
   "schema_version": "watchlist-status-v1",
-  "generated_at_utc": "2026-12-06T21:22:19.692629+00:00",
+  "generated_at_utc": "2026-12-07T09:55:36.452989+00:00",
   "checked": 26,
   "hit_count": 91,
   "entities": [
@@ -8,8 +8,13 @@
       "entity": "Zhipu/Z.ai",
       "priority": "critical",
       "checked": true,
-      "hit_count": 13,
+      "hit_count": 11,
       "top_links": [
+        {
+          "title": "GitHub repo updated: zai-org/GLM-4",
+          "url": "https://github.com/zai-org/GLM-4",
+          "source_lane": "github_release"
+        },
         {
           "title": "GitHub repo updated: zai-org/Open-AutoGLM",
           "url": "https://github.com/zai-org/Open-AutoGLM",
@@ -21,18 +26,13 @@
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: zai-org/SCAIL-2",
-          "url": "https://github.com/zai-org/SCAIL-2",
-          "source_lane": "github_release"
+          "title": "Hugging Face model updated: PollardWeights/GLM-5.3-Pollard",
+          "url": "https://huggingface.co/PollardWeights/GLM-5.3-Pollard",
+          "source_lane": "huggingface_model"
         },
         {
-          "title": "OpenRouter model listed: z-ai/glm-5.4",
-          "url": "https://openrouter.ai/z-ai/glm-5.4",
-          "source_lane": "model_hub"
-        },
-        {
-          "title": "Hugging Face model updated: mradermacher/Tenet-30B-A3B-GLM4.7-Unslop-v3-GGUF",
-          "url": "https://huggingface.co/mradermacher/Tenet-30B-A3B-GLM4.7-Unslop-v3-GGUF",
+          "title": "Hugging Face model updated: Xylolabs/GLM-4.6V-Flash-Text-GGUF",
+          "url": "https://huggingface.co/Xylolabs/GLM-4.6V-Flash-Text-GGUF",
           "source_lane": "huggingface_model"
         }
       ],
@@ -42,11 +42,11 @@
       "entity": "Qwen/Alibaba",
       "priority": "critical",
       "checked": true,
-      "hit_count": 12,
+      "hit_count": 10,
       "top_links": [
         {
-          "title": "GitHub repo updated: QwenLM/Qwen-Image-2.1",
-          "url": "https://github.com/QwenLM/Qwen-Image-2.1",
+          "title": "GitHub repo updated: QwenLM/Qwen",
+          "url": "https://github.com/QwenLM/Qwen",
           "source_lane": "github_release"
         },
         {
@@ -60,13 +60,13 @@
           "source_lane": "github_release"
         },
         {
-          "title": "Hugging Face model updated: AbrarAlam/disasterm3-qwen2.5vl7b-l0s2-gguf",
-          "url": "https://huggingface.co/AbrarAlam/disasterm3-qwen2.5vl7b-l0s2-gguf",
+          "title": "Hugging Face model updated: hyu-nlp-eva-team-12/20261130_healthbench_pow3r_qwen3-4b_impl-ruscarl_s1_whole_rubric_bf16",
+          "url": "https://huggingface.co/hyu-nlp-eva-team-12/20261130_healthbench_pow3r_qwen3-4b_impl-ruscarl_s1_whole_rubric_bf16",
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Hugging Face model updated: FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
-          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
+          "title": "Hugging Face model updated: hyu-nlp-eva-team-9/20261201_full_credit_bonus_grpo_healthbench_qwen3-4b_fp32master_bf16compute_s42_ppo256_lam0p5",
+          "url": "https://huggingface.co/hyu-nlp-eva-team-9/20261201_full_credit_bonus_grpo_healthbench_qwen3-4b_fp32master_bf16compute_s42_ppo256_lam0p5",
           "source_lane": "huggingface_model"
         }
       ],
@@ -76,11 +76,11 @@
       "entity": "DeepSeek",
       "priority": "critical",
       "checked": true,
-      "hit_count": 4,
+      "hit_count": 7,
       "top_links": [
         {
-          "title": "GitHub repo updated: deepseek-ai/DeepSeek-OCR",
-          "url": "https://github.com/deepseek-ai/DeepSeek-OCR",
+          "title": "GitHub repo updated: deepseek-ai/DeepInfer",
+          "url": "https://github.com/deepseek-ai/DeepInfer",
           "source_lane": "github_release"
         },
         {
@@ -94,9 +94,14 @@
           "source_lane": "github_release"
         },
         {
-          "title": "pytorch/pytorch release: PyTorch 2.15.0 Release",
-          "url": "https://github.com/pytorch/pytorch/releases/tag/v2.15.0",
-          "source_lane": "github_release"
+          "title": "Hugging Face model updated: LazyPranay01/mini-deepseek-ckpts",
+          "url": "https://huggingface.co/LazyPranay01/mini-deepseek-ckpts",
+          "source_lane": "huggingface_model"
+        },
+        {
+          "title": "Hugging Face model updated: manateelazycat/DeepSeek-V4.1-Flash-1017-TensorFold-Zig-Thor-TP2",
+          "url": "https://huggingface.co/manateelazycat/DeepSeek-V4.1-Flash-1017-TensorFold-Zig-Thor-TP2",
+          "source_lane": "huggingface_model"
         }
       ],
       "no_signal_reason": ""
@@ -108,6 +113,11 @@
       "hit_count": 3,
       "top_links": [
         {
+          "title": "Hugging Face model updated: huggingsrajanface/Kimi-K3.1-Pro",
+          "url": "https://huggingface.co/huggingsrajanface/Kimi-K3.1-Pro",
+          "source_lane": "huggingface_model"
+        },
+        {
           "title": "Hugging Face model updated: kimitonatsu/pronunciada",
           "url": "https://huggingface.co/kimitonatsu/pronunciada",
           "source_lane": "huggingface_model"
@@ -116,11 +126,6 @@
           "title": "KI für Mitarbeitergespräche: So bereitest du heikle Gespräche vor",
           "url": "https://t3n.de/news/ki-mitarbeitergespraeche-vorbereitung-coaching-1775092/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
           "source_lane": "frontier_watchlist"
-        },
-        {
-          "title": "Hugging Face model updated: tata5288/Kimi-K3.1-Pro-Abliterated-GGUF",
-          "url": "https://huggingface.co/tata5288/Kimi-K3.1-Pro-Abliterated-GGUF",
-          "source_lane": "huggingface_model"
         }
       ],
       "no_signal_reason": ""
@@ -129,11 +134,21 @@
       "entity": "MiniMax",
       "priority": "high",
       "checked": true,
-      "hit_count": 9,
+      "hit_count": 10,
       "top_links": [
         {
-          "title": "Hugging Face model updated: EnExW/Minimax",
-          "url": "https://huggingface.co/EnExW/Minimax",
+          "title": "Hugging Face model updated: Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+          "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+          "source_lane": "huggingface_model"
+        },
+        {
+          "title": "Hugging Face model updated: taurusduan/MiniMax-H3-Turbo-Lora-ComfyUI",
+          "url": "https://huggingface.co/taurusduan/MiniMax-H3-Turbo-Lora-ComfyUI",
+          "source_lane": "huggingface_model"
+        },
+        {
+          "title": "Hugging Face model updated: taurusduan/Minimax-H3-Turbo-Fusion",
+          "url": "https://huggingface.co/taurusduan/Minimax-H3-Turbo-Fusion",
           "source_lane": "huggingface_model"
         },
         {
@@ -142,19 +157,9 @@
           "source_lane": "model_hub"
         },
         {
-          "title": "Hugging Face model updated: sfumato-ai/MiniMax-H3-NVFP4",
-          "url": "https://huggingface.co/sfumato-ai/MiniMax-H3-NVFP4",
-          "source_lane": "huggingface_model"
-        },
-        {
           "title": "comfyanonymous/ComfyUI release: v0.46.0",
           "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0",
           "source_lane": "github_release"
-        },
-        {
-          "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
-          "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
-          "source_lane": "frontier_watchlist"
         }
       ],
       "no_signal_reason": ""
@@ -174,13 +179,13 @@
       "hit_count": 5,
       "top_links": [
         {
-          "title": "GitHub repo updated: Tencent-Hunyuan/HY-Motion-1.0",
-          "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+          "title": "GitHub repo updated: Tencent-Hunyuan/Hunyuan3D-2",
+          "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: Tencent-Hunyuan/HunyuanWorld-1.0",
-          "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0",
+          "title": "GitHub repo updated: Tencent-Hunyuan/Hunyuan3D-2.1",
+          "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
           "source_lane": "github_release"
         },
         {
@@ -189,13 +194,13 @@
           "source_lane": "github_release"
         },
         {
-          "title": "Hugging Face model updated: ZeyuJiang1/HunyuanImage-3.0-Instruct-Distil-DaRo",
-          "url": "https://huggingface.co/ZeyuJiang1/HunyuanImage-3.0-Instruct-Distil-DaRo",
+          "title": "Hugging Face model updated: Iqsannn/Hunyuan3D-2",
+          "url": "https://huggingface.co/Iqsannn/Hunyuan3D-2",
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Hugging Face model updated: translate-studio/Hunyuan-MT2-1.8B-8bit-MLX",
-          "url": "https://huggingface.co/translate-studio/Hunyuan-MT2-1.8B-8bit-MLX",
+          "title": "Hugging Face model updated: ZeyuJiang1/HunyuanImage-3.0-Instruct-Distil-DaRo",
+          "url": "https://huggingface.co/ZeyuJiang1/HunyuanImage-3.0-Instruct-Distil-DaRo",
           "source_lane": "huggingface_model"
         }
       ],
@@ -216,18 +221,18 @@
       "hit_count": 3,
       "top_links": [
         {
-          "title": "GitHub repo updated: InternLM/Sage-Interaction",
-          "url": "https://github.com/InternLM/Sage-Interaction",
-          "source_lane": "github_release"
-        },
-        {
           "title": "GitHub repo updated: InternLM/Intern-Decision",
           "url": "https://github.com/InternLM/Intern-Decision",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: InternLM/MindSearch",
-          "url": "https://github.com/InternLM/MindSearch",
+          "title": "GitHub repo updated: InternLM/Sage-Interaction",
+          "url": "https://github.com/InternLM/Sage-Interaction",
+          "source_lane": "github_release"
+        },
+        {
+          "title": "GitHub repo updated: InternLM/lmdeploy",
+          "url": "https://github.com/InternLM/lmdeploy",
           "source_lane": "github_release"
         }
       ],
@@ -256,13 +261,13 @@
       "hit_count": 4,
       "top_links": [
         {
-          "title": "Hugging Face model updated: juergengunz/fluxer",
-          "url": "https://huggingface.co/juergengunz/fluxer",
+          "title": "Hugging Face model updated: AST-1320/Flux.2-Klein-9B-BL",
+          "url": "https://huggingface.co/AST-1320/Flux.2-Klein-9B-BL",
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Hugging Face model updated: liseolb9-eng/web2n-flux3-klein-lora",
-          "url": "https://huggingface.co/liseolb9-eng/web2n-flux3-klein-lora",
+          "title": "Hugging Face model updated: juergengunz/fluxer",
+          "url": "https://huggingface.co/juergengunz/fluxer",
           "source_lane": "huggingface_model"
         },
         {
@@ -282,16 +287,11 @@
       "entity": "ComfyUI",
       "priority": "critical",
       "checked": true,
-      "hit_count": 3,
+      "hit_count": 2,
       "top_links": [
         {
-          "title": "Hugging Face model updated: meloncafe/comfyui-models-2",
-          "url": "https://huggingface.co/meloncafe/comfyui-models-2",
-          "source_lane": "huggingface_model"
-        },
-        {
-          "title": "Hugging Face model updated: meloncafe/comfyui-models",
-          "url": "https://huggingface.co/meloncafe/comfyui-models",
+          "title": "Hugging Face model updated: strangelab/Lucida-FP16-ComfyUI-RMBG",
+          "url": "https://huggingface.co/strangelab/Lucida-FP16-ComfyUI-RMBG",
           "source_lane": "huggingface_model"
         },
         {
@@ -342,6 +342,11 @@
       "hit_count": 4,
       "top_links": [
         {
+          "title": "MENA startup funding surges to $681 million as Saudi Arabia drives recovery",
+          "url": "https://www.wamda.com/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery",
+          "source_lane": "frontier_watchlist"
+        },
+        {
           "title": "Who still wants food delivery? Chowdeck's investors",
           "url": "https://techcabal.com/2026/12/06/chowdeck-the-next-wave/",
           "source_lane": "frontier_watchlist"
@@ -349,11 +354,6 @@
         {
           "title": "Mettre plus de lessive ne lave pas mieux : voici pourquoi ce réflexe rend votre linge rêche et fait sentir mauvais votre machine",
           "url": "https://www.lesnumeriques.com/lave-linge/dosage-de-la-lessive-et-de-l-adoucissant-les-consequences-invisibles-sur-votre-lave-linge-n269236.html",
-          "source_lane": "frontier_watchlist"
-        },
-        {
-          "title": "Geoff Keighley Teases Mysterious \"Soul\" Technology for The Game Awards 2026",
-          "url": "https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026",
           "source_lane": "frontier_watchlist"
         },
         {
@@ -371,14 +371,14 @@
       "hit_count": 2,
       "top_links": [
         {
-          "title": "Juguetes de IA que simulan afecto humano podrían tener efectos graves en niños, advierte profesora del MIT",
-          "url": "https://www.infobae.com/tecno/2026/12/06/juguetes-de-ia-que-simulan-afecto-humano-podrian-tener-efectos-graves-en-ninos-advierte-profesora-del-mit/",
-          "source_lane": "image_video_workflow"
-        },
-        {
           "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
           "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
           "source_lane": "frontier_watchlist"
+        },
+        {
+          "title": "Juguetes de IA que simulan afecto humano podrían tener efectos graves en niños, advierte profesora del MIT",
+          "url": "https://www.infobae.com/tecno/2026/12/06/juguetes-de-ia-que-simulan-afecto-humano-podrian-tener-efectos-graves-en-ninos-advierte-profesora-del-mit/",
+          "source_lane": "image_video_workflow"
         }
       ],
       "no_signal_reason": ""
@@ -387,7 +387,7 @@
       "entity": "OpenRouter",
       "priority": "high",
       "checked": true,
-      "hit_count": 5,
+      "hit_count": 6,
       "top_links": [
         {
           "title": "OpenRouter model listed: ~recursive/flint-latest:free",
@@ -429,12 +429,17 @@
       "entity": "fal.ai",
       "priority": "normal",
       "checked": true,
-      "hit_count": 10,
+      "hit_count": 9,
       "top_links": [
         {
-          "title": "ggml-org/llama.cpp release: b13033",
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
-          "source_lane": "github_release"
+          "title": "Una falla en ChatGPT Sites dejó a la vista nombres derivados del correo de algunos usuarios",
+          "url": "https://www.infobae.com/tecno/2026/12/07/una-falla-en-chatgpt-sites-dejo-a-la-vista-nombres-derivados-del-correo-de-algunos-usuarios/",
+          "source_lane": "frontier_watchlist"
+        },
+        {
+          "title": "Cómo reconocer y frenar la estafa de compartir pantalla en videollamadas de WhatsApp",
+          "url": "https://www.infobae.com/tecno/2026/12/06/como-reconocer-y-frenar-la-estafa-de-compartir-pantalla-en-videollamadas-de-whatsapp/",
+          "source_lane": "frontier_watchlist"
         },
         {
           "title": "Anthropic lanza Claude Ship para revisar, corregir y aprobar código con agentes de IA",
@@ -450,11 +455,6 @@
           "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
           "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
           "source_lane": "frontier_watchlist"
-        },
-        {
-          "title": "Test de l'Insta360 Luna Pro - notre avis complet",
-          "url": "https://www.frandroid.com/marques/insta360/3352727_jai-teste-linsta360-luna-pro-au-coude-a-coude-avec-la-pocket-4-lecran-detachable-en-plus",
-          "source_lane": "frontier_watchlist"
         }
       ],
       "no_signal_reason": ""
@@ -466,8 +466,8 @@
       "hit_count": 5,
       "top_links": [
         {
-          "title": "modelcontextprotocol/registry release: v1.8.23",
-          "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.23",
+          "title": "GitHub repo updated: modelcontextprotocol/go-sdk",
+          "url": "https://github.com/modelcontextprotocol/go-sdk",
           "source_lane": "github_release"
         },
         {
@@ -481,8 +481,8 @@
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: modelcontextprotocol/typescript-sdk",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+          "title": "modelcontextprotocol/registry release: v1.8.23",
+          "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.23",
           "source_lane": "github_release"
         },
         {
@@ -543,9 +543,15 @@
       "entity": "Claude Code",
       "priority": "high",
       "checked": true,
-      "hit_count": 0,
-      "top_links": [],
-      "no_signal_reason": "no candidate matched in current rolling inputs"
+      "hit_count": 1,
+      "top_links": [
+        {
+          "title": "Claude Code gaspille vos tokens pour signaler ses propres bugs à Anthropic, sans même vous le demander",
+          "url": "https://www.clubic.com/actualite-643021-claude-code-gaspille-vos-tokens-pour-signaler-ses-propres-bugs-a-anthropic-sans-meme-vous-le-demander.html",
+          "source_lane": "frontier_watchlist"
+        }
+      ],
+      "no_signal_reason": ""
     },
     {
       "entity": "OpenHands",
