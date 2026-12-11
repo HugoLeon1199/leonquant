@@ -1,28 +1,23 @@
 {
   "schema_version": "watchlist-status-v1",
-  "generated_at_utc": "2026-12-10T04:16:02.952423+00:00",
+  "generated_at_utc": "2026-12-11T00:17:45.531126+00:00",
   "checked": 26,
-  "hit_count": 111,
+  "hit_count": 108,
   "entities": [
     {
       "entity": "Zhipu/Z.ai",
       "priority": "critical",
       "checked": true,
-      "hit_count": 10,
+      "hit_count": 12,
       "top_links": [
-        {
-          "title": "GitHub repo updated: zai-org/ChatGLM2-6B",
-          "url": "https://github.com/zai-org/ChatGLM2-6B",
-          "source_lane": "github_release"
-        },
         {
           "title": "GitHub repo updated: zai-org/Open-AutoGLM",
           "url": "https://github.com/zai-org/Open-AutoGLM",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: zai-org/ZCode",
-          "url": "https://github.com/zai-org/ZCode",
+          "title": "GitHub repo updated: zai-org/CogVideo",
+          "url": "https://github.com/zai-org/CogVideo",
           "source_lane": "github_release"
         },
         {
@@ -31,9 +26,14 @@
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Hugging Face model updated: dank02/GLM-5.3-Flash-EXL3-2.66bpw-DankAI",
-          "url": "https://huggingface.co/dank02/GLM-5.3-Flash-EXL3-2.66bpw-DankAI",
+          "title": "Hugging Face model updated: kindlingai/glm-5.3-exlr8-k2-k3-k4",
+          "url": "https://huggingface.co/kindlingai/glm-5.3-exlr8-k2-k3-k4",
           "source_lane": "huggingface_model"
+        },
+        {
+          "title": "OpenRouter model listed: z-ai/glm-5.4",
+          "url": "https://openrouter.ai/z-ai/glm-5.4",
+          "source_lane": "model_hub"
         }
       ],
       "no_signal_reason": ""
@@ -42,16 +42,16 @@
       "entity": "Qwen/Alibaba",
       "priority": "critical",
       "checked": true,
-      "hit_count": 12,
+      "hit_count": 13,
       "top_links": [
         {
-          "title": "GitHub repo updated: QwenLM/Qwen-AgentWorld",
-          "url": "https://github.com/QwenLM/Qwen-AgentWorld",
+          "title": "GitHub repo updated: QwenLM/Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: QwenLM/Qwen3-ASR",
-          "url": "https://github.com/QwenLM/Qwen3-ASR",
+          "title": "GitHub repo updated: QwenLM/open-computer-use",
+          "url": "https://github.com/QwenLM/open-computer-use",
           "source_lane": "github_release"
         },
         {
@@ -60,13 +60,13 @@
           "source_lane": "github_release"
         },
         {
-          "title": "Hugging Face model updated: iamrahulreddy/qwen4-ngram-memory",
-          "url": "https://huggingface.co/iamrahulreddy/qwen4-ngram-memory",
+          "title": "Hugging Face model updated: AlignmentPersona/ap-qwen3-4b-prefix_eval-arm_6d5b70-s0",
+          "url": "https://huggingface.co/AlignmentPersona/ap-qwen3-4b-prefix_eval-arm_6d5b70-s0",
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Hugging Face model updated: sanggusti/gsm8k-su-s01c_language_medium-qwen35-2b-dpo-r1",
-          "url": "https://huggingface.co/sanggusti/gsm8k-su-s01c_language_medium-qwen35-2b-dpo-r1",
+          "title": "Hugging Face model updated: aryatyara/aryai-cyber-flux",
+          "url": "https://huggingface.co/aryatyara/aryai-cyber-flux",
           "source_lane": "huggingface_model"
         }
       ],
@@ -76,13 +76,8 @@
       "entity": "DeepSeek",
       "priority": "critical",
       "checked": true,
-      "hit_count": 6,
+      "hit_count": 8,
       "top_links": [
-        {
-          "title": "GitHub repo updated: deepseek-ai/DeepSeek-R1",
-          "url": "https://github.com/deepseek-ai/DeepSeek-R1",
-          "source_lane": "github_release"
-        },
         {
           "title": "GitHub repo updated: deepseek-ai/DeepSeek-V3",
           "url": "https://github.com/deepseek-ai/DeepSeek-V3",
@@ -94,13 +89,18 @@
           "source_lane": "github_release"
         },
         {
-          "title": "Hugging Face model updated: mcs87/DeepSeek-V4.1-Flash-1017-oQ2h-ngram-mtp",
-          "url": "https://huggingface.co/mcs87/DeepSeek-V4.1-Flash-1017-oQ2h-ngram-mtp",
+          "title": "GitHub repo updated: deepseek-ai/dsh-superagent-prototype",
+          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+          "source_lane": "github_release"
+        },
+        {
+          "title": "Hugging Face model updated: randomllama/DeepSeek-V4.1-Flash-EAQ216-HotBP-TP2",
+          "url": "https://huggingface.co/randomllama/DeepSeek-V4.1-Flash-EAQ216-HotBP-TP2",
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Hugging Face model updated: trinadin/DeepSeek-V4.1-Flash-TP3-3x-DGX-Spark",
-          "url": "https://huggingface.co/trinadin/DeepSeek-V4.1-Flash-TP3-3x-DGX-Spark",
+          "title": "Hugging Face model updated: florian862-art/DeepSeek-V4.1-Flash-1017-STQ-Basalt",
+          "url": "https://huggingface.co/florian862-art/DeepSeek-V4.1-Flash-1017-STQ-Basalt",
           "source_lane": "huggingface_model"
         }
       ],
@@ -110,11 +110,11 @@
       "entity": "Kimi/Moonshot",
       "priority": "critical",
       "checked": true,
-      "hit_count": 6,
+      "hit_count": 5,
       "top_links": [
         {
-          "title": "Hugging Face model updated: Atlas3D/Kimi-Linear-48B-A3B-Instruct-Cleaved-50pct",
-          "url": "https://huggingface.co/Atlas3D/Kimi-Linear-48B-A3B-Instruct-Cleaved-50pct",
+          "title": "Hugging Face model updated: ExclusiveMoviesOfficial/Kimi-K2-Instruct",
+          "url": "https://huggingface.co/ExclusiveMoviesOfficial/Kimi-K2-Instruct",
           "source_lane": "huggingface_model"
         },
         {
@@ -123,19 +123,19 @@
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "Nvidia : on a un nouvel indice de l'officialisation des GeForce RTX 60, mais il faudra s'armer de patience",
-          "url": "https://www.frandroid.com/marques/nvidia/3358963_on-a-un-nouvel-indice-de-lofficialisation-des-geforce-rtx-60-mais-il-faudra-sarmer-de-patience",
-          "source_lane": "frontier_watchlist"
-        },
-        {
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source_lane": "frontier_watchlist"
+          "title": "COMPANY",
+          "url": "https://www.bankinfosecurity.com/breach-roundup-chinese-open-weight-model-kimi-ties-mythos-a-33678",
+          "source_lane": "model_hub"
         },
         {
           "title": "vllm-project/vllm release: v0.35.0",
           "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
           "source_lane": "github_release"
+        },
+        {
+          "title": "Hugging Face model updated: donedynamics/Kimi-K3.1-Pro-REAP80-code-abliterated-MLX",
+          "url": "https://huggingface.co/donedynamics/Kimi-K3.1-Pro-REAP80-code-abliterated-MLX",
+          "source_lane": "huggingface_model"
         }
       ],
       "no_signal_reason": ""
@@ -144,11 +144,16 @@
       "entity": "MiniMax",
       "priority": "high",
       "checked": true,
-      "hit_count": 8,
+      "hit_count": 6,
       "top_links": [
         {
-          "title": "Hugging Face model updated: nnndite/minimaxdanren",
-          "url": "https://huggingface.co/nnndite/minimaxdanren",
+          "title": "Hugging Face model updated: AI-KSK/minimax-h3-video-upscale-six-routes-294",
+          "url": "https://huggingface.co/AI-KSK/minimax-h3-video-upscale-six-routes-294",
+          "source_lane": "huggingface_model"
+        },
+        {
+          "title": "Hugging Face model updated: AI-KSK/minimax-h3-voxcpm-digital-human-289",
+          "url": "https://huggingface.co/AI-KSK/minimax-h3-voxcpm-digital-human-289",
           "source_lane": "huggingface_model"
         },
         {
@@ -157,19 +162,14 @@
           "source_lane": "model_hub"
         },
         {
-          "title": "Hugging Face model updated: nvidia/MiniMax-H3-NVFP4",
-          "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
-          "source_lane": "huggingface_model"
+          "title": "huggingface/diffusers release: Diffusers 0.43.0: MiniMax-H3-Image, Pika H3 Flex, P-H3-Image, Kandinsky S2V, and PAN 2",
+          "url": "https://github.com/huggingface/diffusers/releases/tag/v0.43.0",
+          "source_lane": "github_release"
         },
         {
-          "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-          "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-          "source_lane": "frontier_watchlist"
-        },
-        {
-          "title": "Swara Baby Products stock make flat debut; slips over 1% after listing",
-          "url": "https://yourstory.com/2026/12/swara-baby-products-stock-make-flat-debut-slips-over-1-percent-listing",
-          "source_lane": "frontier_watchlist"
+          "title": "sgl-project/sglang release: v0.5.23",
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23",
+          "source_lane": "github_release"
         }
       ],
       "no_signal_reason": ""
@@ -186,31 +186,31 @@
       "entity": "Hunyuan/Tencent",
       "priority": "high",
       "checked": true,
-      "hit_count": 5,
+      "hit_count": 6,
       "top_links": [
         {
-          "title": "GitHub repo updated: Tencent-Hunyuan/Hunyuan3D-2",
-          "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+          "title": "GitHub repo updated: Tencent-Hunyuan/AuK",
+          "url": "https://github.com/Tencent-Hunyuan/AuK",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: Tencent-Hunyuan/Hy-Memory",
-          "url": "https://github.com/Tencent-Hunyuan/Hy-Memory",
+          "title": "GitHub repo updated: Tencent-Hunyuan/Hunyuan3D-2.1",
+          "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: Tencent-Hunyuan/Hy3",
-          "url": "https://github.com/Tencent-Hunyuan/Hy3",
+          "title": "GitHub repo updated: Tencent-Hunyuan/HunyuanImage-3.0",
+          "url": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
           "source_lane": "github_release"
-        },
-        {
-          "title": "Hugging Face model updated: Jugan1996/HunyuanVideo-13B-WarpBit-H4",
-          "url": "https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-H4",
-          "source_lane": "huggingface_model"
         },
         {
           "title": "Hugging Face model updated: Jugan1996/HunyuanVideo-13B-WarpBit-T2.5",
           "url": "https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-T2.5",
+          "source_lane": "huggingface_model"
+        },
+        {
+          "title": "Hugging Face model updated: dgrauet/hunyuan3d-2.1-mlx",
+          "url": "https://huggingface.co/dgrauet/hunyuan3d-2.1-mlx",
           "source_lane": "huggingface_model"
         }
       ],
@@ -231,18 +231,18 @@
       "hit_count": 3,
       "top_links": [
         {
-          "title": "GitHub repo updated: InternLM/Intern-Decision",
-          "url": "https://github.com/InternLM/Intern-Decision",
+          "title": "GitHub repo updated: InternLM/Sage-Evolve",
+          "url": "https://github.com/InternLM/Sage-Evolve",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: InternLM/Sage-Interaction",
-          "url": "https://github.com/InternLM/Sage-Interaction",
+          "title": "GitHub repo updated: InternLM/InternLM-Math",
+          "url": "https://github.com/InternLM/InternLM-Math",
           "source_lane": "github_release"
         },
         {
-          "title": "GitHub repo updated: InternLM/lmdeploy",
-          "url": "https://github.com/InternLM/lmdeploy",
+          "title": "GitHub repo updated: InternLM/HuixiangDou",
+          "url": "https://github.com/InternLM/HuixiangDou",
           "source_lane": "github_release"
         }
       ],
@@ -276,24 +276,24 @@
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Hugging Face model updated: mradermacher/Flux-35B-A3B-CyberAgent-i1-GGUF",
-          "url": "https://huggingface.co/mradermacher/Flux-35B-A3B-CyberAgent-i1-GGUF",
-          "source_lane": "huggingface_model"
-        },
-        {
           "title": "Hugging Face model updated: black-forest-labs/flung-8b",
           "url": "https://huggingface.co/black-forest-labs/flung-8b",
           "source_lane": "huggingface_model"
         },
         {
-          "title": "Samsung présente son Galaxy S26 Defence Edition avec 4 fonctionnalités inédites",
-          "url": "https://www.01net.com/actualites/samsung-presente-galaxy-s26-defence-edition-avec-4-fonctionnalites-inedites.html",
+          "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+          "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "O que é o Dot? Saiba por que é diferente do ChatGPT",
-          "url": "https://tecnoblog.net/responde/o-que-e-o-dot-saiba-por-que-e-diferente-do-chatgpt/",
+          "title": "Dreistelliger Millionenbetrag: Black Forest Labs steigt mit gigantischer Übernahme in Robotik ein",
+          "url": "https://t3n.de/news/black-forest-labs-zuericher-robotik-start-up-mimic-millionenbetrag-1778102/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
           "source_lane": "frontier_watchlist"
+        },
+        {
+          "title": "Hugging Face model updated: loom-fun/black-forest-labs-FLUX.2-klein-4B-loom",
+          "url": "https://huggingface.co/loom-fun/black-forest-labs-FLUX.2-klein-4B-loom",
+          "source_lane": "huggingface_model"
         }
       ],
       "no_signal_reason": ""
@@ -305,19 +305,19 @@
       "hit_count": 4,
       "top_links": [
         {
+          "title": "Hugging Face model updated: AI-KSK/ksk-video-36-comfyui-workflows",
+          "url": "https://huggingface.co/AI-KSK/ksk-video-36-comfyui-workflows",
+          "source_lane": "huggingface_model"
+        },
+        {
+          "title": "Hugging Face model updated: AI-KSK/ksk-video-37-comfyui-workflows",
+          "url": "https://huggingface.co/AI-KSK/ksk-video-37-comfyui-workflows",
+          "source_lane": "huggingface_model"
+        },
+        {
           "title": "comfyanonymous/ComfyUI release: v0.48.0",
           "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
           "source_lane": "github_release"
-        },
-        {
-          "title": "Hugging Face model updated: yj0942/ComfyUI-Beginner-Tutorial",
-          "url": "https://huggingface.co/yj0942/ComfyUI-Beginner-Tutorial",
-          "source_lane": "huggingface_model"
-        },
-        {
-          "title": "Hugging Face model updated: StudioYebisu-ship-it/Ideogram-4.6-dev-FineQuant-ComfyUI",
-          "url": "https://huggingface.co/StudioYebisu-ship-it/Ideogram-4.6-dev-FineQuant-ComfyUI",
-          "source_lane": "huggingface_model"
         },
         {
           "title": "comfyanonymous/ComfyUI release: v0.47.0",
@@ -331,12 +331,17 @@
       "entity": "Runway",
       "priority": "high",
       "checked": true,
-      "hit_count": 3,
+      "hit_count": 5,
       "top_links": [
         {
-          "title": "Smart ring maker RingConn has collaborated with Lord of the Rings, and it’s exactly what you’re thinking",
-          "url": "https://www.techradar.com/health-fitness/fitness-trackers/ever-wanted-to-count-the-steps-to-mordor-smart-ring-maker-ringconn-has-created-a-lord-of-the-rings-themed-version-of-its-gen-3-ring",
+          "title": "J’ai essayé le Volkswagen ID. Cross : enfin un petit SUV électrique abordable qui coche toutes les cases",
+          "url": "https://www.frandroid.com/marques/volkswagen/3358005_jai-essaye-le-volkswagen-id-cross-enfin-un-petit-suv-electrique-spacieux-dynamique-et-abordable",
           "source_lane": "frontier_watchlist"
+        },
+        {
+          "title": "NEW YORK - LONDON",
+          "url": "https://www.standard-freeholder.com/press-releases/newsfile/the-runway-looks-brings-four-city-inspired-hair-care-collections-and-an-online-hair-quiz-to-holiday-shoppers/",
+          "source_lane": "image_video_workflow"
         },
         {
           "title": "Hugging Face model updated: runwayml/praxis-1-so101",
@@ -347,6 +352,11 @@
           "title": "Hugging Face model updated: runwayml/praxis-1-so101-nvfp4",
           "url": "https://huggingface.co/runwayml/praxis-1-so101-nvfp4",
           "source_lane": "huggingface_model"
+        },
+        {
+          "title": "COMPANY - EUROPEAN",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70358117-maat-pharma-announces-extension-of-cash-runway-following-agreements-with-creditors-and-continues-exploring-potential-partnerships-and-financing-opport-004.htm",
+          "source_lane": "image_video_workflow"
         }
       ],
       "no_signal_reason": ""
@@ -358,9 +368,9 @@
       "hit_count": 1,
       "top_links": [
         {
-          "title": "ggml-org/llama.cpp release: b13129",
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13129",
-          "source_lane": "github_release"
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "source_lane": "frontier_watchlist"
         }
       ],
       "no_signal_reason": ""
@@ -369,31 +379,26 @@
       "entity": "Veo",
       "priority": "high",
       "checked": true,
-      "hit_count": 5,
+      "hit_count": 4,
       "top_links": [
         {
-          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-          "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+          "title": "Apple Music is the audio streaming service I happily pay for — and right now you can get 3 months for free",
+          "url": "https://www.techradar.com/audio/apple-music/apple-music-is-the-audio-streaming-service-i-happily-pay-for-and-right-now-you-can-get-3-months-for-free",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop",
-          "url": "https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/",
+          "title": "Database modernization leads Vodafone to autonomous solutions",
+          "url": "https://siliconangle.com/2026/12/10/vodafone-end-of-life-oracle-databases-cloud-oracleaiworld/",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "'You cannot secure data you cannot see': AI-generated attacks are now the leading data threat",
-          "url": "https://www.techradar.com/pro/security/ai-generated-attacks-are-now-the-leading-data-threat",
+          "title": "‘Laughable conspiracy theory’: SpaceX has just responded to AT&T’s Starlink Mobile concerns, and it’s not holding back",
+          "url": "https://www.techradar.com/phones/network-providers/spacex-accuses-at-and-t-of-laughable-conspiracy-theory-about-its-starlink-plans-urges-fcc-to-ignore-unserious-arguments-ahead-of-800-mhz-spectrum-ruling",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem",
-          "url": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem/",
-          "source_lane": "frontier_watchlist"
-        },
-        {
-          "title": "Paso a paso para crear stickers con audio en WhatsApp sin instalar apps externas y gratis",
-          "url": "https://www.infobae.com/tecno/2026/12/09/paso-a-paso-para-crear-stickers-con-audio-en-whatsapp-sin-instalar-apps-externas-y-gratis/",
+          "title": "REGULATOR - POLICE",
+          "url": "https://www.techdirt.com/2026/12/10/u-s-prepares-to-ban-cheaper-better-chinese-evs-in-wave-of-incoherent-protectionism/",
           "source_lane": "frontier_watchlist"
         }
       ],
@@ -406,14 +411,14 @@
       "hit_count": 3,
       "top_links": [
         {
-          "title": "Make Christmas extra special with these personalised tech gifts from Amazon Australia — or DIY tools to craft your own",
-          "url": "https://www.techradar.com/seasonal-sales/make-christmas-extra-special-with-these-personalised-tech-gifts-from-amazon-australia-or-diy-tools-to-craft-your-own",
+          "title": "Qué es Intelligent Workplace o Entorno de trabajo inteligente y por qué lo plantea Hp para 2027",
+          "url": "https://www.infobae.com/tecno/2026/12/10/que-es-intelligent-workplace-o-entorno-de-trabajo-inteligente-y-por-que-lo-plantea-hp-para-2027/",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
-          "url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
-          "source_lane": "model_hub"
+          "title": "Que se passe-t-il chez Orange ? Six mois après son lancement, le répéteur Wi-Fi 7 a disparu",
+          "url": "https://www.01net.com/actualites/que-se-passe-t-il-chez-orange-six-mois-apres-son-lancement-le-repeteur-wi-fi-7-a-disparu.html",
+          "source_lane": "frontier_watchlist"
         },
         {
           "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
@@ -427,7 +432,7 @@
       "entity": "OpenRouter",
       "priority": "high",
       "checked": true,
-      "hit_count": 5,
+      "hit_count": 4,
       "top_links": [
         {
           "title": "OpenRouter model listed: ~recursive/flint-latest:free",
@@ -448,11 +453,6 @@
           "title": "OpenRouter model listed: google/mô hình biên tập-nano-banana-3",
           "url": "https://openrouter.ai/google/gemini-nano-banana-3",
           "source_lane": "model_hub"
-        },
-        {
-          "title": "Openrouter: KI-Plattform verzeichnet enormen Token-Anstieg in diesem Jahr – woran das liegt",
-          "url": "https://t3n.de/news/openrouter-ki-plattform-token-anstieg-1777796/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "source_lane": "model_hub"
         }
       ],
       "no_signal_reason": ""
@@ -469,31 +469,31 @@
       "entity": "fal.ai",
       "priority": "normal",
       "checked": true,
-      "hit_count": 21,
+      "hit_count": 17,
       "top_links": [
         {
-          "title": "Cómo jugar GTA VI en un televisor inteligente sin tener consola",
-          "url": "https://www.infobae.com/tecno/2026/12/10/como-jugar-gta-vi-en-un-televisor-inteligente-sin-tener-consola/",
+          "title": "Google's Intelligent Eyewear from Gentle Monster and Warby Parker bring formidable style and utility to the smart-glasses game — but they fall short of perfection",
+          "url": "https://www.techradar.com/ai-platforms-assistants/gemini/samsung-intelligent-eyewear-review",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "NAND prices fell for the first time in nearly two years, and analysts now expect the memory crunch to ease sooner",
-          "url": "https://www.techspot.com/news/114889-memory-chip-prices-begin-fall-questions-mount-over.html",
+          "title": "Il aura fallu moins de six mois à une IA chinoise open weight pour rivaliser avec Claude Mythos 5",
+          "url": "https://www.clubic.com/actualite-643753-il-n-aura-fallu-que-six-mois-a-une-ia-chinoise-open-weight-pour-rivaliser-avec-claude-mythos-5.html",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "Nvidia admite risco de punições dos EUA por envio de chips a Taiwan",
-          "url": "https://olhardigital.com.br/2026/12/09/pro/nvidia-admite-risco-de-punicoes-dos-eua-por-envio-de-chips-a-taiwan/",
+          "title": "Samsung lanzó un parche de seguridad para los Galaxy S25 y S26 que corrige fallas en la cámara y las huellas",
+          "url": "https://www.infobae.com/tecno/2026/12/10/samsung-lanzo-un-parche-de-seguridad-para-los-galaxy-s25-y-s26-que-corrige-fallas-en-la-camara-y-las-huellas/",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut",
-          "url": "https://siliconangle.com/2026/12/09/nvidias-delayed-10-q-probes-potential-fines-jensen-huangs-pay-cut/",
+          "title": "Hackers atacan una falla crítica de Windows pocas horas después de que Microsoft publicara un parche de seguridad",
+          "url": "https://www.infobae.com/tecno/2026/12/10/hackers-atacan-una-falla-critica-de-windows-pocas-horas-despues-de-que-microsoft-publicara-un-parche-de-seguridad/",
           "source_lane": "frontier_watchlist"
         },
         {
-          "title": "Cómo descargar la APK de XUPER TV en un celular: la búsqueda que expone contraseñas de cuentas bancarias",
-          "url": "https://www.infobae.com/tecno/2026/12/09/como-descargar-la-apk-de-xuper-tv-en-un-celular-la-busqueda-que-expone-contrasenas-de-cuentas-bancarias/",
+          "title": "La future Volkswagen Golf pourrait devenir en partie chinoise, et c’est peut-être une excellente nouvelle",
+          "url": "https://www.01net.com/actualites/future-volkswagen-golf-devenir-en-partie-chinoise-peut-etre-excellente-nouvelle.html",
           "source_lane": "frontier_watchlist"
         }
       ],
@@ -503,16 +503,16 @@
       "entity": "MCP",
       "priority": "critical",
       "checked": true,
-      "hit_count": 7,
+      "hit_count": 5,
       "top_links": [
-        {
-          "title": "GitHub repo updated: modelcontextprotocol/ext-apps",
-          "url": "https://github.com/modelcontextprotocol/ext-apps",
-          "source_lane": "github_release"
-        },
         {
           "title": "GitHub repo updated: modelcontextprotocol/python-sdk",
           "url": "https://github.com/modelcontextprotocol/python-sdk",
+          "source_lane": "github_release"
+        },
+        {
+          "title": "GitHub repo updated: modelcontextprotocol/ruby-sdk",
+          "url": "https://github.com/modelcontextprotocol/ruby-sdk",
           "source_lane": "github_release"
         },
         {
@@ -521,13 +521,13 @@
           "source_lane": "github_release"
         },
         {
-          "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-          "source_lane": "frontier_watchlist"
-        },
-        {
           "title": "modelcontextprotocol/registry release: v1.8.22",
           "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.22",
+          "source_lane": "github_release"
+        },
+        {
+          "title": "modelcontextprotocol/registry release: v1.8.23",
+          "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.23",
           "source_lane": "github_release"
         }
       ],
@@ -540,13 +540,13 @@
       "hit_count": 2,
       "top_links": [
         {
-          "title": "langchain-ai/langgraph release: langgraph==1.3.1",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+          "title": "langchain-ai/langgraph release: langgraph==1.3.2",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2",
           "source_lane": "github_release"
         },
         {
-          "title": "langchain-ai/langgraph release: langgraph-sdk==0.4.15",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15",
+          "title": "langchain-ai/langgraph release: langgraph==1.3.1",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
           "source_lane": "github_release"
         }
       ],
@@ -594,13 +594,13 @@
       "hit_count": 2,
       "top_links": [
         {
-          "title": "All-Hands-AI/OpenHands release: v1.51.0",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
+          "title": "All-Hands-AI/OpenHands release: v1.52.0",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0",
           "source_lane": "github_release"
         },
         {
-          "title": "All-Hands-AI/OpenHands release: v1.50.0",
-          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0",
+          "title": "All-Hands-AI/OpenHands release: v1.51.0",
+          "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
           "source_lane": "github_release"
         }
       ],
