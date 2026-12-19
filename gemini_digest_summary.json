@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T01:19:42.085043+00:00",
+  "generated_at": "2026-12-19T01:12:55.597441+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 801429,
+    "estimated_input_tokens": 703184,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
-    "api_calls": 2,
+    "api_calls": 3,
     "refetch_urls": false,
-    "input_article_count": 623,
-    "sent_article_count": 623,
+    "input_article_count": 537,
+    "sent_article_count": 537,
     "window": {
-      "end_date": "2026-12-18",
+      "end_date": "2026-12-19",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,87 +25,78 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các sự kiện trọng yếu về chính sách, công nghệ và tài chính trong 48 giờ qua.",
+    "editor_note": "Bản tin tổng hợp các biến động chính sách tiền tệ, hạ tầng chiến lược và làn sóng công nghệ AI trong 48 giờ qua.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Bức tranh 48 giờ qua được định hình bởi hai luồng tin chính: sự siết chặt quản lý pháp lý đối với các nền tảng công nghệ toàn cầu và các nỗ lực điều chỉnh chính sách nội địa tại Việt Nam. Trong khi Liên minh châu Âu (EU) áp đặt án phạt kỷ lục lên TikTok vì các vấn đề liên quan đến thiết kế gây nghiện, thì tại Việt Nam, Chính phủ đang tập trung tháo gỡ các điểm nghẽn về thủ tục hành chính, đặc biệt là việc nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế để hỗ trợ kiều bào và doanh nghiệp.",
-        "most_mentioned": "Chủ đề quản trị công nghệ và an ninh bán dẫn chiếm sóng với các bê bối liên quan đến Nvidia và sự giám sát chặt chẽ từ Thượng viện Mỹ đối với chuỗi cung ứng chip AI. Tại Việt Nam, các chính sách về thuế thương mại điện tử và điều chỉnh lương tối thiểu vùng từ năm 2027 là những chủ đề được thảo luận nhiều nhất trên các diễn đàn kinh tế.",
-        "top_stories": "Sự kiện nổi bật nhất là án phạt 2 tỷ USD của EU dành cho TikTok, tạo tiền lệ pháp lý quan trọng cho việc quản lý mạng xã hội. Song song đó, các dự án hạ tầng quy mô lớn như đề xuất đường hầm siêu trục 1,14 triệu tỷ đồng tại TP.HCM và việc khánh thành nhà máy pin xe điện 130 triệu USD của Kim Long Motor cho thấy nỗ lực đẩy mạnh đầu tư công và nội địa hóa công nghệ tại Việt Nam.",
-        "sector_impacts": "Các ngành công nghệ, tài chính và xây dựng hạ tầng đang chịu tác động trực tiếp từ các thay đổi chính sách. Dòng vốn FDI vẫn duy trì sức hút vào các doanh nghiệp đầu ngành như Masan Consumer và AgriS, trong khi ngành xây dựng hạ tầng đang đối mặt với áp lực chi phí nhân công thực tế cao hơn nhiều so với định mức nhà nước.",
-        "watch_24_72h": "Trong 24–72 giờ tới, cần theo dõi: phản ứng của thị trường chứng khoán trước các giao dịch thỏa thuận ngân hàng lớn; tiến độ các văn bản hướng dẫn về tạm hoãn xuất cảnh tại Việt Nam; diễn biến giá vàng thế giới quanh mốc 3.700 USD/ounce; và các động thái mới từ Thượng viện Mỹ liên quan đến Nvidia."
+        "main_picture": "Trong 48 giờ qua, thị trường tài chính thị trường chịu áp lực lớn từ quyết định nâng lãi suất lên 1,5% của Ngân hàng Trung ương Nhật Bản (BOJ), mức cao nhất trong 31 năm, gây biến động mạnh cho các tài sản rủi ro như Bitcoin. Tại Việt Nam, trọng tâm chính sách đang chuyển dịch sang việc hoàn thiện khung pháp lý cho bất động sản và tài chính, với các đề xuất đột phá như chứng khoán hóa nợ bất động sản và nâng hạn mức tín dụng tiêu dùng nhằm khơi thông dòng vốn.",
+        "most_mentioned": "Chủ đề AI và hạ tầng số chiếm sóng dày đặc, từ các thương vụ M&A công nghệ lớn như Tasco thâu tóm Cốc Cốc, đến các cảnh báo an ninh mạng về tội phạm AI nhắm vào hạ tầng trọng yếu. Sự giao thoa giữa công nghệ và y tế cũng trở thành điểm sáng với các đột phá trong chẩn đoán bệnh lý bằng AI.",
+        "top_stories": "Các dự án hạ tầng quốc gia như sân bay Long Thành đang được đề xuất điều chỉnh lộ trình khai thác sang tháng 10/2027, trong khi các ngân hàng lớn như BIDV, Vietcombank đẩy mạnh tăng vốn điều lệ để đáp ứng chuẩn an toàn mới, phản ánh chiến lược củng cố năng lực tài chính trong bối cảnh kinh tế vĩ mô nhiều biến động.",
+        "sector_impacts": "Sự phân hóa diễn ra rõ nét: nhóm ngân hàng và công nghệ đang tích cực tái cấu trúc để đón đầu chu kỳ tăng trưởng mới, trong khi các ngành xuất khẩu và bất động sản đang chịu áp lực lớn từ các tiêu chuẩn ESG quốc tế và rủi ro nợ xấu tiêu dùng."
       },
-      "content": "Bức tranh 48 giờ qua cho thấy sự giao thoa mạnh mẽ giữa chính sách quản lý công nghệ và các nỗ lực phục hồi kinh tế. Tại Việt Nam, các cơ quan quản lý đang thể hiện sự linh hoạt khi nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh đối với người nợ thuế, một động thái được kỳ vọng sẽ hỗ trợ tích cực cho kiều bào và doanh nghiệp trong giai đoạn cuối năm. Trong khi đó, trên bình diện quốc tế, các tập đoàn công nghệ lớn đang đối mặt với làn sóng kiểm soát gay gắt hơn từ các cơ quan quản lý, đặc biệt là EU với án phạt kỷ lục dành cho TikTok. Sự kiện này không chỉ là một vấn đề pháp lý đơn thuần mà còn phản ánh xu hướng quản trị dữ liệu và bảo vệ người dùng đang trở thành ưu tiên hàng đầu của các chính phủ. Đối với thị trường tài chính, sự thận trọng của các ngân hàng trung ương đang tạo ra áp lực điều chỉnh lên các tài sản rủi ro, buộc nhà đầu tư phải tái định vị danh mục sang các lĩnh vực có nền tảng tăng trưởng thực tế như hạ tầng dữ liệu và năng lượng.",
+      "content": "Trong 48 giờ qua, bức tranh kinh tế chịu tác động kép từ chính sách tiền tệ thắt chặt của Nhật Bản và nỗ lực tháo gỡ điểm nghẽn hạ tầng tại Việt Nam. Việc Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất lên 1,5% đã gây áp lực lên các tài sản rủi ro, buộc nhà đầu tư phải tái định vị dòng vốn. Tại Việt Nam, các cơ quan quản lý đang đẩy nhanh tiến độ hoàn thiện hệ thống văn bản hướng dẫn Luật Nhà ở và Luật Kinh doanh bất động sản 2026, đồng thời đề xuất các giải pháp tài chính mới như chứng khoán hóa nợ bất động sản để giảm áp lực cho hệ thống ngân hàng. Trong lĩnh vực công nghệ, làn sóng AI không chỉ dừng lại ở phần mềm mà đã lan rộng sang hạ tầng bán dẫn và y tế, với các thương vụ M&A chiến lược như Tasco sở hữu Cốc Cốc nhằm xây dựng hệ sinh thái số. Tuy nhiên, rủi ro an ninh mạng từ các công cụ AI agent đang trở thành thách thức lớn đối với hạ tầng trọng yếu và doanh nghiệp Việt Nam.",
       "representative_sources": [
         {
-          "title": "EU phạt TikTok 2 tỉ USD, nói nền tảng này như 'máy đánh bạc'",
-          "source": "tuoitre_vn",
-          "url": "https://tuoitre.vn/eu-phat-tiktok-2-ti-usd-noi-nen-tang-nay-nhu-may-danh-bac-100261217202138349.htm",
-          "excerpt": "Án phạt kỷ lục 2 tỷ USD từ EU đối với TikTok vì thiết kế gây nghiện, ảnh hưởng đến sức khỏe người dùng trẻ."
+          "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
+          "source": "vietnamnet_vn",
+          "url": "https://vietnamnet.vn/de-xuat-chung-khoan-hoa-cac-khoan-cho-vay-bat-dong-san-2586417.html",
+          "excerpt": "Chủ tịch VSDC kiến nghị chứng khoán hóa nợ bất động sản để giảm áp lực cho ngân hàng."
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "Bê bối quản trị Big Tech",
-          "why_mentioned": "Án phạt kỷ lục của EU đối với TikTok và các bê bối liên quan đến Nvidia.",
-          "evidence_hint": "Lặp lại ở nhiều nguồn lớn như tuoitre.vn, cafef.vn, wired.com."
-        },
-        {
-          "topic": "Chính sách thuế và xuất nhập cảnh Việt Nam",
-          "why_mentioned": "Tác động trực tiếp đến kiều bào và doanh nghiệp trong dịp cuối năm.",
-          "evidence_hint": "Được đưa tin rộng rãi trên các báo chính thống như thanhniên.vn, dantri.com.vn."
+          "topic": "Chính sách tiền tệ và Lãi suất",
+          "why_mentioned": "Tác động trực tiếp đến dòng vốn toàn cầu và tỷ giá.",
+          "evidence_hint": "BOJ tăng lãi suất, áp lực lên tài sản rủi ro."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Án phạt TikTok tại EU",
-          "why_hot": "Mức phạt kỷ lục 2 tỷ USD, tạo tiền lệ pháp lý quan trọng.",
-          "impact": "Thay đổi cách thức vận hành của các nền tảng mạng xã hội tại EU.",
-          "evidence_hint": "Được đưa tin bởi nhiều nguồn quốc tế và Việt Nam."
+          "topic": "AI và An ninh mạng",
+          "why_hot": "Sự gia tăng của tội phạm mạng sử dụng AI.",
+          "impact": "Đe dọa hạ tầng số quốc gia và doanh nghiệp.",
+          "evidence_hint": "Cảnh báo về khung tấn công ARTEX."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Dịch chuyển dòng vốn sang hạ tầng thực",
-          "why_watch": "Nhà đầu tư đang rời bỏ các tài sản đầu cơ cao để hướng tới các dự án hạ tầng và công nghệ có nền tảng."
+          "signal": "Chứng khoán hóa nợ bất động sản",
+          "why_watch": "Giải pháp tài chính mới nhằm tháo gỡ nút thắt vốn."
         }
       ],
       "watch_next": [
-        "Phản ứng của thị trường chứng khoán trước các thông tin về margin",
-        "Tiến độ các văn bản hướng dẫn về tạm hoãn xuất cảnh tại Việt Nam",
-        "Diễn biến giá vàng và tỷ giá USD/VND",
-        "Động thái mới từ Thượng viện Mỹ liên quan đến Nvidia"
+        "Phản ứng của thị trường tài chính với lãi suất Nhật Bản",
+        "Tiến độ văn bản hướng dẫn Luật Bất động sản",
+        "Diễn biến an ninh mạng liên quan đến AI agent"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "EU phạt TikTok 2 tỷ USD vì thiết kế gây nghiện",
-        "one_sentence": "Án phạt kỷ lục 1,91 tỷ Euro theo Đạo luật Dịch vụ Kỹ thuật số (DSA) buộc TikTok phải thay đổi các tính năng gây nghiện như cuộn vô tận để bảo vệ người dùng trẻ.",
-        "why_it_matters": "Tạo tiền lệ pháp lý quan trọng cho việc quản lý các nền tảng mạng xã hội toàn cầu.",
-        "watch_next": "Các thay đổi thiết kế ứng dụng của TikTok tại thị trường EU.",
-        "source_urls": [
-          "https://tuoitre.vn/eu-phat-tiktok-2-ti-usd-noi-nen-tang-nay-nhu-may-danh-bac-100261217202138349.htm"
-        ]
+        "title": "Nhật Bản nâng lãi suất lên 1,5%, cao nhất 31 năm",
+        "one_sentence": "Việc BOJ tăng lãi suất lần thứ 3 trong năm 2026 lên mức 1,5% đã gây áp lực lên các tài sản rủi ro toàn cầu, bao gồm cả Bitcoin.",
+        "why_it_matters": "Tác động trực tiếp đến dòng chú ý thị trường và áp lực tỷ giá tại Việt Nam.",
+        "watch_next": "Biến động tỷ giá JPY/VND và phản ứng của thị trường chứng khoán.",
+        "source_urls": []
       },
       {
         "rank": 2,
-        "title": "Chính phủ nghiên cứu tạm dừng tạm hoãn xuất cảnh vì nợ thuế",
-        "one_sentence": "Phó Thủ tướng chỉ đạo Bộ Tài chính và Bộ Tư pháp nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh đến hết tháng 6/2028 nhằm hỗ trợ kiều bào và doanh nghiệp dịp Tết.",
-        "why_it_matters": "Tháo gỡ điểm nghẽn hành chính, đảm bảo quyền lợi công dân và kiều bào.",
-        "watch_next": "Văn bản hướng dẫn chính thức từ Bộ Tài chính.",
+        "title": "Đề xuất chứng khoán hóa nợ bất động sản để khơi thông vốn",
+        "one_sentence": "Chủ tịch VSDC Nguyễn Sơn đề xuất chuyển hóa các khoản vay bất động sản thành sản phẩm tài chính giao dịch được nhằm giảm áp lực cho ngân hàng.",
+        "why_it_matters": "Đây là giải pháp chính sách quan trọng nhằm tháo gỡ nút thắt vốn cho bất động sản và giảm rủi ro hệ thống ngân hàng.",
+        "watch_next": "Các văn bản hướng dẫn cụ thể từ Ngân hàng Nhà nước và Bộ Tài chính.",
         "source_urls": [
-          "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-viec-tam-dung-ap-dung-bien-phap-tam-hoan-xuat-canh-100261217140214469.htm"
+          "https://vietnamnet.vn/de-xuat-chung-khoan-hoa-cac-khoan-cho-vay-bat-dong-san-2586417.html"
         ]
       },
       {
         "rank": 3,
-        "title": "Giá vàng thế giới biến động mạnh quanh mốc 3.700 USD/ounce",
-        "one_sentence": "Giá vàng chịu áp lực điều chỉnh sau khi ECB quyết định nâng lãi suất thêm 0,25 điểm phần trăm, đưa lãi suất tiền gửi lên 2,75% trong cuộc họp cuối năm.",
-        "why_it_matters": "Tác động trực tiếp đến chính sách tiền tệ toàn cầu và tâm lý nhà đầu tư.",
-        "watch_next": "Phản ứng của giá vàng trong nước so với thế giới.",
+        "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+        "one_sentence": "",
+        "why_it_matters": "Phát hiện sinh học mới có ý nghĩa quan trọng đối với chu trình carbon toàn cầu.",
+        "watch_next": "",
         "source_urls": [
-          "https://vietnamnet.vn/gia-vang-hom-nay-18-12-tang-vot-roi-quay-dau-tuot-moc-3-700-usd-ounce-2586298.html"
+          "https://sciencedaily.com/releases/2026/12/261216074049.htm"
         ]
       }
     ],
@@ -113,24 +104,24 @@
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự điều chỉnh của các tài sản rủi ro và những nỗ lực tháo gỡ điểm nghẽn chính sách tại Việt Nam. Dòng tiền đang có xu hướng dịch chuyển từ các tài sản đầu cơ sang các lĩnh vực có nền tảng thực tế, trong khi các ngân hàng thương mại đang đối mặt với áp lực thanh khoản và quản trị rủi ro margin. Các chính sách về thuế và xuất nhập cảnh đang được điều chỉnh linh hoạt để hỗ trợ doanh nghiệp và kiều bào, phản ánh sự lắng nghe của cơ quan quản lý trước các vấn đề xã hội nóng. Đặc biệt, việc Ngân hàng Nhà nước hoán đổi 1 tỷ USD ngoại tệ để hỗ trợ thanh khoản cho thấy sự chủ động trong điều hành tỷ giá.",
+        "sector_thesis": "Ngành tài chính 48 giờ qua tập trung vào việc tái cấu trúc vốn và tháo gỡ rủi ro bất động sản. Các ngân hàng lớn như BIDV, Vietcombank đang đẩy mạnh tăng vốn điều lệ để đáp ứng chuẩn an toàn mới, trong khi các đề xuất chính sách như chứng khoán hóa nợ bất động sản cho thấy nỗ lực đa dạng hóa kênh huy động vốn. Sự phân hóa lãi suất và áp lực từ thị trường quốc tế đang buộc các tổ chức tài chính phải thận trọng hơn trong quản trị rủi ro tín dụng tiêu dùng, khi nợ xấu tại các công ty tài chính tăng 14,9% trong nửa đầu năm 2026.",
         "subsector_briefs": [
           {
-            "name": "Chính sách tiền tệ và Tài khóa",
-            "overview": "Các động thái điều hành lãi suất của ECB và Ngân hàng Nhà nước Việt Nam đang định hình lại chi phí vốn.",
+            "name": "Tín dụng và Ngân hàng",
+            "overview": "Các ngân hàng Việt Nam đang chạy đua tăng vốn điều lệ để đáp ứng các quy định thanh khoản mới theo Thông tư 50/2026.",
             "key_points": [
-              "ECB tăng lãi suất lần thứ ba trong năm 2026",
-              "Ngân hàng Nhà nước hoán đổi 1 tỷ USD hỗ trợ thanh khoản"
+              "BIDV đạt vốn điều lệ hơn 90.000 tỷ đồng",
+              "Nợ xấu công ty tài chính tăng 14,9%"
             ],
             "key_story_titles": [
-              "Ngân hàng Nhà nước hoán đổi ngoại tệ, hỗ trợ thanh khoản hệ thống"
+              "Ngân hàng Việt Nam đẩy mạnh tăng vốn điều lệ"
             ],
             "representative_sources": [
               {
-                "title": "Giá USD tiếp tục tăng",
-                "source": "thanhnien_vn",
-                "url": "https://thanhnien.vn/gia-usd-tiep-tuc-tang-185261217125249305.htm",
-                "excerpt": "Động thái hoán đổi 1 tỷ USD giúp giảm lãi suất liên ngân hàng, hỗ trợ thanh khoản hệ thống."
+                "title": "Lý do ngân hàng 'đua' tăng vốn",
+                "source": "tienphong_vn",
+                "url": "https://tienphong.vn/ly-do-ngan-hang-dua-tang-von-post1904237.tpo",
+                "excerpt": "BIDV trở thành ngân hàng đầu tiên trong nhóm Big4 có vốn điều lệ vượt 90.000 tỷ đồng."
               }
             ]
           }
@@ -138,31 +129,31 @@
         "story_dossiers": [
           {
             "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "Thị trường vốn và Ngân hàng",
-            "title": "Giao dịch thỏa thuận ngân hàng tăng đột biến",
-            "summary": "Các cổ phiếu ngân hàng như STB, MSB, LPB ghi nhận hàng nghìn tỷ đồng được sang tay qua thỏa thuận, đặt ra câu hỏi về mục đích thực sự của dòng tiền trong bối cảnh thanh khoản suy giảm.",
+            "depth_level": "major",
+            "sub_sector": "Bất động sản & Tài chính",
+            "title": "Tháo gỡ nút thắt vốn bất động sản",
+            "summary": "Chủ tịch VSDC Nguyễn Sơn đề xuất chứng khoán hóa các khoản vay bất động sản thành sản phẩm tài chính giao dịch được trên thị trường vốn. Đây là giải pháp chiến lược nhằm giảm áp lực cho hệ thống ngân hàng khi dư nợ tín dụng bất động sản chiếm khoảng 25% tổng dư nợ, đồng thời tạo kênh huy động vốn dài hạn cho doanh nghiệp.",
             "main_developments": [
-              "Hơn 350 triệu cổ phiếu và chứng chỉ quỹ được giao dịch thỏa thuận trong phiên 15/12",
-              "Giá trị giao dịch thỏa thuận đạt hơn 8.750 tỷ đồng, chiếm 54% tổng giá trị sàn HoSE",
-              "Chuyên gia nghi ngờ dòng tiền liên quan đến thu xếp nguồn tiền xử lý margin"
+              "Đề xuất chuyển hóa nợ bất động sản thành sản phẩm tài chính giao dịch được.",
+              "Dư nợ tín dụng bất động sản hiện chiếm khoảng 25% tổng dư nợ tín dụng toàn nền kinh tế.",
+              "Bộ Xây dựng đang khẩn trương hoàn thiện văn bản hướng dẫn Luật Nhà ở và Luật Kinh doanh bất động sản 2026."
             ],
-            "why_it_matters": "Phản ánh rủi ro đòn bẩy và sự phân hóa dòng tiền trong thị trường chứng khoán Việt Nam.",
+            "why_it_matters": "Giải pháp này có khả năng thay đổi cấu trúc huy động vốn cho lĩnh vực bất động sản, giảm rủi ro hệ thống cho các ngân hàng thương mại.",
             "affected_groups": [
-              "Nhà đầu tư cá nhân",
               "Ngân hàng thương mại",
-              "Thị trường chứng khoán"
+              "Doanh nghiệp bất động sản",
+              "Nhà đầu tư"
             ],
             "watch_next": [
-              "Biến động thanh khoản các phiên tới",
-              "Thông tin công bố từ các cổ đông lớn"
+              "Phản ứng của Ngân hàng Nhà nước về tính khả thi của chứng khoán hóa nợ",
+              "Tiến độ ban hành văn bản hướng dẫn Luật Bất động sản 2026"
             ],
             "representative_sources": [
               {
-                "title": "Cổ phiếu ngân hàng được sang tay hàng nghìn tỷ đồng, dòng tiền nào đứng sau?",
+                "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
                 "source": "vietnamnet_vn",
-                "url": "https://vietnamnet.vn/co-phieu-ngan-hang-duoc-sang-tay-hang-nghin-ty-dong-dong-tien-nao-dung-sau-2585906.html",
-                "excerpt": "Phân tích về các giao dịch thỏa thuận đột biến tại nhóm cổ phiếu ngân hàng."
+                "url": "https://vietnamnet.vn/de-xuat-chung-khoan-hoa-cac-khoan-cho-vay-bat-dong-san-2586417.html",
+                "excerpt": "Kiến nghị chuyển hóa nợ bất động sản thành sản phẩm tài chính giao dịch được."
               }
             ]
           }
@@ -171,60 +162,86 @@
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ & AI trong 48 giờ qua không chỉ nổi bật ở câu chuyện cổ phiếu công nghệ, mà còn ở hạ tầng dữ liệu, bán dẫn và các vấn đề pháp lý liên quan đến Big Tech. Các bê bối quản trị tại Nvidia và án phạt kỷ lục dành cho TikTok cho thấy sự giám sát ngày càng chặt chẽ của các chính phủ đối với các tập đoàn công nghệ lớn. Đồng thời, các dự án hạ tầng công nghệ tại Việt Nam như nhà máy sản xuất pin xe điện đang cho thấy những bước tiến quan trọng trong việc nội địa hóa công nghệ và tham gia sâu vào chuỗi giá trị toàn cầu. Việc phát triển vật liệu mới như Niobium Phosphide cũng mở ra hướng đi mới cho chip máy tính thế hệ tiếp theo.",
+        "sector_thesis": "Công nghệ và AI trong 48 giờ qua nổi bật ở hạ tầng dữ liệu và bán dẫn. Các doanh nghiệp đang chuyển dịch từ thử nghiệm sang triển khai thực tế, với sự chú trọng vào AI tại biên và hạ tầng kết nối. Tuy nhiên, sự gia tăng của tội phạm mạng sử dụng AI đang đặt ra thách thức lớn về an ninh, buộc các tổ chức phải đầu tư mạnh hơn vào kỹ năng bảo mật và giám sát con người trong các quyết định tự động. Thương vụ Tasco thâu tóm Cốc Cốc cho thấy xu hướng M&A công nghệ số tại Việt Nam đang tăng tốc.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Công nghệ tiêu dùng",
-            "title": "TikTok bị EU phạt kỷ lục 2 tỷ USD",
-            "summary": "Ủy ban châu Âu áp mức phạt kỷ lục 1,91 tỷ Euro lên TikTok do vi phạm Đạo luật Dịch vụ Kỹ thuật số, yêu cầu thay đổi các tính năng gây nghiện như cuộn vô tận.",
+            "sub_sector": "An ninh mạng",
+            "title": "Làn sóng tấn công mạng sử dụng AI",
+            "summary": "Các nhóm tội phạm mạng đang sử dụng khung công cụ tấn công ARTEX dựa trên AI agent để khai thác lỗ hổng NemesIIS, gây ảnh hưởng đến hệ thống của NASA, Bộ Năng lượng Mỹ và nhiều cơ quan chính phủ tại châu Âu. Tại Việt Nam, số lượng tổ chức bị tấn công ransomware tăng mạnh từ 22 lên 48, tập trung vào các lĩnh vực công nghệ, giáo dục và sản xuất.",
             "main_developments": [
-              "TikTok bị phạt 1,91 tỷ Euro vì thiết kế gây nghiện",
-              "15% người dùng trẻ dành hơn 4 giờ mỗi ngày trên nền tảng",
-              "EU yêu cầu thay đổi thiết kế ứng dụng cho 189 triệu người dùng tại khu vực"
+              "Microsoft xác nhận tin tặc sử dụng ARTEX để khai thác lỗ hổng NemesIIS.",
+              "Dữ liệu giám sát ghi nhận gần 20.000 địa chỉ IP liên quan đến các công cụ tấn công AI.",
+              "35% doanh nghiệp Việt xác định nhận thức nhân viên là rủi ro an ninh mạng hàng đầu."
             ],
-            "why_it_matters": "Tạo tiền lệ pháp lý quan trọng cho việc quản lý các nền tảng mạng xã hội toàn cầu.",
+            "why_it_matters": "Sự trỗi dậy của AI agent trong tấn công mạng đang đe dọa trực tiếp đến hạ tầng số quốc gia và sự ổn định của doanh nghiệp.",
             "affected_groups": [
-              "TikTok",
-              "Người dùng trẻ",
-              "Cơ quan quản lý EU"
+              "Cơ quan chính phủ",
+              "Doanh nghiệp công nghệ",
+              "Hạ tầng trọng yếu"
             ],
             "watch_next": [
-              "Các thay đổi thiết kế ứng dụng của TikTok tại thị trường EU"
+              "Diễn biến các cuộc tấn công ransomware tại Việt Nam",
+              "Các biện pháp phòng thủ AI mới từ Microsoft"
             ],
-            "representative_sources": [
-              {
-                "title": "EU phạt TikTok 2 tỉ USD, nói nền tảng này như 'máy đánh bạc'",
-                "source": "tuoitre_vn",
-                "url": "https://tuoitre.vn/eu-phat-tiktok-2-ti-usd-noi-nen-tang-nay-nhu-may-danh-bac-100261217202138349.htm",
-                "excerpt": "Án phạt kỷ lục 2 tỷ USD từ EU đối với TikTok vì thiết kế gây nghiện, ảnh hưởng đến sức khỏe người dùng trẻ."
-              }
-            ]
+            "representative_sources": []
           }
         ]
       },
       {
         "code": "news",
         "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự & Chính trị trong 48 giờ qua tập trung vào các nỗ lực nhân đạo trong xung đột Nga-Ukraine và các chỉ đạo quyết liệt từ Chính phủ Việt Nam về quản trị thông tin và tháo gỡ khó khăn cho người dân. Các sự kiện địa chính trị khu vực Đông Âu và các cuộc đàm phán ngoại giao cấp cao giữa Mỹ và Trung Quốc đang định hình lại bức tranh an ninh và kinh tế toàn cầu, trong khi tại Việt Nam, các chính sách về lương tối thiểu và quản lý thông tin báo chí đang được đẩy mạnh để đảm bảo sự minh bạch và ổn định xã hội.",
+        "sector_thesis": "Thời sự và chính trị 48 giờ qua tập trung vào các chỉ đạo chỉnh đốn Đảng và điều chỉnh hạ tầng chiến lược. Việc khai trừ Đảng đối với nhiều cán bộ cấp cao và chỉ thị không tổ chức thăm chúc Tết cấp trên thể hiện quyết tâm kỷ luật, kỷ cương. Đồng thời, các dự án hạ tầng trọng điểm như sân bay Long Thành đang được xem xét điều chỉnh lộ trình sang tháng 10/2027 để đảm bảo tính đồng bộ và hiệu quả vận hành, phản ánh nỗ lực của Chính phủ trong việc tháo gỡ các điểm nghẽn hạ tầng quốc gia.",
+        "subsector_briefs": [],
+        "story_dossiers": [
+          {
+            "rank": 1,
+            "depth_level": "major",
+            "sub_sector": "Hạ tầng quốc gia",
+            "title": "Điều chỉnh lộ trình sân bay Long Thành",
+            "summary": "Tổng công ty Cảng hàng không Việt Nam (ACV) đã chính thức báo cáo Chính phủ về việc điều chỉnh thời điểm khai thác thương mại giai đoạn 1 của dự án sân bay Long Thành sang tháng 10/2027. Việc lùi thời gian này nhằm đảm bảo các hạng mục hạ tầng kết nối và hệ thống vận hành được đồng bộ, đáp ứng các tiêu chuẩn an toàn hàng không quốc tế trước khi đưa vào khai thác chính thức.",
+            "main_developments": [
+              "ACV đề xuất lùi thời điểm khai thác sang tháng 10/2027.",
+              "Bộ Xây dựng ủng hộ đề xuất để đảm bảo tính đồng bộ các hạng mục.",
+              "Các hãng hàng không và doanh nghiệp logistics cần thời gian chuẩn bị từ 6-12 tháng."
+            ],
+            "why_it_matters": "Đây là dự án hạ tầng trọng điểm quốc gia, việc điều chỉnh lộ trình có tác động trực tiếp đến năng lực logistics và vận tải hàng không của Việt Nam.",
+            "affected_groups": [
+              "Ngành hàng không",
+              "Logistics",
+              "Nhà đầu tư"
+            ],
+            "watch_next": [
+              "Quyết định phê duyệt chính thức từ Chính phủ",
+              "Tiến độ hoàn thiện các hạng mục hạ tầng kết nối"
+            ],
+            "representative_sources": []
+          }
+        ]
+      },
+      {
+        "code": "trends",
+        "name": "Xu hướng & Đời sống",
+        "sector_thesis": "Xu hướng và đời sống 48 giờ qua phản ánh sự chuyển dịch trong hành vi tiêu dùng và ý thức bảo vệ sức khỏe. Người tiêu dùng Việt đang ưu tiên các sản phẩm minh bạch nguồn gốc và tích cực tham gia vào các mô hình bán lẻ hiện đại. Đồng thời, các cảnh báo về sức khỏe cộng đồng liên quan đến kháng sinh và trầm cảm đang nhận được sự quan tâm lớn, cho thấy ý thức về lối sống bền vững và an toàn đang ngày càng được nâng cao. Thời tiết rét đậm tại miền Bắc cũng đang ảnh hưởng trực tiếp đến đời sống người dân.",
         "subsector_briefs": [
           {
-            "name": "Chính sách công Việt Nam",
-            "overview": "Chính phủ tập trung tháo gỡ khó khăn cho người dân và doanh nghiệp thông qua các nghị định mới.",
+            "name": "Tiêu dùng và Sức khỏe",
+            "overview": "Người tiêu dùng ưu tiên các sản phẩm minh bạch nguồn gốc, trong khi các cảnh báo y tế về kháng sinh được quan tâm.",
             "key_points": [
-              "Nghiên cứu tạm dừng tạm hoãn xuất cảnh do nợ thuế",
-              "Điều chỉnh lương tối thiểu vùng từ 1/1/2027"
+              "Thu hồi 51 loại mỹ phẩm vi phạm",
+              "Mối liên hệ giữa kháng sinh và hội chứng ruột kích thích"
             ],
             "key_story_titles": [
-              "Việt Nam nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh đối với người nợ thuế"
+              "Xu hướng minh bạch nguồn gốc thực phẩm"
             ],
             "representative_sources": [
               {
-                "title": "Báo Tiền Phong số 352",
-                "source": "tienphong_vn",
-                "url": "https://tienphong.vn/epaper/2026/TP-352"
+                "title": "Minh bạch nguồn gốc: Hướng đi bền vững của bò tươi ủ mát Niku-Ichi",
+                "source": "vietnamnet_vn",
+                "url": "https://vietnamnet.vn/minh-bach-nguon-goc-huong-di-ben-vung-cua-bo-tuoi-u-mat-niku-ichi-2586466.html",
+                "excerpt": "Người tiêu dùng ưu tiên sản phẩm có thông tin xuất xứ rõ ràng và quy trình sản xuất khép kín."
               }
             ]
           }
@@ -232,66 +249,28 @@
         "story_dossiers": [
           {
             "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "Địa chính trị",
-            "title": "Nga và Ukraine trao đổi tù binh lớn nhất",
-            "summary": "Hơn 1.000 tù binh được trao trả trong hai ngày, đánh dấu bước tiến nhân đạo hiếm hoi giữa xung đột Nga-Ukraine với sự trung gian của Mỹ và UAE.",
+            "depth_level": "brief",
+            "sub_sector": "Tiêu dùng",
+            "title": "Xu hướng minh bạch nguồn gốc thực phẩm",
+            "summary": "Người tiêu dùng Việt Nam đang chuyển dịch mạnh mẽ sang ưu tiên các sản phẩm có quy trình sản xuất khép kín và minh bạch thông tin. Các thương hiệu thực phẩm như bò tươi ủ mát Niku-Ichi đang thu hút sự chú ý nhờ việc công khai nguồn gốc, hạn sử dụng và hướng dẫn bảo quản, phản ánh nhu cầu ngày càng cao về an toàn thực phẩm.",
             "main_developments": [
-              "1.002 tù binh được trao trả trong hai ngày 15-16/12",
-              "Kết quả đàm phán có sự trung gian của Mỹ và UAE",
-              "Mở ra hy vọng cho các nỗ lực kiến tạo hòa bình"
+              "Người tiêu dùng ưu tiên sản phẩm có nhãn mác đầy đủ và thông tin nhà sản xuất.",
+              "Các mô hình bán lẻ tích hợp đang phát triển mạnh tại các đô thị lớn."
             ],
-            "why_it_matters": "Sự kiện nhân đạo lớn nhất trong xung đột, có tác động địa chính trị đáng kể.",
+            "why_it_matters": "Sự thay đổi này thúc đẩy các doanh nghiệp thực phẩm phải nâng cao tiêu chuẩn sản xuất và minh bạch hóa chuỗi cung ứng.",
             "affected_groups": [
-              "Nga",
-              "Ukraine",
-              "Cộng đồng quốc tế"
+              "Người tiêu dùng",
+              "Doanh nghiệp thực phẩm"
             ],
             "watch_next": [
-              "Các nỗ lực đàm phán hòa bình tiếp theo"
+              "Xu hướng tiêu dùng thực phẩm sạch trong dịp Tết 2027"
             ],
             "representative_sources": [
               {
-                "title": "Nga - Ukraine: Điểm chạm nhân đạo giữa bàn cờ chính trị còn nhiều bất đồng",
-                "source": "tienphong_vn",
-                "url": "https://tienphong.vn/nga-ukraine-diem-cham-nhan-dao-giua-ban-co-chinh-tri-con-nhieu-bat-dong-post1904043.tpo",
-                "excerpt": "Sự kiện nhân đạo lớn nhất trong xung đột Nga-Ukraine, có tác động địa chính trị đáng kể."
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "code": "trends",
-        "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng & Đời sống trong 48 giờ qua ghi nhận những cảnh báo quan trọng về an ninh mạng và sức khỏe cộng đồng, cùng với đó là các xu hướng phát triển bền vững đang lan tỏa trong cộng đồng doanh nghiệp Việt. Sự ra đi của YouTuber Hậu Hoàng và các cảnh báo về lừa đảo qua mạng xã hội cho thấy tầm ảnh hưởng lớn của không gian số đối với đời sống văn hóa và an ninh cá nhân. Đồng thời, các xu hướng như du lịch xuyên thế hệ và thực hành ESG đang trở thành những điểm sáng, định hình lại cách thức kết nối gia đình và quản trị doanh nghiệp bền vững.",
-        "subsector_briefs": [],
-        "story_dossiers": [
-          {
-            "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "Sức khỏe và Đời sống",
-            "title": "Miền Bắc đón đợt rét đậm, rét hại",
-            "summary": "Trung tâm Dự báo khí tượng thủy văn quốc gia cảnh báo đợt không khí lạnh mạnh nhất từ đầu mùa, gây rét hại diện rộng tại miền Bắc từ ngày 19/12.",
-            "main_developments": [
-              "Nhiệt độ Bắc Bộ phổ biến từ 8-11 độ, vùng núi dưới 6 độ",
-              "Đợt không khí lạnh bắt đầu ảnh hưởng từ đêm 18/12",
-              "Bộ Y tế khuyến cáo người dân giữ ấm và tránh đốt than trong phòng kín"
-            ],
-            "why_it_matters": "Ảnh hưởng trực tiếp đến sức khỏe cộng đồng và sản xuất nông nghiệp.",
-            "affected_groups": [
-              "Người dân miền Bắc",
-              "Ngành nông nghiệp"
-            ],
-            "watch_next": [
-              "Diễn biến nhiệt độ trong những ngày tới"
-            ],
-            "representative_sources": [
-              {
-                "title": "Miền Bắc đón rét hại",
-                "source": "tienphong_vn",
-                "url": "https://tienphong.vn/mien-bac-don-ret-hai-post1904006.tpo",
-                "excerpt": "Cảnh báo đợt không khí lạnh mạnh nhất từ đầu mùa, gây rét hại diện rộng tại miền Bắc."
+                "title": "Minh bạch nguồn gốc: Hướng đi bền vững của bò tươi ủ mát Niku-Ichi",
+                "source": "vietnamnet_vn",
+                "url": "https://vietnamnet.vn/minh-bach-nguon-goc-huong-di-ben-vung-cua-bo-tuoi-u-mat-niku-ichi-2586466.html",
+                "excerpt": "Người tiêu dùng ưu tiên sản phẩm có thông tin xuất xứ rõ ràng và quy trình sản xuất khép kín."
               }
             ]
           }
@@ -300,58 +279,79 @@
     ],
     "watchlist_24_72h": [
       {
-        "theme": "Địa chính trị Trung Đông",
-        "what_to_watch": "Xác nhận chính thức thỏa thuận Mỹ-Iran và phản ứng giá dầu Brent",
-        "why": "Ảnh hưởng trực tiếp đến an ninh năng lượng toàn cầu."
+        "theme": "Chính sách tiền tệ Nhật Bản",
+        "what_to_watch": "Phản ứng của thị trường tài chính toàn cầu và tỷ giá JPY/VND",
+        "why": "BOJ nâng lãi suất lên 1,5% gây áp lực lên tài sản rủi ro."
       },
       {
-        "theme": "Chính sách thuế Việt Nam",
-        "what_to_watch": "Văn bản hướng dẫn tạm dừng tạm hoãn xuất cảnh",
-        "why": "Tác động trực tiếp đến quyền lợi kiều bào và doanh nghiệp."
+        "theme": "Luật Bất động sản Việt Nam",
+        "what_to_watch": "Tiến độ ban hành các văn bản hướng dẫn Luật Nhà ở và Luật Kinh doanh bất động sản",
+        "why": "Ảnh hưởng trực tiếp đến thị trường bất động sản năm 2027."
       },
       {
-        "theme": "Thị trường tài chính",
-        "what_to_watch": "Biến động giá vàng và tỷ giá USD/VND",
-        "why": "Phản ánh tâm lý nhà đầu tư trước các quyết định lãi suất."
+        "theme": "An ninh mạng AI",
+        "what_to_watch": "Diễn biến các cuộc tấn công ransomware tại Việt Nam",
+        "why": "Tội phạm mạng đang sử dụng AI agent để tấn công hạ tầng trọng yếu."
       },
       {
-        "theme": "Công nghệ bán dẫn",
-        "what_to_watch": "Động thái mới từ Thượng viện Mỹ về Nvidia",
-        "why": "Ảnh hưởng đến chuỗi cung ứng chip AI toàn cầu."
-      },
-      {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bitcoin phục hồi trên 45.000 USD giữa bối cảnh thị trường tài chính biến động",
-        "why": "Phản ánh sự tương quan giữa tài sản rủi ro và cổ phiếu công nghệ trong bối cảnh vĩ mô phức tạp."
+        "theme": "Hạ tầng hàng không",
+        "what_to_watch": "Quyết định chính thức của Chính phủ về sân bay Long Thành",
+        "why": "Dự án trọng điểm quốc gia có tác động lớn đến logistics."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bộ Xây dựng đẩy mạnh phòng chống tham nhũng và tháo gỡ vướng mắc dự án đầu tư",
-        "why": "Đây là chỉ đạo quan trọng từ Chính phủ nhằm quản lý chặt chẽ đầu tư công và tháo gỡ điểm nghẽn cho các dự án hạ tầng."
+        "what_to_watch": "Bitcoin biến động mạnh trước áp lực lãi suất toàn cầu",
+        "why": "Tác động trực tiếp của chính sách tiền tệ Nhật Bản đến tài sản rủi ro toàn cầu."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Trung Nam đề xuất chương trình chống ngập và giao thông ngầm 1,14 triệu tỷ đồng",
-        "why": "Dự án hạ tầng có quy mô vốn đặc biệt lớn, tác động trực tiếp đến quy hoạch và ngân sách TP.HCM."
+        "what_to_watch": "Bộ Xây dựng yêu cầu khẩn trương hoàn thiện văn bản hướng dẫn Luật Nhà ở và Luật Kinh doanh bất động sản",
+        "why": "Đây là chỉ đạo then chốt ảnh hưởng trực tiếp đến thị trường bất động sản Việt Nam trong năm 2027."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Nghiên cứu mới: Thuốc ung thư CADD522 có tiềm năng điều trị loãng xương và giảm béo sau mãn kinh",
-        "why": "Tác động kép của thuốc lên cả xương và chuyển hóa mỡ là một phát hiện quan trọng cho y tế dự phòng."
+        "what_to_watch": "Ngân hàng Việt Nam đẩy mạnh tăng vốn điều lệ để đáp ứng chuẩn an toàn mới",
+        "why": "Phản ánh chiến lược tài chính của nhóm ngân hàng chủ chốt trong bối cảnh thay đổi quy định thanh khoản."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Giá vàng thế giới biến động mạnh quanh mốc 3.700 USD/ounce",
-        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư và chính sách tiền tệ toàn cầu."
+        "what_to_watch": "Vaccine COVID-19 mang lại giá trị kinh tế khổng lồ",
+        "why": "Đánh giá tác động kinh tế vĩ mô của một sự kiện y tế toàn cầu quan trọng."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Tasco hoàn tất thâu tóm Cốc Cốc và VTII, xây dựng hệ sinh thái số",
+        "why": "Đánh dấu bước chuyển dịch chiến lược của Tasco từ dịch vụ giao thông sang hệ sinh thái công nghệ số."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "Thượng viện Mỹ gây sức ép lên Nvidia về xuất khẩu chip sang Trung Quốc",
-        "why": "Tác động trực tiếp đến chuỗi cung ứng bán dẫn toàn cầu và chính sách thương mại Mỹ-Trung."
+        "what_to_watch": "Anthropic công bố quỹ 100 triệu USD cho nghiên cứu AI sinh học",
+        "why": "Bước tiến quan trọng trong việc ứng dụng AI vào nghiên cứu khoa học thực nghiệm."
       }
     ],
-    "source_desk": [],
-    "gaps_and_limits": "Thiếu các báo cáo chi tiết về tác động kinh tế thực tế của các chính sách thuế mới đối với doanh nghiệp nhỏ và vừa.",
+    "source_desk": [
+      {
+        "topic": "Tài chính & Ngân hàng",
+        "representative_sources": [
+          {
+            "title": "Lý do ngân hàng 'đua' tăng vốn",
+            "source": "tienphong_vn",
+            "url": "https://tienphong.vn/ly-do-ngan-hang-dua-tang-von-post1904237.tpo"
+          }
+        ]
+      },
+      {
+        "topic": "Hạ tầng & Chính sách",
+        "representative_sources": [
+          {
+            "title": "Chính thức báo cáo Chính phủ việc lùi khai thác sân bay Long Thành gần 1 năm",
+            "source": "thanhnien_vn",
+            "url": "https://thanhnien.vn/chinh-thuc-bao-cao-chinh-phu-viec-lui-khai-thac-san-bay-long-thanh-gan-1-nam-185261218164124297.htm"
+          }
+        ]
+      }
+    ],
+    "gaps_and_limits": "Thiếu thông tin chi tiết về phản ứng cụ thể của thị trường chứng khoán quốc tế trước các thay đổi chính sách tiền tệ mới nhất.",
     "notable_articles": []
   }
 }
