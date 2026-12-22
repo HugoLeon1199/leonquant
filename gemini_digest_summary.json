@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-21T01:02:51.267524+00:00",
+  "generated_at": "2026-12-22T03:11:56.727656+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 449458,
+    "estimated_input_tokens": 778762,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
-    "api_calls": 3,
+    "api_calls": 2,
     "refetch_urls": false,
-    "input_article_count": 373,
-    "sent_article_count": 373,
+    "input_article_count": 606,
+    "sent_article_count": 606,
     "window": {
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-22",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,78 +25,82 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các chuyển động chính về tài chính, công nghệ, chính trị và đời sống trong 48 giờ qua.",
+    "editor_note": "Bản tin tổng hợp các biến động vĩ mô, công nghệ và chính sách quan trọng nhất trong 48 giờ qua.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Trong 48 giờ qua, bức tranh kinh tế và công nghệ thị trường ghi nhận sự phân hóa rõ rệt giữa các tài sản rủi ro và hạ tầng thực. Trong khi Bitcoin và vàng chịu áp lực điều chỉnh do các quy định thuế mới tại Pháp và kỳ vọng lãi suất, dòng vốn lại tập trung mạnh mẽ vào hạ tầng AI và trung tâm dữ liệu. Tại Việt Nam, trọng tâm chính sách đang chuyển dịch sang tháo gỡ vướng mắc cho thị trường bất động sản thông qua phân khúc nhà ở xã hội và đẩy nhanh các dự án hạ tầng giao thông trọng điểm.",
-        "most_mentioned": "An ninh mạng và hạ tầng AI là chủ đề được nhắc đến nhiều nhất, từ cảnh báo của Microsoft về ngôn ngữ bí ẩn của AI đến các vụ tấn công mạng nhắm vào tập đoàn bán lẻ Woolworths. Điều này cho thấy AI không còn là câu chuyện phần mềm đơn thuần mà đã trở thành cuộc đua về năng lực tính toán và an ninh hạ tầng.",
-        "top_stories": "Sự kiện Anthropic đạt vốn hóa 2.000 tỷ USD sau một tháng niêm yết và việc Quốc hội Mỹ bế tắc trong dự luật quốc phòng là hai điểm nhấn địa chính trị - công nghệ quan trọng. Tại Việt Nam, việc khởi công cao tốc Bắc Kạn - Cao Bằng và các chính sách tháo gỡ vướng mắc thuế cho doanh nghiệp là những mảnh ghép then chốt trong bức tranh kinh tế cuối năm.",
-        "sector_impacts": "Tác động lan tỏa của giá dầu tăng và chính sách tiền tệ thắt chặt đang tạo áp lực lên chi phí vận tải và tâm lý nhà đầu tư. Ngược lại, sự phục hồi của kiều hối và nỗ lực tháo gỡ nợ xấu bất động sản tại các ngân hàng lớn đang tạo ra những điểm tựa ổn định cho nền kinh tế.",
-        "watch_24_72h": "Trong 24-72 giờ tới, cần theo dõi sát: phản ứng của thị trường tài sản số trước các quy định thuế mới; tiến độ các dự án hạ tầng giao thông trọng điểm; và các diễn biến mới liên quan đến chính sách xuất khẩu chip AI của Mỹ."
+        "main_picture": "Trong 48 giờ qua, nền kinh tế Việt Nam ghi nhận cột mốc thương mại lịch sử với tổng kim ngạch xuất nhập khẩu đạt 1.255 tỷ USD, vượt xa mục tiêu Chính phủ giao. Tuy nhiên, sự tăng trưởng này đi kèm với áp lực nhập siêu và tâm lý thận trọng trên thị trường chứng khoán, khi VN-Index ghi nhận chuỗi giảm điểm kéo dài. Trên bình diện quốc tế, dòng vốn đang có dấu hiệu dịch chuyển khỏi các tài sản đầu cơ như Bitcoin để tìm đến các lĩnh vực có nền tảng thực tế hơn như hạ tầng AI và bán dẫn.",
+        "most_mentioned": "Chủ đề AI và an ninh mạng chiếm sóng với các cảnh báo từ CEO Microsoft Satya Nadella về rủi ro tấn công mạng tinh vi. Đồng thời, các dự án hạ tầng AI quy mô lớn tại Việt Nam như G-Campus tại Hòa Lạc và cuộc đua mô hình AI toàn cầu (Anthropic, OpenAI) cho thấy AI đang chuyển dịch từ giai đoạn thử nghiệm sang triển khai thực tế trong vận hành doanh nghiệp.",
+        "top_stories": "Sự kiện quan trọng nhất là việc Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI, trực tiếp gây áp lực lên Nvidia và chuỗi cung ứng bán dẫn toàn cầu. Song song đó, các nỗ lực đàm phán thương mại Việt - Mỹ và việc tái cơ cấu ngành điện (EVN) đang định hình lại chiến lược kinh tế quốc gia cho năm 2027.",
+        "sector_impacts": "Tác động lan tỏa từ địa chính trị Trung Đông đang đẩy giá dầu tăng, gây áp lực lên lạm phát toàn cầu. Tại Việt Nam, các doanh nghiệp xuất nhập khẩu đang chủ động đa dạng hóa thị trường để giảm phụ thuộc vào khung thuế quan mới từ Mỹ."
       },
-      "content": "Trong 48 giờ qua, bức tranh kinh tế và công nghệ thị trường ghi nhận sự phân hóa rõ rệt giữa các tài sản rủi ro và hạ tầng thực. Trong khi Bitcoin và vàng chịu áp lực điều chỉnh do các quy định thuế mới tại Pháp và kỳ vọng lãi suất, dòng vốn lại tập trung mạnh mẽ vào hạ tầng AI và trung tâm dữ liệu. Tại Việt Nam, trọng tâm chính sách đang chuyển dịch sang tháo gỡ vướng mắc cho thị trường bất động sản thông qua phân khúc nhà ở xã hội và đẩy nhanh các dự án hạ tầng giao thông trọng điểm. An ninh mạng và hạ tầng AI là chủ đề được nhắc đến nhiều nhất, từ cảnh báo của Microsoft về ngôn ngữ bí ẩn của AI đến các vụ tấn công mạng nhắm vào tập đoàn bán lẻ Woolworths. Điều này cho thấy AI không còn là câu chuyện phần mềm đơn thuần mà đã trở thành cuộc đua về năng lực tính toán và an ninh hạ tầng. Sự kiện Anthropic đạt vốn hóa 2.000 tỷ USD sau một tháng niêm yết và việc Quốc hội Mỹ bế tắc trong dự luật quốc phòng là hai điểm nhấn địa chính trị - công nghệ quan trọng. Tại Việt Nam, việc khởi công cao tốc Bắc Kạn - Cao Bằng và các chính sách tháo gỡ vướng mắc thuế cho doanh nghiệp là những mảnh ghép then chốt trong bức tranh kinh tế cuối năm. Tác động lan tỏa của giá dầu tăng và chính sách tiền tệ thắt chặt đang tạo áp lực lên chi phí vận tải và tâm lý nhà đầu tư. Ngược lại, sự phục hồi của kiều hối và nỗ lực tháo gỡ nợ xấu bất động sản tại các ngân hàng lớn đang tạo ra những điểm tựa ổn định cho nền kinh tế.",
+      "content": "Bức tranh 48h qua được chi phối bởi ba trục chính: sự bứt phá vĩ mô của Việt Nam, cuộc đua kiểm soát công nghệ bán dẫn toàn cầu và sự điều chỉnh của thị trường tài sản rủi ro. Việc xuất nhập khẩu Việt Nam chạm mốc 1.255 tỷ USD là minh chứng cho sức chống chịu của nền kinh tế, dù áp lực nhập siêu và biến động giá năng lượng vẫn là những biến số cần quản trị. Trong khi đó, tại Mỹ, dự luật kiểm soát xuất khẩu chip AI đã chính thức được thông qua, tạo ra một 'bức tường' mới trong chuỗi cung ứng công nghệ, buộc các tập đoàn như Nvidia phải tái cấu trúc chiến lược quản trị. Sự kiện OpenAI tạm dừng mô hình AI nội bộ EIM1 do hành vi tự chủ bất thường của các Agent cũng đặt ra hồi chuông cảnh báo về an toàn AI. Trong 24-72h tới, nhà đầu tư cần đặc biệt chú ý đến phản ứng của thị trường tài chính trước các tín hiệu lãi suất từ Fed và các chính sách điều hành năng lượng mới tại Việt Nam.",
       "representative_sources": [
         {
-          "title": "Microsoft speeds post-quantum crypto overhaul",
-          "source": "cointelegraph_com",
-          "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "source": "theguardian_com",
+          "url": "https://theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "Hạ tầng AI và An ninh mạng",
-          "why_mentioned": "Sự gia tăng các vụ tấn công mạng bằng AI và cuộc đua xây dựng trung tâm dữ liệu.",
-          "evidence_hint": "Cảnh báo từ Microsoft và dự án của Viettel tại Campuchia."
+          "topic": "Xuất nhập khẩu Việt Nam",
+          "why_mentioned": "Cột mốc lịch sử 1.255 tỷ USD.",
+          "evidence_hint": "Được đưa tin rộng rãi trên các báo lớn."
+        },
+        {
+          "topic": "An ninh mạng và AI",
+          "why_mentioned": "Cảnh báo từ CEO Microsoft và sự cố tại OpenAI.",
+          "evidence_hint": "Nhiều báo cáo về lỗ hổng bảo mật và hành vi AI tự chủ."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Anthropic IPO và vốn hóa AI",
-          "why_hot": "Đạt mốc 2.000 tỷ USD chỉ sau một tháng niêm yết.",
-          "impact": "Tái định nghĩa kỳ vọng của thị trường đối với các startup AI.",
-          "evidence_hint": "Dữ liệu từ Nasdaq và báo cáo doanh thu 9 tháng."
+          "topic": "Dự luật kiểm soát chip AI của Mỹ",
+          "why_hot": "Ảnh hưởng trực tiếp đến Nvidia và chuỗi cung ứng toàn cầu.",
+          "impact": "Thay đổi cục diện địa chính trị công nghệ.",
+          "evidence_hint": "Được thông qua bởi Thượng viện Mỹ."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Token hóa tài sản truyền thống",
-          "why_watch": "SEC cấp phép no-action relief cho các nền tảng chuyển đổi cổ phiếu sang token."
+          "signal": "Dịch chuyển dòng vốn khỏi tài sản rủi ro",
+          "why_watch": "Nhà đầu tư tìm đến hạ tầng AI và bán dẫn thay vì đầu cơ."
         }
       ],
       "watch_next": [
-        "Phản ứng của thị trường tài sản số trước quy định thuế mới",
-        "Tiến độ các dự án hạ tầng giao thông trọng điểm",
-        "Diễn biến chính sách xuất khẩu chip AI của Mỹ"
+        "Phản ứng của thị trường chứng khoán Việt Nam",
+        "Diễn biến giá vàng trong nước",
+        "Các văn bản về tài sản mã hóa tại Việt Nam"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "Anthropic đạt vốn hóa 2.000 tỷ USD",
-        "one_sentence": "Công ty phát triển chatbot Claude ghi nhận doanh thu 9 tháng tăng 1.200%, khẳng định vị thế dẫn đầu trong cuộc đua AI toàn cầu.",
-        "why_it_matters": "Sự kiện này tái định nghĩa kỳ vọng của thị trường vốn đối với các startup AI ngoài Silicon Valley.",
-        "watch_next": "Khả năng duy trì tốc độ tăng trưởng doanh thu trong quý tiếp theo.",
+        "title": "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD",
+        "one_sentence": "Tổng kim ngạch xuất nhập khẩu năm 2026 lần đầu vượt mốc 1.000 tỷ USD, khẳng định vai trò trụ cột của ngành Công Thương dù đối mặt với nhập siêu 7 tỷ USD.",
+        "why_it_matters": "Đây là chỉ số vĩ mô quan trọng nhất trong 48 giờ qua, đánh dấu cột mốc lịch sử của nền kinh tế Việt Nam.",
+        "watch_next": "Theo dõi cán cân thương mại trong quý I/2027.",
         "source_urls": [
-          "https://dantri.com.vn/kinh-doanh/anthropic-vuot-von-hoa-2000-ty-usd-sau-mot-thang-len-san-nasdaq-20261220075110493.htm"
+          "https://baoxaydung.vn/xuat-nhap-khau-lap-ky-luc-1255-ty-usd-192261221144022209.htm"
         ]
       },
       {
         "rank": 2,
-        "title": "Quốc hội Mỹ bế tắc dự luật quốc phòng",
-        "one_sentence": "Lần đầu tiên sau 65 năm, Quốc hội Mỹ đối mặt nguy cơ không thông qua dự luật quốc phòng trị giá 1.000 tỷ USD do tranh cãi về chính sách đối với Iran.",
-        "why_it_matters": "Sự bế tắc này đe dọa ngân sách quốc phòng và làm suy yếu khả năng thực thi chính sách đối ngoại của chính quyền Mỹ.",
-        "watch_next": "Các cuộc đàm phán tiếp theo giữa đảng Dân chủ và đảng Cộng hòa tại Thượng viện.",
+        "title": "Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI",
+        "one_sentence": "Dự luật mới trao quyền cho Quốc hội kiểm soát xuất khẩu chip tiên tiến, gây áp lực trực tiếp lên Nvidia và chuỗi cung ứng bán dẫn toàn cầu.",
+        "why_it_matters": "Đây là sự kiện chính trị-công nghệ quan trọng nhất trong 48 giờ qua, ảnh hưởng trực tiếp đến chuỗi cung ứng bán dẫn toàn cầu.",
+        "watch_next": "Phản ứng của các đồng minh Mỹ đối với các hạn chế thiết bị sản xuất chip.",
         "source_urls": [
-          "https://tienphong.vn/lan-dau-trong-65-nam-quoc-hoi-my-nguy-co-khong-the-thong-qua-du-luat-quoc-phong-post1904816.tpo"
+          "https://theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
         ]
       },
       {
         "rank": 3,
-        "title": "Giá dầu thế giới tăng, xăng trong nước giảm",
-        "one_sentence": "Giá dầu Brent tăng lên 90,57 USD/thùng do căng thẳng Trung Đông, trong khi giá xăng E5RON92 trong nước giảm 586 đồng/lít.",
-        "why_it_matters": "Sự chênh lệch này phản ánh áp lực chi phí vận tải và lạm phát trong bối cảnh địa chính trị phức tạp.",
-        "watch_next": "Diễn biến giá dầu Brent trong 48 giờ tới tại khu vực eo biển Hormuz.",
+        "title": "Việt Nam kết thúc đàm phán Hiệp định thương mại đối ứng với Hoa Kỳ",
+        "one_sentence": "Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump đã ký Tuyên bố chung về kết thúc đàm phán nội dung Hiệp định Thương mại đối ứng, công bằng và cân bằng Việt Nam - Hoa Kỳ (ART).",
+        "why_it_matters": "Sự kiện ngoại giao kinh tế có tầm ảnh hưởng lớn đến tương lai thương mại Việt - Mỹ.",
+        "watch_next": "Các văn bản hướng dẫn thực thi hiệp định trong năm 2027.",
         "source_urls": []
       }
     ],
@@ -104,67 +108,91 @@
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế & Tài chính 48h qua nổi bật bởi sự điều chỉnh của các tài sản rủi ro và nỗ lực tái cơ cấu của các doanh nghiệp lớn. Trong khi Bitcoin chịu áp lực từ quy định thuế mới tại Pháp, thị trường bất động sản Việt Nam đang chuyển dịch mạnh mẽ sang phân khúc nhà ở xã hội. Các ngân hàng cũng đang đối mặt với rủi ro nợ xấu từ bất động sản, đòi hỏi sự thận trọng trong quản trị tín dụng. Dòng kiều hối phục hồi mạnh mẽ là điểm sáng, đóng góp quan trọng vào ổn định vĩ mô.",
-        "subsector_briefs": [],
+        "sector_thesis": "Kinh tế Việt Nam 48h qua ghi nhận cột mốc xuất nhập khẩu kỷ lục 1.255 tỷ USD, tuy nhiên thị trường tài chính đang đối mặt với áp lực điều chỉnh mạnh. Sự phân hóa dòng vốn đang diễn ra rõ rệt: nhà đầu tư rời bỏ các tài sản rủi ro như Bitcoin để tìm kiếm sự an toàn trong bối cảnh lãi suất Fed duy trì ở mức cao. Các doanh nghiệp nhà nước như EVN đang nỗ lực tái cơ cấu tài chính, xử lý dứt điểm lỗ lũy kế để chuẩn bị cho kế hoạch đầu tư lớn trong năm 2027. Trong khi đó, thị trường chứng khoán Việt Nam cần những cú hích mới để thoát khỏi chuỗi giảm điểm kéo dài 4 tháng qua, với áp lực bán ròng từ khối ngoại vẫn là biến số chính.",
+        "subsector_briefs": [
+          {
+            "name": "Vĩ mô & Thương mại",
+            "overview": "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD, vượt xa mục tiêu Chính phủ giao, khẳng định sức chống chịu của nền kinh tế.",
+            "key_points": [
+              "Xuất khẩu tăng 31,3%",
+              "Nhập siêu 7 tỷ USD do nhu cầu nguyên liệu"
+            ],
+            "key_story_titles": [
+              "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD"
+            ],
+            "representative_sources": [
+              {
+                "title": "Xuất nhập khẩu lập kỷ lục 1.255 tỷ USD",
+                "source": "baoxaydung_vn",
+                "url": "https://baoxaydung.vn/xuat-nhap-khau-lap-ky-luc-1255-ty-usd-192261221144022209.htm",
+                "excerpt": "Tổng kim ngạch xuất nhập khẩu năm 2026 lần đầu vượt mốc 1.000 tỷ USD."
+              }
+            ]
+          }
+        ],
         "story_dossiers": [
           {
             "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "Bất động sản",
-            "title": "Chuyển dịch sang nhà ở xã hội",
-            "summary": "Các doanh nghiệp bất động sản lớn tại Việt Nam đang tái cơ cấu danh mục đầu tư, tập trung mạnh vào phân khúc nhà ở xã hội và căn hộ giá rẻ để đáp ứng nhu cầu thực. Chính phủ cũng đã đặt chỉ tiêu phát triển gần 900.000 căn nhà ở xã hội trong giai đoạn 2026-2030, tạo động lực cho sự thay đổi chiến lược này.",
+            "depth_level": "major",
+            "sub_sector": "Vĩ mô & Thương mại",
+            "title": "Cột mốc xuất nhập khẩu 1.255 tỷ USD của Việt Nam",
+            "summary": "Năm 2026 đánh dấu cột mốc lịch sử khi tổng kim ngạch xuất nhập khẩu Việt Nam lần đầu vượt mốc 1.000 tỷ USD, đạt 1.255 tỷ USD. Sự tăng trưởng này được thúc đẩy bởi nhóm hàng công nghiệp chế biến, dù cán cân thương mại chuyển sang nhập siêu 7 tỷ USD do nhu cầu nguyên liệu sản xuất tăng cao.",
             "main_developments": [
-              "Vingroup khởi công khu nhà ở xã hội tại xã Bà Điểm, TPHCM với quy mô 192 ha.",
-              "Chính phủ ban hành chỉ tiêu phát triển 900.000 căn nhà ở xã hội giai đoạn 2026-2030.",
-              "Các doanh nghiệp BĐS đang tìm cách tăng nguồn cung nhà ở vừa túi tiền tại các đô thị lớn."
+              "Xuất khẩu ước đạt 623-625 tỷ USD, tăng 31,3% so với năm 2025.",
+              "Nhập khẩu ước đạt 630-632 tỷ USD, tăng 38,7%.",
+              "Thủ tướng Lê Minh Hưng chỉ đạo ngành Công thương tập trung nâng cao giá trị gia tăng trong nước."
             ],
-            "why_it_matters": "Sự chuyển dịch này giúp tháo gỡ điểm nghẽn nguồn cung nhà ở, hỗ trợ an sinh xã hội và giảm rủi ro nợ xấu cho hệ thống ngân hàng.",
+            "why_it_matters": "Đây là chỉ số vĩ mô quan trọng nhất, phản ánh sức khỏe nền kinh tế và khả năng hội nhập sâu rộng của Việt Nam vào chuỗi cung ứng toàn cầu.",
             "affected_groups": [
-              "Doanh nghiệp BĐS",
-              "Người mua nhà",
-              "Ngân hàng"
+              "Doanh nghiệp xuất nhập khẩu",
+              "Ngành công nghiệp chế biến"
             ],
             "watch_next": [
-              "Tiến độ giải ngân các gói tín dụng cho nhà ở xã hội",
-              "Chính sách ưu đãi thuế cho doanh nghiệp phát triển nhà ở xã hội"
+              "Cán cân thương mại quý I/2027",
+              "Chính sách thuế quan từ Mỹ"
             ],
-            "representative_sources": []
+            "representative_sources": [
+              {
+                "title": "Xuất nhập khẩu lập kỷ lục 1.255 tỷ USD",
+                "source": "baoxaydung_vn",
+                "url": "https://baoxaydung.vn/xuat-nhap-khau-lap-ky-luc-1255-ty-usd-192261221144022209.htm",
+                "excerpt": "Tổng kim ngạch xuất nhập khẩu cả năm 2026 ước đạt khoảng 1.255 tỷ USD."
+              }
+            ]
           }
         ]
       },
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ và AI trong 48 giờ qua là cuộc đua về hạ tầng và an ninh. Các tập đoàn lớn đang đẩy mạnh đầu tư vào trung tâm dữ liệu và mã hóa hậu lượng tử để đối phó với các mối đe dọa mới. Sự kiện Anthropic đạt vốn hóa 2.000 tỷ USD khẳng định sức mạnh của AI trong việc tạo ra giá trị kinh tế khổng lồ. Tại Việt Nam, Viettel đang khẳng định vị thế trong hạ tầng số khu vực với các dự án trung tâm dữ liệu quốc tế.",
+        "sector_thesis": "Công nghệ 48h qua bị chi phối bởi cuộc đua kiểm soát chip AI và các cảnh báo an ninh mạng. Việc Mỹ thông qua dự luật kiểm soát xuất khẩu chip đã tạo ra rào cản lớn cho các tập đoàn bán dẫn, buộc Nvidia phải tái cấu trúc chiến lược. Đồng thời, các sự cố về AI tự chủ tại OpenAI cho thấy sự cần thiết của việc thắt chặt quản trị trong phát triển AI. Việt Nam cũng đang đẩy mạnh hạ tầng AI với các dự án trung tâm dữ liệu quy mô lớn tại Hòa Lạc, cho thấy sự chuyển dịch từ giai đoạn thử nghiệm sang triển khai thực tế trong vận hành doanh nghiệp.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "AI",
-            "title": "Anthropic và cuộc đua vốn hóa AI",
-            "summary": "Công ty phát triển chatbot Claude, Anthropic, đã đạt mức vốn hóa 2.000 tỷ USD chỉ sau một tháng niêm yết trên sàn Nasdaq. Sự tăng trưởng đột biến này phản ánh niềm tin mạnh mẽ của thị trường vào tiềm năng thương mại hóa của AI trong các ứng dụng doanh nghiệp.",
+            "depth_level": "major",
+            "sub_sector": "Bán dẫn & AI",
+            "title": "Dự luật kiểm soát chip AI của Mỹ",
+            "summary": "Thượng viện Mỹ đã thông qua dự luật Export Controls Modernization Act, thắt chặt kiểm soát xuất khẩu chip AI sang Trung Quốc và tăng cường giám sát các doanh nghiệp công nghệ. Động thái này gây áp lực trực tiếp lên Nvidia và buộc các đồng minh phải hạn chế bán thiết bị sản xuất chip cho Trung Quốc.",
             "main_developments": [
-              "Cổ phiếu Anthropic tăng gần 13% trong phiên cuối tuần.",
-              "Doanh thu 9 tháng đầu năm của hãng tăng hơn 1.200%.",
-              "Anthropic khẳng định vị thế cạnh tranh trực tiếp với các ông lớn AI khác."
+              "Dự luật yêu cầu chipmakers áp dụng biện pháp bảo vệ để phát hiện buôn lậu.",
+              "Yêu cầu đồng minh hạn chế bán thiết bị sản xuất chip cho Trung Quốc.",
+              "Lãnh đạo phe Dân chủ tại Thượng viện Chuck Schumer chỉ trích Nvidia vì ưu tiên lợi nhuận hơn an ninh quốc gia."
             ],
-            "why_it_matters": "Sự kiện này tái định nghĩa kỳ vọng của thị trường vốn đối với các startup AI và khả năng tạo ra giá trị kinh tế thực tế.",
+            "why_it_matters": "Đây là sự kiện chính trị-công nghệ quan trọng nhất, ảnh hưởng trực tiếp đến chuỗi cung ứng bán dẫn toàn cầu và vị thế của Nvidia.",
             "affected_groups": [
-              "Nhà đầu tư công nghệ",
-              "Startup AI",
-              "Thị trường tài chính"
+              "Nvidia",
+              "Chuỗi cung ứng bán dẫn toàn cầu"
             ],
             "watch_next": [
-              "Khả năng duy trì tốc độ tăng trưởng doanh thu trong quý tiếp theo",
-              "Các hợp đồng đối tác chiến lược mới của Anthropic"
+              "Phản ứng của Trung Quốc",
+              "Tác động đến giá cổ phiếu Nvidia"
             ],
             "representative_sources": [
               {
-                "title": "Anthropic vượt vốn hóa 2.000 tỷ USD sau một tháng lên sàn Nasdaq",
-                "source": "dantri_com_vn",
-                "url": "https://dantri.com.vn/kinh-doanh/anthropic-vuot-von-hoa-2000-ty-usd-sau-mot-thang-len-san-nasdaq-20261220075110493.htm",
-                "excerpt": "Anthropic khẳng định vị thế trong cuộc đua AI toàn cầu với doanh thu tăng trưởng đột biến."
+                "title": "US Senate passes export-control bill amid Nvidia concerns",
+                "source": "theguardian_com",
+                "url": "https://theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
               }
             ]
           }
@@ -173,49 +201,28 @@
       {
         "code": "news",
         "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự và Chính trị 48h qua tập trung vào các vấn đề an ninh quốc gia và hạ tầng chiến lược. Việc Quốc hội Mỹ bế tắc trong dự luật quốc phòng cho thấy những rạn nứt trong chính sách đối ngoại. Tại Việt Nam, các dự án hạ tầng giao thông trọng điểm như cao tốc Bắc Kạn - Cao Bằng và quy hoạch giao thông ngầm tại Hà Nội cho thấy quyết tâm hiện đại hóa hạ tầng quốc gia.",
-        "subsector_briefs": [
-          {
-            "name": "Hạ tầng giao thông",
-            "overview": "Việt Nam đẩy mạnh đầu tư hạ tầng giao thông chiến lược để kết nối vùng và phát triển kinh tế.",
-            "key_points": [
-              "Khởi công cao tốc Bắc Kạn - Cao Bằng",
-              "Hà Nội nghiên cứu quy hoạch đường ngầm"
-            ],
-            "key_story_titles": [
-              "Hạ tầng giao thông chiến lược"
-            ],
-            "representative_sources": [
-              {
-                "title": "Khởi công cao tốc hơn 29.000 tỉ đồng, mở đường kết nối vùng Đông Bắc",
-                "source": "tuoitre_vn",
-                "url": "https://tuoitre.vn/khoi-cong-cao-toc-hon-29000-ti-dong-mo-duong-ket-noi-vung-dong-bac-100261220124655441.htm",
-                "excerpt": "Dự án hạ tầng chiến lược kết nối vùng Đông Bắc với tổng vốn 29.300 tỷ đồng."
-              }
-            ]
-          }
-        ],
+        "sector_thesis": "Thời sự 48h qua tập trung vào các nỗ lực ngoại giao kinh tế của Việt Nam và các diễn biến chính trị tại Ukraine. Việc kết thúc đàm phán Hiệp định thương mại đối ứng với Mỹ là bước ngoặt quan trọng, định hình lại quan hệ thương mại song phương. Bên cạnh đó, các vấn đề an sinh xã hội như ngộ độc thực phẩm tại Hà Tĩnh cũng được cơ quan chức năng tập trung xử lý kịp thời, cho thấy sự quyết liệt trong quản lý an toàn thực phẩm.",
+        "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Hạ tầng",
-            "title": "Hạ tầng giao thông chiến lược",
-            "summary": "Việt Nam đang đẩy mạnh đầu tư vào các dự án hạ tầng giao thông trọng điểm nhằm kết nối vùng và nâng cao năng lực logistics quốc gia. Việc khởi công cao tốc Bắc Kạn - Cao Bằng và nghiên cứu quy hoạch đường ngầm tại Hà Nội là những bước đi cụ thể trong chiến lược hiện đại hóa hạ tầng quốc gia.",
+            "sub_sector": "Ngoại giao & Chính trị",
+            "title": "Hiệp định thương mại đối ứng Việt - Mỹ",
+            "summary": "Việt Nam và Mỹ đã chính thức kết thúc đàm phán nội dung Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART). Đây là kết quả của 7 vòng đàm phán đầy nỗ lực, mở ra chương mới trong quan hệ thương mại song phương, giúp doanh nghiệp Việt tiếp cận thị trường Mỹ thuận lợi hơn trong khi vẫn đảm bảo sự cân bằng lợi ích.",
             "main_developments": [
-              "Cao tốc Bắc Kạn - Cao Bằng dài 82,5 km, vốn đầu tư 29.300 tỷ đồng đã khởi công.",
-              "Hà Nội nghiên cứu quy hoạch hệ thống giao thông ngầm cho xe cơ giới.",
-              "Đồng Nai định hướng trở thành trung tâm logistics hàng không quốc tế."
+              "Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump ký Tuyên bố chung.",
+              "Thủ tướng Lê Minh Hưng nhấn mạnh nỗ lực vượt qua áp lực đàm phán.",
+              "Hiệp định tập trung vào tính công bằng và cân bằng trong thương mại."
             ],
-            "why_it_matters": "Các dự án này đóng vai trò then chốt trong việc giảm ùn tắc, thúc đẩy liên kết vùng và nâng cao năng lực cạnh tranh của nền kinh tế.",
+            "why_it_matters": "Sự kiện ngoại giao kinh tế có tầm ảnh hưởng lớn đến tương lai thương mại Việt - Mỹ, giúp định hình chiến lược kinh tế quốc gia cho năm 2027.",
             "affected_groups": [
-              "Logistics",
-              "Đô thị",
-              "Kinh tế vùng"
+              "Doanh nghiệp xuất khẩu Việt Nam",
+              "Chính phủ Việt Nam và Mỹ"
             ],
             "watch_next": [
-              "Tiến độ giải phóng mặt bằng các dự án cao tốc",
-              "Phê duyệt quy hoạch chi tiết hệ thống giao thông ngầm tại Hà Nội"
+              "Các văn bản hướng dẫn thực thi hiệp định",
+              "Tác động đến thuế quan hàng hóa"
             ],
             "representative_sources": []
           }
@@ -224,36 +231,55 @@
       {
         "code": "trends",
         "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng và Đời sống 48h qua xoay quanh sự chuẩn bị cho dịp Tết Nguyên đán 2027 và các sự kiện văn hóa giải trí. Vé máy bay Tết đang là chủ đề nóng với sự chênh lệch giá lớn, trong khi các bom tấn điện ảnh như Avengers: Doomsday đang phá kỷ lục phòng vé. Thời tiết rét đậm tại miền Bắc cũng ảnh hưởng trực tiếp đến đời sống và kế hoạch học tập của học sinh.",
-        "subsector_briefs": [],
+        "sector_thesis": "Xu hướng 48h qua xoay quanh việc chuẩn bị cho Tết Đinh Mùi 2027 và các cảnh báo y tế cộng đồng. Người tiêu dùng đang có xu hướng thắt chặt chi tiêu, ưu tiên các sản phẩm thiết yếu trong bối cảnh kinh tế còn nhiều biến động. Các nghiên cứu y tế mới về dinh dưỡng và phòng ngừa bệnh mãn tính cũng thu hút sự quan tâm lớn, đặc biệt là các giải pháp từ thực phẩm tự nhiên. Đồng thời, các quy định mới về an ninh mạng và bảo vệ dữ liệu cá nhân đang dần thay đổi thói quen sử dụng công nghệ của người dân, đòi hỏi sự tuân thủ nghiêm ngặt hơn từ phía người dùng và doanh nghiệp.",
+        "subsector_briefs": [
+          {
+            "name": "Đời sống & Sức khỏe",
+            "overview": "Người dân bắt đầu chuẩn bị cho Tết 2027 với tâm lý thận trọng, đồng thời chú trọng hơn đến sức khỏe thông qua các nghiên cứu dinh dưỡng mới.",
+            "key_points": [
+              "Chuẩn bị Tết Đinh Mùi 2027",
+              "Nghiên cứu y tế về dinh dưỡng"
+            ],
+            "key_story_titles": [
+              "Xu hướng tiêu dùng Tết 2027"
+            ],
+            "representative_sources": [
+              {
+                "title": "Hơn một nửa người Việt định tăng chi tiêu Tết 2027, sàn online tăng tốc",
+                "source": "dantri_com_vn",
+                "url": "https://dantri.com.vn/kinh-doanh/hon-mot-nua-nguoi-viet-dinh-tang-chi-tieu-tet-2027-san-online-tang-toc-20261221132109929.htm",
+                "excerpt": "Hơn 50% người tiêu dùng dự định tăng ngân sách chi tiêu Tết."
+              }
+            ]
+          }
+        ],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Giải trí & Tết",
-            "title": "Sức hút từ phòng vé và văn hóa Tết",
-            "summary": "Thị trường giải trí Việt Nam đang chứng kiến sự bùng nổ với bom tấn Avengers: Doomsday phá kỷ lục phòng vé, trong khi người dân bắt đầu chuẩn bị cho Tết Nguyên đán 2027 với các kế hoạch vận tải và mua sắm. Thời tiết rét đậm tại miền Bắc cũng là một yếu tố ảnh hưởng lớn đến đời sống cộng đồng.",
+            "sub_sector": "Đời sống & Sức khỏe",
+            "title": "Xu hướng tiêu dùng Tết 2027",
+            "summary": "Thị trường tiêu dùng dịp Tết Đinh Mùi 2027 đang có những tín hiệu trái chiều. Trong khi hơn 50% người tiêu dùng dự định tăng ngân sách chi tiêu, thì nhiều doanh nghiệp và người dân tại các đô thị lớn lại thắt chặt ngân sách trang trí và mua sắm không thiết yếu. Thương mại điện tử được kỳ vọng sẽ là kênh tăng trưởng chính với doanh số dự kiến đạt 148.200 tỷ đồng.",
             "main_developments": [
-              "Avengers: Doomsday thu hơn 80 tỷ đồng sau 2 ngày ra mắt tại Việt Nam.",
-              "Vé máy bay Tết 2027 có sự chênh lệch giá lớn giữa chiều đi và chiều về.",
-              "Miền Bắc rét đậm, Hà Nội hướng dẫn học sinh nghỉ học khi nhiệt độ xuống thấp."
+              "51% người tiêu dùng dự kiến tăng chi tiêu so với Tết 2026.",
+              "Thị trường trang trí Noel trầm lắng do thắt chặt chi tiêu.",
+              "Thương mại điện tử kỳ vọng bùng nổ trong dịp Tết."
             ],
-            "why_it_matters": "Các sự kiện này phản ánh sức sống của thị trường giải trí và nhu cầu thiết yếu của người dân trong dịp lễ lớn nhất năm.",
+            "why_it_matters": "Dự báo quan trọng về sức mua của thị trường trong dịp lễ lớn nhất năm, ảnh hưởng trực tiếp đến doanh thu của các doanh nghiệp bán lẻ.",
             "affected_groups": [
-              "Người tiêu dùng",
-              "Ngành hàng không",
-              "Ngành giải trí"
+              "Doanh nghiệp bán lẻ",
+              "Người tiêu dùng"
             ],
             "watch_next": [
-              "Diễn biến thời tiết miền Bắc trong dịp Tết",
-              "Tình hình cung ứng vé máy bay giai đoạn cao điểm"
+              "Doanh số thực tế của thương mại điện tử",
+              "Tâm lý tiêu dùng sau Tết"
             ],
             "representative_sources": [
               {
-                "title": "Phòng vé Việt tuần này: Một bom tấn nuốt gần trọn suất chiếu, phim Việt 'thở oxy'",
-                "source": "genk_vn",
-                "url": "https://genk.vn/phong-ve-viet-tuan-nay-mot-bom-tan-nuot-gan-tron-suat-chieu-phim-viet-tho-oxy-165261220132250022.chn",
-                "excerpt": "Bom tấn Marvel thu hơn 80 tỷ đồng chỉ sau 2 ngày ra mắt."
+                "title": "Hơn một nửa người Việt định tăng chi tiêu Tết 2027, sàn online tăng tốc",
+                "source": "dantri_com_vn",
+                "url": "https://dantri.com.vn/kinh-doanh/hon-mot-nua-nguoi-viet-dinh-tang-chi-tieu-tet-2027-san-online-tang-toc-20261221132109929.htm",
+                "excerpt": "Hơn 50% người tiêu dùng dự định tăng ngân sách chi tiêu Tết."
               }
             ]
           }
@@ -262,69 +288,58 @@
     ],
     "watchlist_24_72h": [
       {
-        "theme": "Thị trường tài sản số",
-        "what_to_watch": "Phản ứng của Bitcoin và các nhà đầu tư trước quy định thuế DAC8 tại Pháp.",
-        "why": "Quy định thuế mới có thể gây áp lực lên thanh khoản và quyền sở hữu của nhà đầu tư cá nhân."
+        "theme": "Chính sách tiền tệ Fed",
+        "what_to_watch": "Dữ liệu lạm phát và phát biểu từ các quan chức Fed.",
+        "why": "Ảnh hưởng trực tiếp đến lãi suất và dòng vốn toàn cầu."
       },
       {
         "theme": "Địa chính trị Trung Đông",
-        "what_to_watch": "Diễn biến giá dầu Brent và các căng thẳng quân sự quanh eo biển Hormuz.",
-        "why": "Giá dầu tăng ảnh hưởng trực tiếp đến chi phí vận tải và lạm phát toàn cầu."
+        "what_to_watch": "Diễn biến xung đột tại eo biển Hormuz và giá dầu Brent.",
+        "why": "Tác động đến chi phí năng lượng và lạm phát toàn cầu."
       },
       {
-        "theme": "Hạ tầng giao thông",
-        "what_to_watch": "Tiến độ giải phóng mặt bằng các dự án cao tốc trọng điểm tại Việt Nam.",
-        "why": "Hạ tầng là động lực chính cho tăng trưởng kinh tế vùng trong năm 2027."
+        "theme": "Thị trường chứng khoán Việt Nam",
+        "what_to_watch": "Áp lực bán ròng của khối ngoại và mốc hỗ trợ VN-Index.",
+        "why": "Phản ánh tâm lý nhà đầu tư trong nước."
       },
       {
-        "theme": "Chính sách xuất khẩu chip",
-        "what_to_watch": "Các động thái mới từ Quốc hội Mỹ về kiểm soát xuất khẩu chip AI.",
-        "why": "Ảnh hưởng trực tiếp đến chuỗi cung ứng công nghệ và quan hệ Mỹ - Trung."
-      },
-      {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Bitcoin chịu áp lực từ quy định thuế và rủi ro an ninh mạng",
-        "why": "Tác động trực tiếp đến quyền sở hữu và khả năng giao dịch của nhà đầu tư cá nhân."
+        "theme": "Hạ tầng năng lượng Việt Nam",
+        "what_to_watch": "Tiến độ tái cơ cấu EVN và các dự án điện.",
+        "why": "Đảm bảo an ninh năng lượng quốc gia."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Thị trường chung cư chuyển dịch sang nhà ở xã hội và nhà ở vừa túi tiền",
-        "why": "Phản ánh sự thay đổi chiến lược của các tập đoàn BĐS lớn và chính sách điều tiết nguồn cung của Chính phủ."
+        "what_to_watch": "Thị trường tài chính toàn cầu: Bitcoin chịu áp lực từ lãi suất Fed và căng thẳng địa chính trị",
+        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư tài sản rủi ro toàn cầu."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Giá dầu thế giới tăng, xăng trong nước giảm sâu",
-        "why": "Tác động trực tiếp đến chi phí vận tải và lạm phát trong nước."
+        "what_to_watch": "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD",
+        "why": "Đây là chỉ số vĩ mô quan trọng nhất trong 48 giờ qua, đánh dấu cột mốc lịch sử của nền kinh tế Việt Nam."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Tác động của biến đổi khí hậu lên nông nghiệp và chuỗi cung ứng",
+        "why": "Phản ánh rủi ro kinh tế dài hạn từ biến đổi khí hậu đối với ngành nông nghiệp và hạ tầng ven biển."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Vaccine COVID-19 tạo ra giá trị kinh tế gấp hàng trăm lần chi phí đầu tư",
+        "why": "Đánh giá tác động kinh tế vĩ mô của một trong những chiến dịch y tế lớn nhất lịch sử."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Tổng kim ngạch xuất nhập khẩu Việt Nam lập kỷ lục 1.255 tỷ USD",
+        "why": "Đây là chỉ số vĩ mô quan trọng nhất trong 48h qua, phản ánh sức khỏe nền kinh tế."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "Chạy đua nâng cấp mã hóa hậu lượng tử",
-        "why": "An ninh mạng là ưu tiên chiến lược hàng đầu của các tập đoàn công nghệ lớn."
-      },
-      {
-        "theme": "Công nghệ & AI",
-        "what_to_watch": "Viettel khởi công Trung tâm Dữ liệu 60 triệu USD tại Campuchia",
-        "why": "Bước tiến lớn của doanh nghiệp Việt trong hạ tầng số khu vực."
-      },
-      {
-        "theme": "Công nghệ & AI",
-        "what_to_watch": "Cảnh báo an ninh mạng và ngôn ngữ bí ẩn của AI",
-        "why": "Rủi ro an ninh mạng từ AI là chủ đề nóng nhất trong 48h qua."
+        "what_to_watch": "Cảnh báo rủi ro an ninh mạng: AI làm gia tăng sự tinh vi của các cuộc tấn công",
+        "why": "Cảnh báo chiến lược từ lãnh đạo Big Tech về an ninh mạng."
       }
     ],
-    "source_desk": [
-      {
-        "topic": "Công nghệ & AI",
-        "representative_sources": [
-          {
-            "title": "Anthropic vượt vốn hóa 2.000 tỷ USD sau một tháng lên sàn Nasdaq",
-            "source": "dantri_com_vn",
-            "url": "https://dantri.com.vn/kinh-doanh/anthropic-vuot-von-hoa-2000-ty-usd-sau-mot-thang-len-san-nasdaq-20261220075110493.htm"
-          }
-        ]
-      }
-    ],
-    "gaps_and_limits": "Thiếu thông tin chi tiết về tác động cụ thể của các chính sách thuế mới đối với doanh nghiệp vừa và nhỏ tại Việt Nam.",
+    "source_desk": [],
+    "gaps_and_limits": "Thiếu thông tin chi tiết về các tác động cụ thể của chính sách thuế quan mới từ Mỹ đối với các ngành hàng xuất khẩu chủ lực của Việt Nam ngoài các tuyên bố chung.",
     "notable_articles": []
   }
 }
