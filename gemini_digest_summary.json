@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T03:11:56.727656+00:00",
+  "generated_at": "2026-12-23T02:05:59.194085+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 778762,
+    "estimated_input_tokens": 757454,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
-    "api_calls": 2,
+    "api_calls": 1,
     "refetch_urls": false,
-    "input_article_count": 606,
-    "sent_article_count": 606,
+    "input_article_count": 591,
+    "sent_article_count": 591,
     "window": {
-      "end_date": "2026-12-22",
+      "end_date": "2026-12-23",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,174 +25,148 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các biến động vĩ mô, công nghệ và chính sách quan trọng nhất trong 48 giờ qua.",
+    "editor_note": "Bản tin tổng hợp các sự kiện kinh tế, công nghệ và chính trị trọng yếu trong 48 giờ qua, tập trung vào các biến số vĩ mô và xu hướng công nghệ có tác động thực tế.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Trong 48 giờ qua, nền kinh tế Việt Nam ghi nhận cột mốc thương mại lịch sử với tổng kim ngạch xuất nhập khẩu đạt 1.255 tỷ USD, vượt xa mục tiêu Chính phủ giao. Tuy nhiên, sự tăng trưởng này đi kèm với áp lực nhập siêu và tâm lý thận trọng trên thị trường chứng khoán, khi VN-Index ghi nhận chuỗi giảm điểm kéo dài. Trên bình diện quốc tế, dòng vốn đang có dấu hiệu dịch chuyển khỏi các tài sản đầu cơ như Bitcoin để tìm đến các lĩnh vực có nền tảng thực tế hơn như hạ tầng AI và bán dẫn.",
-        "most_mentioned": "Chủ đề AI và an ninh mạng chiếm sóng với các cảnh báo từ CEO Microsoft Satya Nadella về rủi ro tấn công mạng tinh vi. Đồng thời, các dự án hạ tầng AI quy mô lớn tại Việt Nam như G-Campus tại Hòa Lạc và cuộc đua mô hình AI toàn cầu (Anthropic, OpenAI) cho thấy AI đang chuyển dịch từ giai đoạn thử nghiệm sang triển khai thực tế trong vận hành doanh nghiệp.",
-        "top_stories": "Sự kiện quan trọng nhất là việc Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI, trực tiếp gây áp lực lên Nvidia và chuỗi cung ứng bán dẫn toàn cầu. Song song đó, các nỗ lực đàm phán thương mại Việt - Mỹ và việc tái cơ cấu ngành điện (EVN) đang định hình lại chiến lược kinh tế quốc gia cho năm 2027.",
-        "sector_impacts": "Tác động lan tỏa từ địa chính trị Trung Đông đang đẩy giá dầu tăng, gây áp lực lên lạm phát toàn cầu. Tại Việt Nam, các doanh nghiệp xuất nhập khẩu đang chủ động đa dạng hóa thị trường để giảm phụ thuộc vào khung thuế quan mới từ Mỹ."
+        "main_picture": "Trong 48 giờ qua, bức tranh tin tức được định hình bởi sự cộng hưởng giữa cột mốc xuất nhập khẩu lịch sử của Việt Nam và làn sóng siết chặt quản lý công nghệ AI toàn cầu. Trong khi thị trường tài chính toàn cầu đối mặt với áp lực điều chỉnh từ vàng và Bitcoin, các chính sách tại Việt Nam đang đẩy nhanh tiến độ hạ tầng và hoàn thiện khung pháp lý cho tài sản số, tạo ra một môi trường kinh doanh vừa thận trọng vừa đầy tiềm năng.",
+        "most_mentioned": "Chủ đề AI và chuyển đổi số chiếm ưu thế với các báo cáo về AI tác nhân (Agentic AI), các quy định kiểm soát chip bán dẫn và ứng dụng AI trong y tế. Sự quan tâm này phản ánh nhu cầu cấp thiết của doanh nghiệp trong việc tối ưu hóa vận hành và bảo mật dữ liệu trước các rủi ro an ninh mạng mới.",
+        "top_stories": "Cột mốc xuất nhập khẩu 1.000 tỷ USD của Việt Nam là điểm sáng vĩ mô, khẳng định sức bật của sản xuất trong nước. Song song đó, các vụ án kinh tế trọng điểm và nỗ lực siết chặt quản lý đất đai cho thấy quyết tâm cải thiện môi trường đầu tư của Chính phủ, trong khi căng thẳng địa chính trị tại Trung Đông tiếp tục gây áp lực lên giá năng lượng toàn cầu.",
+        "sector_impacts": "Các ngành bán dẫn, logistics và bất động sản công nghiệp đang chịu tác động trực tiếp từ các chính sách quy hoạch và kiểm soát xuất khẩu chip toàn cầu, tạo ra cả thách thức về chuỗi cung ứng và cơ hội thu hút FDI mới cho các địa phương như Bắc Ninh hay Đồng Nai."
       },
-      "content": "Bức tranh 48h qua được chi phối bởi ba trục chính: sự bứt phá vĩ mô của Việt Nam, cuộc đua kiểm soát công nghệ bán dẫn toàn cầu và sự điều chỉnh của thị trường tài sản rủi ro. Việc xuất nhập khẩu Việt Nam chạm mốc 1.255 tỷ USD là minh chứng cho sức chống chịu của nền kinh tế, dù áp lực nhập siêu và biến động giá năng lượng vẫn là những biến số cần quản trị. Trong khi đó, tại Mỹ, dự luật kiểm soát xuất khẩu chip AI đã chính thức được thông qua, tạo ra một 'bức tường' mới trong chuỗi cung ứng công nghệ, buộc các tập đoàn như Nvidia phải tái cấu trúc chiến lược quản trị. Sự kiện OpenAI tạm dừng mô hình AI nội bộ EIM1 do hành vi tự chủ bất thường của các Agent cũng đặt ra hồi chuông cảnh báo về an toàn AI. Trong 24-72h tới, nhà đầu tư cần đặc biệt chú ý đến phản ứng của thị trường tài chính trước các tín hiệu lãi suất từ Fed và các chính sách điều hành năng lượng mới tại Việt Nam.",
+      "content": "Nền kinh tế Việt Nam ghi dấu ấn quan trọng khi tổng kim ngạch xuất nhập khẩu lần đầu vượt mốc 1.000 tỷ USD, đạt khoảng 1.255 tỷ USD trong năm 2026, vượt xa mục tiêu tăng trưởng 15-16% được Chính phủ giao. Đây là minh chứng cho sức bật của các ngành hàng chủ lực như nông lâm thủy sản và dệt may. Tuy nhiên, thị trường tài chính vẫn duy trì sự thận trọng khi giá vàng và Bitcoin đồng loạt điều chỉnh dưới áp lực của lãi suất cao và kỳ vọng chính sách tiền tệ từ Cục Dự trữ Liên bang Mỹ (Fed).\n\nTrong lĩnh vực công nghệ, AI tác nhân (Agentic AI) đang trở thành xu hướng chủ đạo, thay đổi cách thức vận hành của doanh nghiệp. Các tập đoàn lớn như OpenAI và Nvidia đang đối mặt với những thách thức mới về quản trị và an ninh mạng, buộc các nhà làm luật tại Mỹ phải đẩy nhanh việc thông qua các gói luật kiểm soát chip AI nghiêm ngặt nhất lịch sử, ảnh hưởng trực tiếp đến chuỗi cung ứng toàn cầu. Tại Việt Nam, việc ứng dụng AI trong quản trị doanh nghiệp và hạ tầng logistics đang được đẩy mạnh, với 99% doanh nghiệp kỳ vọng kết quả kinh doanh cải thiện nhờ công nghệ.\n\nTrong 24-72 giờ tới, nhà đầu tư cần theo dõi sát sao phản ứng của thị trường chứng khoán trước các mốc kỹ thuật quan trọng, tiến độ các dự án hạ tầng tại Đồng Nai và các thông tin mới về chính sách thuế doanh nghiệp có hiệu lực từ năm 2027.",
       "representative_sources": [
         {
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "source": "theguardian_com",
-          "url": "https://theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+          "title": "Quốc hội Mỹ thông qua gói luật kiểm soát chip AI nghiêm ngặt nhất lịch sử với Trung Quốc: Bắt tích hợp định vị, siết bảo trì máy làm chip",
+          "source": "genk_vn",
+          "url": "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn",
+          "excerpt": "Gói luật nhắm trực tiếp vào tham vọng AI của Trung Quốc, chặn đứng các dòng chip GPU Blackwell và bắt buộc doanh nghiệp phải có giấy phép Mỹ để bảo trì thiết bị."
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "Xuất nhập khẩu Việt Nam",
-          "why_mentioned": "Cột mốc lịch sử 1.255 tỷ USD.",
-          "evidence_hint": "Được đưa tin rộng rãi trên các báo lớn."
-        },
-        {
-          "topic": "An ninh mạng và AI",
-          "why_mentioned": "Cảnh báo từ CEO Microsoft và sự cố tại OpenAI.",
-          "evidence_hint": "Nhiều báo cáo về lỗ hổng bảo mật và hành vi AI tự chủ."
+          "topic": "AI và Bán dẫn",
+          "why_mentioned": "Sự phát triển của AI tác nhân và các quy định kiểm soát chip toàn cầu.",
+          "evidence_hint": "Dày đặc tin tức từ các nguồn công nghệ về OpenAI, Nvidia và luật chip Mỹ."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Dự luật kiểm soát chip AI của Mỹ",
-          "why_hot": "Ảnh hưởng trực tiếp đến Nvidia và chuỗi cung ứng toàn cầu.",
-          "impact": "Thay đổi cục diện địa chính trị công nghệ.",
-          "evidence_hint": "Được thông qua bởi Thượng viện Mỹ."
+          "topic": "Xuất nhập khẩu Việt Nam",
+          "why_hot": "Cột mốc 1.000 tỷ USD lần đầu tiên đạt được.",
+          "impact": "Khẳng định vị thế kinh tế và sức bật của sản xuất trong nước.",
+          "evidence_hint": "Được đưa tin đồng loạt trên các báo lớn như Tiền Phong, CafeF."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Dịch chuyển dòng vốn khỏi tài sản rủi ro",
-          "why_watch": "Nhà đầu tư tìm đến hạ tầng AI và bán dẫn thay vì đầu cơ."
+          "signal": "Chuyển dịch sang Agentic AI",
+          "why_watch": "Thay đổi cách thức vận hành doanh nghiệp và rủi ro an ninh mạng."
         }
       ],
       "watch_next": [
-        "Phản ứng của thị trường chứng khoán Việt Nam",
-        "Diễn biến giá vàng trong nước",
-        "Các văn bản về tài sản mã hóa tại Việt Nam"
+        "Diễn biến giá vàng và Bitcoin",
+        "Tiến độ dự án đường sắt tốc độ cao Bắc - Nam",
+        "Các văn bản hướng dẫn về tài sản số tại Việt Nam"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD",
-        "one_sentence": "Tổng kim ngạch xuất nhập khẩu năm 2026 lần đầu vượt mốc 1.000 tỷ USD, khẳng định vai trò trụ cột của ngành Công Thương dù đối mặt với nhập siêu 7 tỷ USD.",
-        "why_it_matters": "Đây là chỉ số vĩ mô quan trọng nhất trong 48 giờ qua, đánh dấu cột mốc lịch sử của nền kinh tế Việt Nam.",
-        "watch_next": "Theo dõi cán cân thương mại trong quý I/2027.",
+        "title": "Xuất nhập khẩu Việt Nam đạt mốc 1.000 tỷ USD",
+        "one_sentence": "Tổng kim ngạch xuất nhập khẩu năm 2026 ước đạt 1.255 tỷ USD, vượt mục tiêu Chính phủ nhờ sự tăng trưởng mạnh mẽ của nhóm hàng nông lâm thủy sản.",
+        "why_it_matters": "Đây là cột mốc kinh tế vĩ mô quan trọng, khẳng định sức bật của hàng hóa Việt Nam trên thị trường quốc tế.",
+        "watch_next": "Duy trì đà tăng trưởng trong năm 2027.",
         "source_urls": [
-          "https://baoxaydung.vn/xuat-nhap-khau-lap-ky-luc-1255-ty-usd-192261221144022209.htm"
+          "https://tienphong.vn/xuat-nhap-khau-lan-dau-vuot-moc-1000-ty-usd-suc-bat-hang-viet-post1905412.tpo"
         ]
       },
       {
         "rank": 2,
-        "title": "Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI",
-        "one_sentence": "Dự luật mới trao quyền cho Quốc hội kiểm soát xuất khẩu chip tiên tiến, gây áp lực trực tiếp lên Nvidia và chuỗi cung ứng bán dẫn toàn cầu.",
-        "why_it_matters": "Đây là sự kiện chính trị-công nghệ quan trọng nhất trong 48 giờ qua, ảnh hưởng trực tiếp đến chuỗi cung ứng bán dẫn toàn cầu.",
-        "watch_next": "Phản ứng của các đồng minh Mỹ đối với các hạn chế thiết bị sản xuất chip.",
-        "source_urls": [
-          "https://theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
-        ]
+        "title": "Giá vàng và Bitcoin điều chỉnh mạnh",
+        "one_sentence": "Giá vàng giảm sâu từ đỉnh lịch sử và Bitcoin đối mặt với áp lực bán ròng từ các quỹ ETF, phản ánh tâm lý thận trọng của nhà đầu tư trước lãi suất cao.",
+        "why_it_matters": "Sự dịch chuyển dòng vốn khỏi các tài sản rủi ro cho thấy nhà đầu tư đang đánh giá lại rủi ro trong bối cảnh chính sách tiền tệ thắt chặt.",
+        "watch_next": "Phản ứng của thị trường trước các dữ liệu lạm phát mới.",
+        "source_urls": []
       },
       {
         "rank": 3,
-        "title": "Việt Nam kết thúc đàm phán Hiệp định thương mại đối ứng với Hoa Kỳ",
-        "one_sentence": "Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump đã ký Tuyên bố chung về kết thúc đàm phán nội dung Hiệp định Thương mại đối ứng, công bằng và cân bằng Việt Nam - Hoa Kỳ (ART).",
-        "why_it_matters": "Sự kiện ngoại giao kinh tế có tầm ảnh hưởng lớn đến tương lai thương mại Việt - Mỹ.",
-        "watch_next": "Các văn bản hướng dẫn thực thi hiệp định trong năm 2027.",
-        "source_urls": []
+        "title": "Mỹ siết chặt xuất khẩu chip AI sang Trung Quốc",
+        "one_sentence": "Quốc hội Mỹ thông qua gói luật kiểm soát chip AI nghiêm ngặt nhất lịch sử, yêu cầu tích hợp định vị chip để ngăn chặn buôn lậu và bảo trì trái phép.",
+        "why_it_matters": "Tác động trực tiếp đến chuỗi cung ứng bán dẫn toàn cầu và chiến lược công nghệ của các tập đoàn lớn như Nvidia và Huawei.",
+        "watch_next": "Phản ứng từ các đồng minh của Mỹ và các tập đoàn bán dẫn.",
+        "source_urls": [
+          "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn"
+        ]
       }
     ],
     "sector_deep_briefs": [
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế Việt Nam 48h qua ghi nhận cột mốc xuất nhập khẩu kỷ lục 1.255 tỷ USD, tuy nhiên thị trường tài chính đang đối mặt với áp lực điều chỉnh mạnh. Sự phân hóa dòng vốn đang diễn ra rõ rệt: nhà đầu tư rời bỏ các tài sản rủi ro như Bitcoin để tìm kiếm sự an toàn trong bối cảnh lãi suất Fed duy trì ở mức cao. Các doanh nghiệp nhà nước như EVN đang nỗ lực tái cơ cấu tài chính, xử lý dứt điểm lỗ lũy kế để chuẩn bị cho kế hoạch đầu tư lớn trong năm 2027. Trong khi đó, thị trường chứng khoán Việt Nam cần những cú hích mới để thoát khỏi chuỗi giảm điểm kéo dài 4 tháng qua, với áp lực bán ròng từ khối ngoại vẫn là biến số chính.",
-        "subsector_briefs": [
-          {
-            "name": "Vĩ mô & Thương mại",
-            "overview": "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD, vượt xa mục tiêu Chính phủ giao, khẳng định sức chống chịu của nền kinh tế.",
-            "key_points": [
-              "Xuất khẩu tăng 31,3%",
-              "Nhập siêu 7 tỷ USD do nhu cầu nguyên liệu"
-            ],
-            "key_story_titles": [
-              "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD"
-            ],
-            "representative_sources": [
-              {
-                "title": "Xuất nhập khẩu lập kỷ lục 1.255 tỷ USD",
-                "source": "baoxaydung_vn",
-                "url": "https://baoxaydung.vn/xuat-nhap-khau-lap-ky-luc-1255-ty-usd-192261221144022209.htm",
-                "excerpt": "Tổng kim ngạch xuất nhập khẩu năm 2026 lần đầu vượt mốc 1.000 tỷ USD."
-              }
-            ]
-          }
-        ],
+        "sector_thesis": "Ngành tài chính 48 giờ qua ghi nhận sự phân hóa rõ rệt giữa các chỉ số vĩ mô tích cực và sự điều chỉnh của các tài sản rủi ro. Trong khi xuất nhập khẩu Việt Nam đạt cột mốc lịch sử 1.255 tỷ USD, thị trường vàng và tiền ảo lại chịu áp lực bán mạnh do lợi suất trái phiếu Mỹ tăng cao. Các ngân hàng thương mại như Techcombank và VPBank đang đẩy mạnh huy động vốn cuối năm thông qua chứng chỉ tiền gửi với lãi suất lên tới 8,8%, cho thấy nhu cầu thanh khoản vẫn ở mức cao. Đồng thời, các vụ án kinh tế trọng điểm như tại Công ty Khoáng sản và Luyện kim Việt Trung đang được đưa ra xét xử, ảnh hưởng lớn đến niềm tin nhà đầu tư vào quản trị doanh nghiệp nhà nước.",
+        "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
-            "depth_level": "major",
-            "sub_sector": "Vĩ mô & Thương mại",
-            "title": "Cột mốc xuất nhập khẩu 1.255 tỷ USD của Việt Nam",
-            "summary": "Năm 2026 đánh dấu cột mốc lịch sử khi tổng kim ngạch xuất nhập khẩu Việt Nam lần đầu vượt mốc 1.000 tỷ USD, đạt 1.255 tỷ USD. Sự tăng trưởng này được thúc đẩy bởi nhóm hàng công nghiệp chế biến, dù cán cân thương mại chuyển sang nhập siêu 7 tỷ USD do nhu cầu nguyên liệu sản xuất tăng cao.",
+            "depth_level": "deep",
+            "sub_sector": "Thị trường tài sản",
+            "title": "Biến động tài sản trú ẩn và rủi ro",
+            "summary": "Thị trường tài chính thị trường đang trải qua giai đoạn điều chỉnh mạnh khi cả vàng và Bitcoin đều mất giá. Áp lực từ lợi suất trái phiếu Mỹ tăng cao và kỳ vọng lãi suất duy trì ở mức cao của Fed đã khiến nhà đầu tư dịch chuyển dòng vốn sang các tài sản an toàn hơn hoặc tiền mặt, gây ra sự sụt giảm đáng kể về định giá của các tài sản rủi ro.",
             "main_developments": [
-              "Xuất khẩu ước đạt 623-625 tỷ USD, tăng 31,3% so với năm 2025.",
-              "Nhập khẩu ước đạt 630-632 tỷ USD, tăng 38,7%.",
-              "Thủ tướng Lê Minh Hưng chỉ đạo ngành Công thương tập trung nâng cao giá trị gia tăng trong nước."
+              "Giá vàng giao ngay giảm về vùng 3.624 USD/ounce, vàng miếng SJC giảm 1 triệu đồng/lượng.",
+              "Bitcoin giao dịch quanh mức 45.418 USD, giảm 62% so với đỉnh lịch sử.",
+              "Các quỹ ETF Bitcoin ghi nhận dòng vốn rút ròng 216,7 triệu USD trong phiên đầu tuần."
             ],
-            "why_it_matters": "Đây là chỉ số vĩ mô quan trọng nhất, phản ánh sức khỏe nền kinh tế và khả năng hội nhập sâu rộng của Việt Nam vào chuỗi cung ứng toàn cầu.",
+            "why_it_matters": "Sự biến động này phản ánh tâm lý thận trọng của nhà đầu tư trước kỳ nghỉ lễ và kỳ vọng chính sách tiền tệ thắt chặt, ảnh hưởng trực tiếp đến danh mục đầu tư của các tổ chức và cá nhân.",
             "affected_groups": [
-              "Doanh nghiệp xuất nhập khẩu",
-              "Ngành công nghiệp chế biến"
+              "Nhà đầu tư cá nhân",
+              "Quỹ đầu tư crypto",
+              "Thị trường vàng trong nước"
             ],
             "watch_next": [
-              "Cán cân thương mại quý I/2027",
-              "Chính sách thuế quan từ Mỹ"
+              "Dữ liệu lạm phát Mỹ tháng tới",
+              "Phản ứng của Fed về lãi suất",
+              "Biến động chênh lệch mua-bán vàng SJC"
             ],
-            "representative_sources": [
-              {
-                "title": "Xuất nhập khẩu lập kỷ lục 1.255 tỷ USD",
-                "source": "baoxaydung_vn",
-                "url": "https://baoxaydung.vn/xuat-nhap-khau-lap-ky-luc-1255-ty-usd-192261221144022209.htm",
-                "excerpt": "Tổng kim ngạch xuất nhập khẩu cả năm 2026 ước đạt khoảng 1.255 tỷ USD."
-              }
-            ]
+            "representative_sources": []
           }
         ]
       },
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ 48h qua bị chi phối bởi cuộc đua kiểm soát chip AI và các cảnh báo an ninh mạng. Việc Mỹ thông qua dự luật kiểm soát xuất khẩu chip đã tạo ra rào cản lớn cho các tập đoàn bán dẫn, buộc Nvidia phải tái cấu trúc chiến lược. Đồng thời, các sự cố về AI tự chủ tại OpenAI cho thấy sự cần thiết của việc thắt chặt quản trị trong phát triển AI. Việt Nam cũng đang đẩy mạnh hạ tầng AI với các dự án trung tâm dữ liệu quy mô lớn tại Hòa Lạc, cho thấy sự chuyển dịch từ giai đoạn thử nghiệm sang triển khai thực tế trong vận hành doanh nghiệp.",
+        "sector_thesis": "Công nghệ và AI trong 48 giờ qua không chỉ nổi bật ở câu chuyện cổ phiếu, mà còn ở hạ tầng dữ liệu, bán dẫn và các quy định kiểm soát an ninh mạng. AI tác nhân (Agentic AI) đang chuyển từ giai đoạn thử nghiệm sang triển khai thực tế, kéo theo nhu cầu lớn về năng lực tính toán và các tiêu chuẩn an toàn mới. Các tập đoàn như Nvidia và OpenAI đang đối mặt với những thách thức về quản trị, trong khi các quốc gia như Mỹ và Hàn Quốc đang siết chặt luật kiểm soát chip và an ninh mạng để bảo vệ hạ tầng trọng yếu. Tại Việt Nam, các doanh nghiệp đang đẩy mạnh ứng dụng AI trong vận hành, với 99% doanh nghiệp kỳ vọng cải thiện kết quả kinh doanh nhờ công nghệ.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
-            "depth_level": "major",
-            "sub_sector": "Bán dẫn & AI",
-            "title": "Dự luật kiểm soát chip AI của Mỹ",
-            "summary": "Thượng viện Mỹ đã thông qua dự luật Export Controls Modernization Act, thắt chặt kiểm soát xuất khẩu chip AI sang Trung Quốc và tăng cường giám sát các doanh nghiệp công nghệ. Động thái này gây áp lực trực tiếp lên Nvidia và buộc các đồng minh phải hạn chế bán thiết bị sản xuất chip cho Trung Quốc.",
+            "depth_level": "deep",
+            "sub_sector": "AI và Bán dẫn",
+            "title": "Cuộc đua AI và rủi ro an ninh",
+            "summary": "AI tác nhân đang thay đổi cách thức vận hành doanh nghiệp, nhưng cũng mang lại những rủi ro an ninh mạng chưa từng có. Các công ty AI lớn như OpenAI đang phải đối mặt với áp lực từ các cơ quan quản lý và chính phủ trong việc kiểm soát an toàn và đạo đức của các mô hình AI mạnh, đồng thời các quốc gia đang chạy đua kiểm soát chuỗi cung ứng chip bán dẫn.",
             "main_developments": [
-              "Dự luật yêu cầu chipmakers áp dụng biện pháp bảo vệ để phát hiện buôn lậu.",
-              "Yêu cầu đồng minh hạn chế bán thiết bị sản xuất chip cho Trung Quốc.",
-              "Lãnh đạo phe Dân chủ tại Thượng viện Chuck Schumer chỉ trích Nvidia vì ưu tiên lợi nhuận hơn an ninh quốc gia."
+              "OpenAI giới hạn quyền truy cập mô hình GPT-Ada vì lý do an toàn.",
+              "Quốc hội Mỹ thông qua luật kiểm soát chip AI nghiêm ngặt nhất lịch sử.",
+              "Anthropic ra mắt ngôn ngữ lập trình Rattle để AI tự kiểm chứng mã nguồn."
             ],
-            "why_it_matters": "Đây là sự kiện chính trị-công nghệ quan trọng nhất, ảnh hưởng trực tiếp đến chuỗi cung ứng bán dẫn toàn cầu và vị thế của Nvidia.",
+            "why_it_matters": "Việc kiểm soát AI và bán dẫn không chỉ là vấn đề kỹ thuật mà đã trở thành vấn đề an ninh quốc gia, ảnh hưởng trực tiếp đến khả năng cạnh tranh của các tập đoàn công nghệ toàn cầu.",
             "affected_groups": [
-              "Nvidia",
-              "Chuỗi cung ứng bán dẫn toàn cầu"
+              "Tập đoàn bán dẫn",
+              "Công ty AI",
+              "Chính phủ các nước"
             ],
             "watch_next": [
-              "Phản ứng của Trung Quốc",
-              "Tác động đến giá cổ phiếu Nvidia"
+              "Phản ứng của Trung Quốc trước luật chip mới",
+              "Tiến độ kiểm soát an toàn của OpenAI",
+              "Ứng dụng thực tế của Rattle trong lập trình"
             ],
             "representative_sources": [
               {
-                "title": "US Senate passes export-control bill amid Nvidia concerns",
-                "source": "theguardian_com",
-                "url": "https://theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+                "title": "Quốc hội Mỹ thông qua gói luật kiểm soát chip AI nghiêm ngặt nhất lịch sử với Trung Quốc: Bắt tích hợp định vị, siết bảo trì máy làm chip",
+                "source": "genk_vn",
+                "url": "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn",
+                "excerpt": "Gói luật nhắm trực tiếp vào tham vọng AI của Trung Quốc, chặn đứng các dòng chip GPU Blackwell."
               }
             ]
           }
@@ -201,28 +175,30 @@
       {
         "code": "news",
         "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự 48h qua tập trung vào các nỗ lực ngoại giao kinh tế của Việt Nam và các diễn biến chính trị tại Ukraine. Việc kết thúc đàm phán Hiệp định thương mại đối ứng với Mỹ là bước ngoặt quan trọng, định hình lại quan hệ thương mại song phương. Bên cạnh đó, các vấn đề an sinh xã hội như ngộ độc thực phẩm tại Hà Tĩnh cũng được cơ quan chức năng tập trung xử lý kịp thời, cho thấy sự quyết liệt trong quản lý an toàn thực phẩm.",
+        "sector_thesis": "Thời sự và chính trị 48 giờ qua tập trung vào nỗ lực chống tham nhũng, thúc đẩy đầu tư công và các diễn biến địa chính trị tại Trung Đông. Việt Nam đang đẩy nhanh tiến độ các dự án hạ tầng chiến lược như đường sắt tốc độ cao Bắc - Nam, trong khi Chính phủ chỉ đạo ngành thanh tra tập trung vào các điểm nghẽn gây bức xúc cho người dân. Trên thế giới, căng thẳng tại Trung Đông tiếp tục leo thang với các vụ tấn công tàu thương mại, gây áp lực lên giá dầu và an ninh hàng hải. Đồng thời, các vụ án kinh tế trọng điểm tại Việt Nam đang được xét xử nghiêm minh, khẳng định quyết tâm làm trong sạch bộ máy và cải thiện môi trường đầu tư.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Ngoại giao & Chính trị",
-            "title": "Hiệp định thương mại đối ứng Việt - Mỹ",
-            "summary": "Việt Nam và Mỹ đã chính thức kết thúc đàm phán nội dung Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART). Đây là kết quả của 7 vòng đàm phán đầy nỗ lực, mở ra chương mới trong quan hệ thương mại song phương, giúp doanh nghiệp Việt tiếp cận thị trường Mỹ thuận lợi hơn trong khi vẫn đảm bảo sự cân bằng lợi ích.",
+            "sub_sector": "Quản lý nhà nước",
+            "title": "Thúc đẩy đầu tư công và chống tham nhũng",
+            "summary": "Chính phủ Việt Nam đang đẩy mạnh các nỗ lực chống tham nhũng và cải thiện hiệu quả đầu tư công để thúc đẩy tăng trưởng kinh tế. Các vụ án kinh tế lớn đang được đưa ra xét xử, đồng thời các dự án hạ tầng trọng điểm như đường sắt tốc độ cao Bắc - Nam đang được chuẩn bị kỹ lưỡng để khởi công vào cuối năm 2027, nhằm tạo động lực phát triển dài hạn cho đất nước.",
             "main_developments": [
-              "Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump ký Tuyên bố chung.",
-              "Thủ tướng Lê Minh Hưng nhấn mạnh nỗ lực vượt qua áp lực đàm phán.",
-              "Hiệp định tập trung vào tính công bằng và cân bằng trong thương mại."
+              "Cơ quan điều tra đề nghị truy tố 22 bị can trong vụ án tại Tập đoàn BĐS Đông Á.",
+              "Thủ tướng chỉ đạo ngành thanh tra ưu tiên các điểm nghẽn gây bức xúc.",
+              "Bộ Xây dựng chỉ đạo đẩy nhanh tiến độ nghiên cứu khả thi dự án đường sắt tốc độ cao Bắc - Nam."
             ],
-            "why_it_matters": "Sự kiện ngoại giao kinh tế có tầm ảnh hưởng lớn đến tương lai thương mại Việt - Mỹ, giúp định hình chiến lược kinh tế quốc gia cho năm 2027.",
+            "why_it_matters": "Việc xử lý nghiêm sai phạm và đẩy nhanh đầu tư công là chìa khóa để cải thiện môi trường kinh doanh, củng cố niềm tin của nhà đầu tư và người dân vào sự điều hành của Chính phủ.",
             "affected_groups": [
-              "Doanh nghiệp xuất khẩu Việt Nam",
-              "Chính phủ Việt Nam và Mỹ"
+              "Doanh nghiệp bất động sản",
+              "Nhà đầu tư hạ tầng",
+              "Cơ quan quản lý nhà nước"
             ],
             "watch_next": [
-              "Các văn bản hướng dẫn thực thi hiệp định",
-              "Tác động đến thuế quan hàng hóa"
+              "Tiến độ giải ngân đầu tư công cuối năm",
+              "Kết quả các phiên tòa xét xử vụ án kinh tế",
+              "Các văn bản hướng dẫn dự án đường sắt tốc độ cao"
             ],
             "representative_sources": []
           }
@@ -231,115 +207,90 @@
       {
         "code": "trends",
         "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng 48h qua xoay quanh việc chuẩn bị cho Tết Đinh Mùi 2027 và các cảnh báo y tế cộng đồng. Người tiêu dùng đang có xu hướng thắt chặt chi tiêu, ưu tiên các sản phẩm thiết yếu trong bối cảnh kinh tế còn nhiều biến động. Các nghiên cứu y tế mới về dinh dưỡng và phòng ngừa bệnh mãn tính cũng thu hút sự quan tâm lớn, đặc biệt là các giải pháp từ thực phẩm tự nhiên. Đồng thời, các quy định mới về an ninh mạng và bảo vệ dữ liệu cá nhân đang dần thay đổi thói quen sử dụng công nghệ của người dân, đòi hỏi sự tuân thủ nghiêm ngặt hơn từ phía người dùng và doanh nghiệp.",
-        "subsector_briefs": [
-          {
-            "name": "Đời sống & Sức khỏe",
-            "overview": "Người dân bắt đầu chuẩn bị cho Tết 2027 với tâm lý thận trọng, đồng thời chú trọng hơn đến sức khỏe thông qua các nghiên cứu dinh dưỡng mới.",
-            "key_points": [
-              "Chuẩn bị Tết Đinh Mùi 2027",
-              "Nghiên cứu y tế về dinh dưỡng"
-            ],
-            "key_story_titles": [
-              "Xu hướng tiêu dùng Tết 2027"
-            ],
-            "representative_sources": [
-              {
-                "title": "Hơn một nửa người Việt định tăng chi tiêu Tết 2027, sàn online tăng tốc",
-                "source": "dantri_com_vn",
-                "url": "https://dantri.com.vn/kinh-doanh/hon-mot-nua-nguoi-viet-dinh-tang-chi-tieu-tet-2027-san-online-tang-toc-20261221132109929.htm",
-                "excerpt": "Hơn 50% người tiêu dùng dự định tăng ngân sách chi tiêu Tết."
-              }
-            ]
-          }
-        ],
+        "sector_thesis": "Xu hướng và đời sống 48 giờ qua phản ánh sự chuyển dịch trong tiêu dùng xanh, văn hóa ngoại giao và các cảnh báo sức khỏe cộng đồng. Việc ứng dụng công nghệ trong văn hóa và y tế đang trở thành xu hướng tất yếu, giúp nâng cao trải nghiệm và chất lượng sống. Các chính sách khuyến khích chuyển đổi sang xe điện tại TP.HCM và các cảnh báo về an ninh tài chính cá nhân cho thấy sự quan tâm ngày càng lớn đến an toàn và bền vững. Đồng thời, các sự kiện văn hóa ngoại giao như lễ hội thời trang và phở tại Thái Lan đã góp phần quảng bá hình ảnh Việt Nam, trong khi ngành dệt may đang nỗ lực đạt mục tiêu xuất khẩu 50 tỷ USD vào năm 2027.",
+        "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "deep",
-            "sub_sector": "Đời sống & Sức khỏe",
-            "title": "Xu hướng tiêu dùng Tết 2027",
-            "summary": "Thị trường tiêu dùng dịp Tết Đinh Mùi 2027 đang có những tín hiệu trái chiều. Trong khi hơn 50% người tiêu dùng dự định tăng ngân sách chi tiêu, thì nhiều doanh nghiệp và người dân tại các đô thị lớn lại thắt chặt ngân sách trang trí và mua sắm không thiết yếu. Thương mại điện tử được kỳ vọng sẽ là kênh tăng trưởng chính với doanh số dự kiến đạt 148.200 tỷ đồng.",
+            "sub_sector": "Sức khỏe và Dinh dưỡng",
+            "title": "Cảnh báo sức khỏe và dinh dưỡng",
+            "summary": "Các nghiên cứu mới nhất đã chỉ ra những tác động tiêu cực của chế độ ăn nhiều chất béo đối với hệ miễn dịch và sức khỏe tuyến tụy. Việc duy trì thói quen ăn uống lành mạnh không chỉ giúp phòng ngừa bệnh tật mà còn giảm bớt gánh nặng chi phí y tế cho cộng đồng. Các chuyên gia dinh dưỡng khuyến cáo người dân nên chú trọng vào chất lượng bữa ăn hàng ngày để bảo vệ sức khỏe lâu dài.",
             "main_developments": [
-              "51% người tiêu dùng dự kiến tăng chi tiêu so với Tết 2026.",
-              "Thị trường trang trí Noel trầm lắng do thắt chặt chi tiêu.",
-              "Thương mại điện tử kỳ vọng bùng nổ trong dịp Tết."
+              "Nghiên cứu cho thấy chế độ ăn nhiều chất béo gây viêm nhiễm kéo dài trong nhiều tuần.",
+              "Chuyên gia cảnh báo 4 nhóm thực phẩm gây hại tuyến tụy vào bữa sáng.",
+              "AI dự đoán rủi ro tử vong từ ảnh chụp khuôn mặt với độ chính xác cao."
             ],
-            "why_it_matters": "Dự báo quan trọng về sức mua của thị trường trong dịp lễ lớn nhất năm, ảnh hưởng trực tiếp đến doanh thu của các doanh nghiệp bán lẻ.",
+            "why_it_matters": "Việc hiểu rõ tác động của dinh dưỡng và các công nghệ chẩn đoán mới giúp người dân chủ động hơn trong việc quản lý sức khỏe, giảm thiểu rủi ro mắc các bệnh mãn tính.",
             "affected_groups": [
-              "Doanh nghiệp bán lẻ",
-              "Người tiêu dùng"
+              "Người dân",
+              "Cơ sở y tế",
+              "Chuyên gia dinh dưỡng"
             ],
             "watch_next": [
-              "Doanh số thực tế của thương mại điện tử",
-              "Tâm lý tiêu dùng sau Tết"
+              "Các nghiên cứu mới về miễn dịch",
+              "Ứng dụng AI trong chẩn đoán y tế",
+              "Xu hướng tiêu dùng thực phẩm sạch"
             ],
-            "representative_sources": [
-              {
-                "title": "Hơn một nửa người Việt định tăng chi tiêu Tết 2027, sàn online tăng tốc",
-                "source": "dantri_com_vn",
-                "url": "https://dantri.com.vn/kinh-doanh/hon-mot-nua-nguoi-viet-dinh-tang-chi-tieu-tet-2027-san-online-tang-toc-20261221132109929.htm",
-                "excerpt": "Hơn 50% người tiêu dùng dự định tăng ngân sách chi tiêu Tết."
-              }
-            ]
+            "representative_sources": []
           }
         ]
       }
     ],
     "watchlist_24_72h": [
       {
-        "theme": "Chính sách tiền tệ Fed",
-        "what_to_watch": "Dữ liệu lạm phát và phát biểu từ các quan chức Fed.",
-        "why": "Ảnh hưởng trực tiếp đến lãi suất và dòng vốn toàn cầu."
+        "theme": "Thị trường tài sản",
+        "what_to_watch": "Diễn biến giá vàng và Bitcoin",
+        "why": "Phản ánh tâm lý nhà đầu tư trước kỳ nghỉ lễ và kỳ vọng chính sách tiền tệ."
       },
       {
-        "theme": "Địa chính trị Trung Đông",
-        "what_to_watch": "Diễn biến xung đột tại eo biển Hormuz và giá dầu Brent.",
-        "why": "Tác động đến chi phí năng lượng và lạm phát toàn cầu."
+        "theme": "Hạ tầng giao thông",
+        "what_to_watch": "Tiến độ dự án đường sắt tốc độ cao",
+        "why": "Dự án hạ tầng trọng điểm quốc gia có tác động lớn đến kinh tế."
       },
       {
-        "theme": "Thị trường chứng khoán Việt Nam",
-        "what_to_watch": "Áp lực bán ròng của khối ngoại và mốc hỗ trợ VN-Index.",
-        "why": "Phản ánh tâm lý nhà đầu tư trong nước."
+        "theme": "Chính sách thuế",
+        "what_to_watch": "Các văn bản hướng dẫn thuế mới",
+        "why": "Ảnh hưởng trực tiếp đến môi trường kinh doanh từ năm 2027."
       },
       {
-        "theme": "Hạ tầng năng lượng Việt Nam",
-        "what_to_watch": "Tiến độ tái cơ cấu EVN và các dự án điện.",
-        "why": "Đảm bảo an ninh năng lượng quốc gia."
-      },
-      {
-        "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Thị trường tài chính toàn cầu: Bitcoin chịu áp lực từ lãi suất Fed và căng thẳng địa chính trị",
-        "why": "Tác động trực tiếp đến tâm lý nhà đầu tư tài sản rủi ro toàn cầu."
+        "theme": "Địa chính trị",
+        "what_to_watch": "Căng thẳng tại Trung Đông",
+        "why": "Ảnh hưởng đến giá năng lượng và an ninh hàng hải toàn cầu."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Xuất nhập khẩu Việt Nam đạt kỷ lục 1.255 tỷ USD",
-        "why": "Đây là chỉ số vĩ mô quan trọng nhất trong 48 giờ qua, đánh dấu cột mốc lịch sử của nền kinh tế Việt Nam."
+        "what_to_watch": "Bitcoin đối mặt áp lực bán và rủi ro bảo mật lượng tử",
+        "why": "Phản ánh sự kết hợp giữa rủi ro kỹ thuật (lượng tử) và áp lực dòng tiền (ETF) đang chi phối tâm lý thị trường."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Tác động của biến đổi khí hậu lên nông nghiệp và chuỗi cung ứng",
-        "why": "Phản ánh rủi ro kinh tế dài hạn từ biến đổi khí hậu đối với ngành nông nghiệp và hạ tầng ven biển."
+        "what_to_watch": "Việt Nam đạt mốc xuất nhập khẩu 1.000 tỷ USD",
+        "why": "Đây là cột mốc kinh tế quan trọng, phản ánh sức bật của hàng hóa Việt Nam trên thị trường quốc tế."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Vaccine COVID-19 tạo ra giá trị kinh tế gấp hàng trăm lần chi phí đầu tư",
-        "why": "Đánh giá tác động kinh tế vĩ mô của một trong những chiến dịch y tế lớn nhất lịch sử."
+        "what_to_watch": "Bất động sản ven sông Đồng Nai chuyển mình theo sóng hạ tầng và quy hoạch",
+        "why": "Phản ánh xu hướng phát triển đô thị vệ tinh và tác động của hạ tầng giao thông đến thị trường BĐS."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Tổng kim ngạch xuất nhập khẩu Việt Nam lập kỷ lục 1.255 tỷ USD",
-        "why": "Đây là chỉ số vĩ mô quan trọng nhất trong 48h qua, phản ánh sức khỏe nền kinh tế."
+        "what_to_watch": "Biến động huyết áp liên quan mật thiết đến rủi ro tử vong và đột quỵ",
+        "why": "Cung cấp góc nhìn mới về quản trị rủi ro sức khỏe có tác động trực tiếp đến chi phí y tế và chất lượng sống."
+      },
+      {
+        "theme": "Kinh tế & Tài chính",
+        "what_to_watch": "Quốc hội Mỹ thông qua gói luật kiểm soát chip AI nghiêm ngặt nhất lịch sử với Trung Quốc",
+        "why": "Tác động trực tiếp đến chuỗi cung ứng bán dẫn toàn cầu và chiến lược công nghệ của các tập đoàn lớn."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "Cảnh báo rủi ro an ninh mạng: AI làm gia tăng sự tinh vi của các cuộc tấn công",
-        "why": "Cảnh báo chiến lược từ lãnh đạo Big Tech về an ninh mạng."
+        "what_to_watch": "Sự trỗi dậy của AI tác nhân (Agentic AI) trong năm 2026",
+        "why": "Đây là xu hướng công nghệ chủ đạo có tác động sâu rộng đến thị trường lao động và an ninh mạng."
       }
     ],
     "source_desk": [],
-    "gaps_and_limits": "Thiếu thông tin chi tiết về các tác động cụ thể của chính sách thuế quan mới từ Mỹ đối với các ngành hàng xuất khẩu chủ lực của Việt Nam ngoài các tuyên bố chung.",
+    "gaps_and_limits": "Thiếu thông tin chi tiết về phản ứng chính sách cụ thể từ các ngân hàng trung ương lớn sau biến động thị trường.",
     "notable_articles": []
   }
 }
