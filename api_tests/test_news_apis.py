@@ -250,7 +250,7 @@ def fetch_newsdata(api_key: str) -> dict[str, Any]:
     params = {**base_params, "timeframe": "48"}
     url = "https://newsdata.io/api/1/latest?" + urllib.parse.urlencode(params)
     status, payload, raw_hint = http_get_json(url)
-    if status == 422 and "timeframe" in raw_hint.lower():
+    if status in (403, 422) and "timeframe" in raw_hint.lower():
         url = "https://newsdata.io/api/1/latest?" + urllib.parse.urlencode(base_params)
         status, payload, raw_hint = http_get_json(url)
         params = base_params
