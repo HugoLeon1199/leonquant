@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-25T02:14:36.541461+00:00",
+  "generated_at": "2026-12-26T02:09:34.859031+00:00",
   "meta": {
     "input_file": "/home/runner/work/leonquant/leonquant/news_for_ai_clean.json",
     "enriched_file": "/home/runner/work/leonquant/leonquant/enriched_news.json",
     "model": "gemini-3.1-flash-lite",
-    "estimated_input_tokens": 738621,
+    "estimated_input_tokens": 681124,
     "prompt_chars": null,
     "mode": "digest",
     "batch_digest": true,
     "outline_first": true,
-    "api_calls": 1,
+    "api_calls": 3,
     "refetch_urls": false,
-    "input_article_count": 578,
-    "sent_article_count": 578,
+    "input_article_count": 504,
+    "sent_article_count": 504,
     "window": {
-      "end_date": "2026-12-25",
+      "end_date": "2026-12-26",
       "timezone": "Asia/Ho_Chi_Minh",
       "recent_calendar_days": 2,
       "mode": "rolling",
@@ -25,77 +25,79 @@
     "brief_format": "newsroom-brief-v1",
     "title": "Tổng hợp tin tức toàn cầu và Việt Nam 48 giờ",
     "reading_time_minutes": "auto",
-    "editor_note": "Bản tin tổng hợp các chuyển dịch chính sách tài khóa, hạ tầng trọng điểm và xu hướng công nghệ AI trong 48 giờ qua.",
+    "editor_note": "Bản tin tổng hợp các diễn biến quan trọng về chính sách thuế, hạ tầng công nghệ và an ninh tài chính trong 48 giờ qua.",
     "executive_briefing": {
       "title": "Tóm tắt tổng quan 48h",
       "sections": {
-        "main_picture": "Bức tranh 48 giờ qua được định hình bởi sự chuyển dịch chính sách tài khóa quyết liệt tại Việt Nam, với trọng tâm là việc khôi phục thuế VAT 10% từ năm 2027 và các chỉ đạo ổn định vĩ mô. Song song đó, hạ tầng giao thông quốc gia đang bước vào giai đoạn tăng tốc với các dự án như đường sắt tốc độ cao Bắc - Nam và sân bay Long Thành, tạo nền tảng cho tăng trưởng dài hạn.",
-        "most_mentioned": "Chủ đề chính sách thuế và hạ tầng chiếm ưu thế trong các nguồn tin, phản ánh nỗ lực của Chính phủ trong việc cân đối ngân sách và khơi thông nguồn vốn. Các cảnh báo về rủi ro tài chính từ mô hình huy động vốn phi chính thức cũng được nhắc đến nhiều, cho thấy sự thận trọng cần thiết của nhà đầu tư.",
-        "top_stories": "Sự kiện IPO của HD Securities và việc Techcombank International được cấp phép tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC) là những điểm nhấn quan trọng, cho thấy sự phát triển của hạ tầng tài chính chuyên nghiệp. Đồng thời, việc điều chỉnh thuế VAT trở lại mức 10% từ năm 2027 đang tạo ra những thảo luận lớn về tác động đến lạm phát và chi phí tiêu dùng.",
-        "sector_impacts": "Các thay đổi chính sách thuế và hạ tầng đang tác động trực tiếp đến chi phí sản xuất và vận tải. Trong khi đó, ngành công nghệ đang chứng kiến sự chuyển dịch từ các ứng dụng AI đơn thuần sang tích hợp sâu vào bảo mật lượng tử và hạ tầng tính toán, ảnh hưởng đến chiến lược của các tập đoàn lớn."
+        "main_picture": "Trong 48 giờ qua, bức tranh tin tức được định hình bởi sự kết hợp giữa các chính sách điều hành nội địa quyết liệt và những biến động tài chính toàn cầu. Tại Việt Nam, Chính phủ đã ban hành Nghị quyết 51/2026/NQ-CP nhằm tháo gỡ khó khăn về thuế và tạm hoãn xuất cảnh, trực tiếp hỗ trợ hàng nghìn doanh nghiệp và cá nhân trước thềm Tết Nguyên đán 2027. Song song đó, các ngân hàng lớn như Techcombank và MB đang đẩy mạnh chiến lược quốc tế hóa thông qua việc thành lập ngân hàng thành viên tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC), khẳng định tham vọng kết nối tài chính quốc tế.",
+        "most_mentioned": "Chủ đề chính sách thuế và gỡ bỏ lệnh tạm hoãn xuất cảnh được nhắc đến dày đặc trên các phương tiện truyền thông, phản ánh nhu cầu cấp thiết của cộng đồng doanh nghiệp và kiều bào. Bên cạnh đó, các báo cáo về hạ tầng AI và thách thức năng lượng cũng thu hút sự quan tâm lớn khi các tập đoàn công nghệ thị trường đối mặt với rào cản về nguồn cung điện và vốn đầu tư.",
+        "top_stories": "Sự kiện Techcombank và MB được cấp phép thành lập ngân hàng tại VIFC đánh dấu bước tiến mới trong chiến lược quốc tế hóa tài chính Việt Nam. Ở chiều ngược lại, áp lực từ khối ngoại bán ròng trên thị trường chứng khoán và chi phí logistics tăng cao đang tạo ra những thách thức không nhỏ cho mục tiêu tăng trưởng xuất khẩu, trong khi vụ tấn công sàn Coinbase gây thiệt hại 85 triệu USD nhắc nhở về rủi ro an ninh mạng trong kỷ nguyên tài chính số.",
+        "sector_impacts": "Ngành công nghệ đang chứng kiến sự phân hóa giữa đầu tư hạ tầng AI và phản ứng tiêu cực từ người dùng về môi trường. Trong khi đó, ngành tài chính đang tái cấu trúc mạnh mẽ với việc ứng dụng AI thay thế nhân sự phân tích, đồng thời đẩy mạnh các dịch vụ tài chính xuyên biên giới."
       },
-      "content": "Bức tranh 48 giờ qua được định hình bởi sự kết hợp giữa các quyết định chính sách vĩ mô tại Việt Nam và những biến động thận trọng trên thị trường tài chính toàn cầu. Việc Bộ Tài chính đề xuất khôi phục thuế VAT 10% từ năm 2027, cùng với các chỉ đạo quyết liệt về ổn định vĩ mô và đảm bảo nguồn điện, cho thấy ưu tiên hàng đầu của Chính phủ là duy trì đà tăng trưởng bền vững trong năm tới. Các dự án hạ tầng như đường sắt tốc độ cao Bắc - Nam và sân bay Long Thành đang được đẩy nhanh tiến độ, đóng vai trò là động lực chính cho đầu tư công.\n\nTrên thị trường tài chính, tâm lý nhà đầu tư trở nên thận trọng hơn trước thềm năm mới, thể hiện qua phiên giảm điểm mạnh của VN-Index và áp lực bán ròng. Tuy nhiên, sự kiện IPO của HD Securities và việc thành lập Techcombank International tại VIFC cho thấy dòng vốn vẫn tìm kiếm các cơ hội từ hạ tầng tài chính chuyên nghiệp. Trong lĩnh vực công nghệ, AI không còn là câu chuyện lý thuyết mà đang chuyển dịch mạnh mẽ sang các ứng dụng thực tế, từ bảo mật lượng tử trong ngân hàng đến việc ứng dụng robot trong dịch vụ công tại Ninh Bình.\n\nTrong 24–72 giờ tới, thị trường sẽ tiếp tục phản ứng với các thông tin về thuế VAT và lãi suất.",
+      "content": "Bức tranh 48h qua được định hình bởi sự kết hợp giữa các chính sách điều hành nội địa và biến động tài chính thị trường. Tại Việt Nam, Chính phủ đã ban hành Nghị quyết 51/2026/NQ-CP, một động thái quyết liệt nhằm tháo gỡ khó khăn về thuế và tạm hoãn xuất cảnh, trực tiếp hỗ trợ hàng nghìn doanh nghiệp và cá nhân. Đây là tín hiệu tích cực cho môi trường kinh doanh cuối năm. Trong khi đó, các ngân hàng lớn như Techcombank và MB đang đẩy mạnh chiến lược Go Global thông qua việc thành lập ngân hàng thành viên tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC), khẳng định tham vọng kết nối tài chính quốc tế. Trên bình diện quốc tế, thị trường tài sản số trải qua những ngày sóng gió với vụ tấn công sàn Coinbase gây thiệt hại 85 triệu USD, nhắc nhở về rủi ro an ninh mạng trong kỷ nguyên tài chính số. Cuộc đua AI vẫn tiếp diễn với dòng vốn nghìn tỷ USD, nhưng thách thức về năng lượng và sự hoài nghi từ người dùng trẻ đang trở thành những biến số cần lưu tâm trong 24-72 giờ tới.",
       "representative_sources": [
         {
-          "title": "Thứ trưởng Bùi Xuân Dũng: Bắt tay từ những ngày đầu, tăng tốc dự án đường sắt tốc độ cao",
-          "source": "baoxaydung_vn",
-          "url": "https://baoxaydung.vn/thu-truong-bui-xuan-dung-bat-tay-tu-nhung-ngay-dau-tang-toc-du-an-duong-sat-toc-do-cao-192261224190527012.htm"
+          "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+          "source": "cryptoslate_com",
+          "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026"
         }
       ],
       "most_mentioned_topics": [
         {
-          "topic": "Chính sách thuế VAT 10%",
-          "why_mentioned": "Tác động trực tiếp đến giá cả hàng hóa và lạm phát năm 2027.",
-          "evidence_hint": "Nhiều báo lớn đồng loạt đưa tin về đề xuất của Bộ Tài chính."
+          "topic": "Chính sách thuế và xuất cảnh",
+          "why_mentioned": "Tác động trực tiếp đến quyền lợi của hàng triệu người dân và doanh nghiệp.",
+          "evidence_hint": "Lặp lại dày đặc trên các báo lớn như Tiền Phong, Tuổi Trẻ, Dân Trí."
         }
       ],
       "hottest_topics": [
         {
-          "topic": "Hạ tầng giao thông trọng điểm",
-          "why_hot": "Đẩy nhanh tiến độ các dự án lớn như đường sắt tốc độ cao và sân bay Long Thành.",
-          "impact": "Thúc đẩy đầu tư công và kết nối kinh tế vùng.",
-          "evidence_hint": "Các chỉ đạo từ Bộ Xây dựng và Chính phủ."
+          "topic": "An ninh mạng tài chính số",
+          "why_hot": "Vụ tấn công Coinbase gây thiệt hại lớn, ảnh hưởng niềm tin thị trường.",
+          "impact": "Thúc đẩy nhu cầu về các giải pháp bảo mật hạ tầng thanh toán.",
+          "evidence_hint": "Nhiều nguồn tin quốc tế và trong nước đưa tin về rủi ro an ninh mạng."
         }
       ],
       "emerging_signals": [
         {
-          "signal": "Bảo mật lượng tử trong ngân hàng",
-          "why_watch": "Sự giao thoa giữa AI và an ninh mạng đang trở thành ưu tiên hàng đầu."
+          "signal": "Ngân hàng Việt đẩy mạnh chiến lược quốc tế hóa tại VIFC",
+          "why_watch": "Đánh dấu bước chuyển mình của hệ thống ngân hàng Việt Nam trong kết nối tài chính toàn cầu."
         }
       ],
       "watch_next": [
-        "Phản ứng của thị trường chứng khoán",
-        "Tiến độ các dự án hạ tầng",
-        "Thông tin về thuế VAT xăng dầu"
+        "Phản ứng của thị trường chứng khoán trước áp lực bán ròng",
+        "Tiến độ thực thi Nghị quyết 51 về thuế",
+        "Diễn biến an ninh mạng trong lĩnh vực tài chính số"
       ]
     },
     "front_page": [
       {
         "rank": 1,
-        "title": "VN-Index giảm sâu phiên Giáng sinh",
-        "one_sentence": "Chỉ số VN-Index lùi về vùng thấp nhất 16 tháng với mức giảm 2,15%, phản ánh áp lực bán ròng từ khối ngoại và lo ngại về lãi suất tăng.",
-        "why_it_matters": "Tâm lý nhà đầu tư tiêu cực trước thềm năm mới và rủi ro đòn bẩy tài chính cao.",
-        "watch_next": "Thanh khoản thị trường và diễn biến lãi suất ngân hàng.",
+        "title": "Chính phủ ban hành Nghị quyết 51/2026 tháo gỡ khó khăn về thuế",
+        "one_sentence": "Nghị quyết 51/2026/NQ-CP cho phép tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đối với một số nhóm đối tượng nợ thuế dưới ngưỡng quy định đến hết 30/6/2028.",
+        "why_it_matters": "Chính sách này giải tỏa áp lực hành chính lớn cho hàng nghìn doanh nghiệp và cá nhân trước thềm Tết Nguyên đán 2027.",
+        "watch_next": "Theo dõi các văn bản hướng dẫn chi tiết từ cơ quan thuế địa phương.",
         "source_urls": [
-          "https://tuoitre.vn/vn-index-do-lua-phien-giang-sinh-lui-ve-vung-thap-nhat-hon-16-thang-100261224154101525.htm"
+          "https://baochinhphu.vn/chinh-phu-ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-cho-nguoi-nop-thue-102261225223555799.htm"
         ]
       },
       {
         "rank": 2,
-        "title": "Thuế VAT trở lại mức 10% từ 2027",
-        "one_sentence": "Bộ Tài chính khẳng định chính sách giảm thuế VAT 2% sẽ kết thúc, quay về mức 10% theo luật định, dự kiến làm tăng giá xăng dầu gần 2.000 đồng/lít.",
-        "why_it_matters": "Thay đổi chính sách thuế quan trọng ảnh hưởng đến toàn bộ nền kinh tế và chi phí tiêu dùng.",
-        "watch_next": "Các văn bản hướng dẫn cụ thể về lộ trình áp dụng thuế.",
-        "source_urls": []
+        "title": "Coinbase xác nhận bị tấn công, thiệt hại 85 triệu USD",
+        "one_sentence": "Sàn giao dịch Coinbase bị tấn công vào ngày Giáng sinh thông qua lỗ hổng xử lý tiền gửi, gây thiệt hại khoảng 85 triệu USD tài sản doanh nghiệp.",
+        "why_it_matters": "Sự kiện an ninh mạng lớn nhất trong 48h qua, ảnh hưởng trực tiếp đến niềm tin thị trường tài sản số toàn cầu.",
+        "watch_next": "Các biện pháp khắc phục lỗ hổng hệ thống từ phía Coinbase.",
+        "source_urls": [
+          "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026"
+        ]
       },
       {
         "rank": 3,
-        "title": "HD Securities chào sàn HOSE",
-        "one_sentence": "HD Securities niêm yết hơn 1,2 tỷ cổ phiếu với vốn hóa 1,8 tỷ USD sau thương vụ IPO kỷ lục, đánh dấu bước tiến lớn trong mô hình ngân hàng đầu tư.",
-        "why_it_matters": "Sự kiện IPO lớn nhất năm, tác động trực tiếp đến thanh khoản và cấu trúc thị trường chứng khoán.",
-        "watch_next": "Diễn biến giá cổ phiếu sau khi niêm yết.",
+        "title": "Techcombank và MB thành lập ngân hàng tại VIFC",
+        "one_sentence": "Techcombank và MB được cấp phép thành lập ngân hàng thành viên tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC), đánh dấu bước tiến trong chiến lược quốc tế hóa.",
+        "why_it_matters": "Sự kiện quan trọng về chiến lược mở rộng quy mô và kết nối tài chính quốc tế của các ngân hàng lớn Việt Nam.",
+        "watch_next": "Tiến độ triển khai dịch vụ tài chính xuyên biên giới tại VIFC.",
         "source_urls": [
-          "https://tuoitre.vn/hd-securities-chao-san-hose-ngay-31-12-von-hoa-18-ti-usd-sau-thuong-vu-ipo-ky-luc-100261224150053437.htm"
+          "https://vietnamnet.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-vifc-2588485.html"
         ]
       }
     ],
@@ -103,35 +105,56 @@
       {
         "code": "finance",
         "name": "Kinh tế & Tài chính",
-        "sector_thesis": "Kinh tế & Tài chính trong 48 giờ qua nổi bật bởi sự điều chỉnh chính sách thuế và những biến động thận trọng trên thị trường chứng khoán. Việc khôi phục thuế VAT 10% từ năm 2027 cùng với các nỗ lực ổn định vĩ mô cho thấy ưu tiên của Chính phủ trong việc cân đối ngân sách và kiểm soát lạm phát. Đồng thời, thị trường tài chính đang chứng kiến sự phân hóa khi các ngân hàng đẩy mạnh hạ tầng tài chính quốc tế trong khi nhà đầu tư cá nhân thận trọng trước áp lực margin.",
-        "subsector_briefs": [],
+        "sector_thesis": "Ngành tài chính 48h qua nổi bật với sự điều chỉnh chính sách thuế tại Việt Nam và những rủi ro an ninh mạng toàn cầu. Việc Chính phủ ban hành Nghị quyết 51/2026/NQ-CP là điểm sáng, giúp tháo gỡ khó khăn cho người nộp thuế. Trong khi đó, thị trường chứng khoán Việt Nam đang chịu áp lực bán ròng từ khối ngoại, đòi hỏi nhà đầu tư cần thận trọng. Sự kiện các ngân hàng lớn mở rộng tại VIFC cho thấy nỗ lực kết nối tài chính quốc tế của Việt Nam đang đi đúng hướng.",
+        "subsector_briefs": [
+          {
+            "name": "Chính sách thuế và quản lý hành chính",
+            "overview": "Chính phủ ban hành Nghị quyết 51/2026/NQ-CP nhằm tháo gỡ khó khăn về thuế và tạm hoãn xuất cảnh cho người nộp thuế.",
+            "key_points": [
+              "Tạm ngưng tạm hoãn xuất cảnh đến 30/6/2028",
+              "Giảm mức phạt vi phạm hành chính về thuế"
+            ],
+            "key_story_titles": [
+              "Chính phủ ban hành Nghị quyết 51/2026 tháo gỡ khó khăn về thuế và tạm hoãn xuất cảnh"
+            ],
+            "representative_sources": [
+              {
+                "title": "Chính phủ ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
+                "source": "baochinhphu_vn",
+                "url": "https://baochinhphu.vn/chinh-phu-ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-cho-nguoi-nop-thue-102261225223555799.htm",
+                "excerpt": "Nghị quyết 51/2026/NQ-CP quy định các chính sách đặc thù nhằm hỗ trợ người nộp thuế."
+              }
+            ]
+          }
+        ],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "major",
-            "sub_sector": "Thị trường chứng khoán",
-            "title": "Biến động thị trường chứng khoán cuối năm",
-            "summary": "Thị trường chứng khoán Việt Nam ghi nhận phiên giảm điểm mạnh trước thềm năm 2027, với VN-Index lùi về mức thấp nhất 16 tháng. Áp lực bán ròng từ khối ngoại và lo ngại về lãi suất tăng đã tạo ra tâm lý tiêu cực, khiến nhà đầu tư thận trọng trước áp lực margin cao.",
+            "sub_sector": "Chính sách thuế",
+            "title": "Tháo gỡ khó khăn về thuế và tạm hoãn xuất cảnh",
+            "summary": "Chính phủ ban hành Nghị quyết 51/2026/NQ-CP nhằm tháo gỡ khó khăn cho người nộp thuế, cho phép tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đối với một số trường hợp nợ thuế dưới ngưỡng quy định đến hết 30/6/2028. Chính sách này nhằm hỗ trợ doanh nghiệp và cá nhân phục hồi sản xuất kinh doanh cuối năm.",
             "main_developments": [
-              "VN-Index giảm 34,48 điểm trong phiên 24/12",
-              "Dư nợ margin tại 78 công ty chứng khoán tăng 14,1% so với cuối năm 2025",
-              "HD Securities IPO thành công với vốn huy động hơn 4.737 tỷ đồng"
+              "Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đến hết ngày 30/6/2028 đối với cá nhân kinh doanh, chủ hộ kinh doanh có tiền thuế nợ gốc dưới ngưỡng 50 triệu đồng.",
+              "Giảm mức phạt tiền vi phạm hành chính từ 15% đến 70% đối với người nộp thuế ngừng hoạt động hoặc không hoạt động tại địa chỉ đã đăng ký.",
+              "Chấm dứt hiệu lực mã số thuế tồn đọng từ đủ 10 năm trở lên."
             ],
-            "why_it_matters": "Phản ánh tâm lý thị trường tiêu cực và rủi ro đòn bẩy tài chính cao trong bối cảnh vĩ mô biến động.",
+            "why_it_matters": "Chính sách này trực tiếp giải tỏa áp lực hành chính cho hàng nghìn doanh nghiệp và cá nhân, tạo điều kiện thuận lợi cho các hoạt động kinh tế trước thềm Tết Nguyên đán 2027.",
             "affected_groups": [
-              "Nhà đầu tư cá nhân",
-              "Công ty chứng khoán"
+              "Doanh nghiệp",
+              "Hộ kinh doanh",
+              "Kiều bào"
             ],
             "watch_next": [
-              "Thanh khoản thị trường",
-              "Diễn biến lãi suất"
+              "Tiến độ thực thi Nghị quyết 51 tại các cơ quan thuế địa phương",
+              "Phản ứng của cộng đồng doanh nghiệp về phạm vi áp dụng chính sách"
             ],
             "representative_sources": [
               {
-                "title": "VN-Index 'đỏ lửa' phiên Giáng sinh, lùi về vùng thấp nhất hơn 16 tháng",
-                "source": "tuoitre_vn",
-                "url": "https://tuoitre.vn/vn-index-do-lua-phien-giang-sinh-lui-ve-vung-thap-nhat-hon-16-thang-100261224154101525.htm",
-                "excerpt": "Phản ánh tâm lý tiêu cực của nhà đầu tư."
+                "title": "Tạm dừng việc hoãn xuất cảnh đến 30/6/2028 với một số trường hợp nợ thuế",
+                "source": "tienphong_vn",
+                "url": "https://tienphong.vn/tam-dung-viec-hoan-xuat-canh-den-3062028-voi-mot-so-truong-hop-no-thue-post1906437.tpo",
+                "excerpt": "Nghị quyết 51/2026/NQ-CP quy định tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đến hết 30/6/2028 đối với các trường hợp nợ thuế dưới ngưỡng quy định."
               }
             ]
           }
@@ -140,66 +163,74 @@
       {
         "code": "tech",
         "name": "Công nghệ & AI",
-        "sector_thesis": "Công nghệ & AI trong 48 giờ qua không chỉ nổi bật ở câu chuyện cổ phiếu công nghệ, mà còn ở hạ tầng dữ liệu và ứng dụng thực tế trong dịch vụ công. Các doanh nghiệp lớn như FPT, VNPT và Samsung đang đẩy mạnh đầu tư vào công nghệ lõi, bán dẫn và AI, cho thấy sự chuyển dịch từ giai đoạn thử nghiệm sang triển khai thực tế. Việc ứng dụng AI trong bảo mật lượng tử và dịch vụ công tại Ninh Bình là những tín hiệu cho thấy công nghệ đang giải quyết các bài toán thực tế của đất nước.",
+        "sector_thesis": "Công nghệ và AI trong 48 giờ qua tập trung vào hạ tầng dữ liệu và an ninh mạng. Trong khi các tập đoàn lớn đổ hàng trăm tỷ USD vào AI, thách thức về năng lượng và an ninh mạng đang trở thành rào cản lớn. Các doanh nghiệp Việt Nam như VNPT và các startup công nghệ đang nỗ lực làm chủ công nghệ lõi, khẳng định vị thế trong hệ sinh thái Edge AI và hạ tầng tính toán.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
-            "depth_level": "deep",
-            "sub_sector": "AI và bảo mật",
-            "title": "AI trong dịch vụ công và bảo mật",
-            "summary": "Công nghệ AI đang được ứng dụng mạnh mẽ vào các lĩnh vực then chốt như bảo mật ngân hàng và dịch vụ công tại Việt Nam. Các ngân hàng lớn đang đẩy nhanh lộ trình bảo mật chống lượng tử trước các mối đe dọa từ AI, trong khi robot hình người CIVI AI đã được đưa vào vận hành hỗ trợ hành chính công tại Ninh Bình.",
+            "depth_level": "major",
+            "sub_sector": "Hạ tầng AI",
+            "title": "Thách thức hạ tầng cho làn sóng AI",
+            "summary": "Cuộc đua đầu tư vào AI đang đối mặt với những rào cản lớn về hạ tầng năng lượng và vốn. Các tập đoàn công nghệ lớn như Microsoft, Amazon và Google đã đổ khoảng 900 tỷ USD vào AI trong năm 2026, nhưng nhu cầu điện năng khổng lồ cho các trung tâm dữ liệu đang gây áp lực lên lưới điện toàn cầu.",
             "main_developments": [
-              "Ngân hàng đẩy nhanh nâng cấp bảo mật chống lượng tử",
-              "Robot CIVI AI hỗ trợ hành chính công tại Ninh Bình",
-              "Cảnh báo rủi ro an ninh mạng từ các cuộc tấn công hỗ trợ bởi AI"
+              "Goldman Sachs ước tính trung tâm dữ liệu chiếm hơn 1/3 mức tăng nhu cầu điện Mỹ năm 2026.",
+              "Việt Nam hiện có 42 trung tâm dữ liệu thương mại với công suất thiết kế khoảng 372 MW.",
+              "VNPT ra mắt VNPT AI Laptop và đẩy mạnh hệ sinh thái Edge AI."
             ],
-            "why_it_matters": "AI đang chuyển dịch từ lý thuyết sang giải quyết các bài toán thực tế về an ninh và vận hành hành chính.",
+            "why_it_matters": "Hạ tầng năng lượng và dữ liệu là yếu tố then chốt quyết định sự thành bại của làn sóng đầu tư AI, ảnh hưởng trực tiếp đến chi phí vận hành và khả năng mở rộng của các doanh nghiệp công nghệ.",
             "affected_groups": [
-              "Ngành ngân hàng",
-              "Cơ quan hành chính công"
+              "Tập đoàn công nghệ",
+              "Nhà cung cấp năng lượng",
+              "Doanh nghiệp AI"
             ],
             "watch_next": [
-              "Tiến độ triển khai bảo mật lượng tử",
-              "Hiệu quả vận hành của robot AI"
+              "Tiến độ các dự án nguồn và lưới điện tại Việt Nam",
+              "Phản ứng của cộng đồng địa phương đối với các dự án trung tâm dữ liệu"
             ],
-            "representative_sources": []
+            "representative_sources": [
+              {
+                "title": "Microsoft, Amazon, Google đổ 900 tỷ USD vào AI, điện ở đâu để mà vận hành?",
+                "source": "dantri_com_vn",
+                "url": "https://dantri.com.vn/kinh-doanh/microsoft-amazon-google-do-900-ty-usd-vao-ai-dien-o-dau-de-ma-van-hanh-20261225122209469.htm",
+                "excerpt": "Các tập đoàn công nghệ lớn đang đối mặt với thách thức về nguồn cung điện cho trung tâm dữ liệu."
+              }
+            ]
           }
         ]
       },
       {
         "code": "news",
         "name": "Thời sự & Chính trị",
-        "sector_thesis": "Thời sự & Chính trị 48 giờ qua tập trung vào các dự án hạ tầng trọng điểm và các diễn biến ngoại giao quốc tế. Việc đẩy nhanh tiến độ sân bay Long Thành và các tuyến metro tại Hà Nội cho thấy quyết tâm của Chính phủ trong việc hoàn thiện hạ tầng quốc gia. Trên bình diện quốc tế, các nỗ lực ngoại giao trong xung đột Nga-Ukraine và cảnh báo về an ninh năng lượng là những điểm nóng cần theo dõi.",
+        "sector_thesis": "Thời sự và chính trị 48h qua ghi nhận những biến động địa chính trị quan trọng, từ việc Mỹ siết xuất khẩu chip AI đến ngân sách quốc phòng kỷ lục của Nhật Bản. Tại Việt Nam, các dự án hạ tầng trọng điểm tại TP.HCM và chỉ đạo đảm bảo an ninh năng lượng cho thấy sự tập trung cao độ vào phát triển kinh tế và ổn định xã hội.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "major",
             "sub_sector": "Địa chính trị",
-            "title": "Diễn biến xung đột Nga-Ukraine",
-            "summary": "Xung đột Nga-Ukraine tiếp tục có những diễn biến ngoại giao và nhân đạo quan trọng trong dịp lễ Giáng sinh. Bỉ đã chính thức bàn giao 10 máy bay chiến đấu F-16 cho Ukraine, trong khi Nga và Ukraine thực hiện trao trả thi thể binh sĩ dưới sự trung gian của Mỹ, đánh dấu một nỗ lực nhân đạo hiếm hoi trong bối cảnh xung đột kéo dài.",
+            "title": "Căng thẳng công nghệ Mỹ - Trung",
+            "summary": "Mỹ đang chuẩn bị các biện pháp thắt chặt xuất khẩu chip AI sang Trung Quốc, làm gia tăng căng thẳng trong chuỗi cung ứng công nghệ toàn cầu. Bắc Kinh đã lên tiếng cảnh báo về các biện pháp đối phó kiên quyết, tạo ra rủi ro lớn cho các doanh nghiệp công nghệ phụ thuộc vào thị trường này.",
             "main_developments": [
-              "Bỉ bàn giao 10 máy bay F-16 cho Ukraine",
-              "Nga và Ukraine trao trả thi thể binh sĩ tại biên giới Belarus",
-              "Mỹ đóng vai trò trung gian trong đợt ngừng bắn nhân đạo"
+              "Tổng thống Mỹ Donald Trump chuẩn bị ký dự luật hạn chế xuất khẩu chip AI tiên tiến sang Trung Quốc.",
+              "Bộ Thương mại Trung Quốc khẳng định sẽ thực hiện các biện pháp đối phó kiên quyết.",
+              "Nhật Bản thông qua ngân sách quốc phòng kỷ lục 82,7 tỷ USD trong bối cảnh áp lực an ninh khu vực."
             ],
-            "why_it_matters": "Các diễn biến này phản ánh sự can thiệp ngoại giao quốc tế và nỗ lực nhân đạo trong xung đột.",
+            "why_it_matters": "Căng thẳng công nghệ Mỹ - Trung không chỉ ảnh hưởng đến các tập đoàn bán dẫn mà còn định hình lại chiến lược an ninh quốc gia và chuỗi cung ứng toàn cầu.",
             "affected_groups": [
-              "Ukraine",
-              "Nga",
-              "Liên minh Châu Âu"
+              "Tập đoàn bán dẫn",
+              "Chính phủ các nước",
+              "Doanh nghiệp công nghệ"
             ],
             "watch_next": [
-              "Khả năng duy trì ngừng bắn",
-              "Tác động của F-16 đến năng lực phòng không"
+              "Phản ứng cụ thể từ phía Trung Quốc",
+              "Tác động đến giá cổ phiếu các công ty bán dẫn toàn cầu"
             ],
             "representative_sources": [
               {
-                "title": "Ukraine nhận 10 tiêm kích F-16 từ Bỉ trong ngày Giáng sinh",
+                "title": "Mỹ chuẩn bị siết xuất khẩu chip, Trung Quốc cảnh báo biện pháp đáp trả",
                 "source": "tienphong_vn",
-                "url": "https://tienphong.vn/ukraine-nhan-10-tiem-kich-f-16-tu-bi-trong-ngay-giang-sinh-post1906159.tpo",
-                "excerpt": "Tăng cường năng lực phòng không cho Ukraine."
+                "url": "https://tienphong.vn/my-chuan-bi-siet-xuat-khau-chip-trung-quoc-canh-bao-bien-phap-dap-tra-post1906463.tpo",
+                "excerpt": "Tổng thống Mỹ Donald Trump chuẩn bị ký dự luật hạn chế xuất khẩu chip AI sang Trung Quốc."
               }
             ]
           }
@@ -208,114 +239,100 @@
       {
         "code": "trends",
         "name": "Xu hướng & Đời sống",
-        "sector_thesis": "Xu hướng & Đời sống 48 giờ qua xoay quanh không khí mua sắm Tết và các nghiên cứu y tế mới. Người tiêu dùng Việt đang chuyển dịch mạnh mẽ sang mua sắm trực tuyến, đặc biệt là các mặt hàng Tết. Đồng thời, các nghiên cứu về dinh dưỡng và sức khỏe tim mạch đang thu hút sự quan tâm lớn, phản ánh xu hướng chăm sóc sức khỏe chủ động trong cộng đồng.",
+        "sector_thesis": "Xu hướng và đời sống 48h qua phản ánh sự chuyển dịch trong lối sống đô thị và ý thức bảo vệ môi trường. Việc Hà Nội miễn phí phương tiện công cộng trong dịp lễ Tết và sự phát triển của thị trường thú cưng cho thấy người dân đang dần thay đổi hành vi tiêu dùng và ưu tiên các giá trị bền vững, tiện ích.",
         "subsector_briefs": [],
         "story_dossiers": [
           {
             "rank": 1,
             "depth_level": "brief",
-            "sub_sector": "Sức khỏe",
-            "title": "Nghiên cứu y tế về dinh dưỡng",
-            "summary": "Các nghiên cứu y tế mới công bố trong 48 giờ qua nhấn mạnh tầm quan trọng của dinh dưỡng đối với sức khỏe tim mạch và hệ miễn dịch. Chế độ ăn giàu chất xơ được chứng minh giúp giảm huyết áp thông qua vi khuẩn đường ruột, trong khi chế độ ăn nhiều chất béo có thể gây viêm nhiễm kéo dài.",
+            "sub_sector": "Lối sống",
+            "title": "Chuyển dịch lối sống đô thị",
+            "summary": "Người dân tại các đô thị lớn như Hà Nội và TP.HCM đang có những thay đổi tích cực trong lối sống, từ việc ưu tiên sử dụng phương tiện công cộng đến sự gia tăng chi tiêu cho các dịch vụ chăm sóc thú cưng cao cấp.",
             "main_developments": [
-              "Chất xơ giúp giảm huyết áp qua vi khuẩn đường ruột",
-              "Chế độ ăn nhiều chất béo gây viêm nhiễm kéo dài",
-              "Mất cơ liên quan đến nguy cơ sa sút trí tuệ"
+              "Hà Nội miễn phí xe buýt và tàu điện trong 23 ngày Lễ, Tết năm 2027.",
+              "Thị trường thú cưng tại Việt Nam tăng trưởng mạnh với chi tiêu ước đạt 170 triệu USD/năm.",
+              "Sức mua tại các chợ truyền thống TP.HCM vẫn yếu dù cận Tết."
             ],
-            "why_it_matters": "Cung cấp dữ liệu quan trọng cho việc quản lý sức khỏe chủ động và phòng ngừa bệnh tật.",
+            "why_it_matters": "Những thay đổi này phản ánh sự chuyển dịch trong thói quen tiêu dùng và lối sống của người Việt, tạo ra cơ hội mới cho các ngành dịch vụ và hạ tầng đô thị.",
             "affected_groups": [
-              "Người cao tuổi",
-              "Người mắc bệnh tim mạch"
+              "Người dân đô thị",
+              "Doanh nghiệp dịch vụ",
+              "Nhà quản lý đô thị"
             ],
             "watch_next": [
-              "Ứng dụng nghiên cứu vào thực đơn dinh dưỡng"
+              "Tác động của chính sách miễn phí phương tiện công cộng đến lưu lượng giao thông",
+              "Xu hướng tiêu dùng trong dịp Tết Nguyên đán 2027"
             ],
-            "representative_sources": [
-              {
-                "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-                "source": "sciencedaily_com",
-                "url": "https://sciencedaily.com/releases/2026/12/261220024136.htm"
-              }
-            ]
+            "representative_sources": []
           }
         ]
       }
     ],
     "watchlist_24_72h": [
       {
-        "theme": "Chính sách tài khóa",
-        "what_to_watch": "Các văn bản hướng dẫn về thuế VAT 10% từ 2027",
-        "why": "Ảnh hưởng trực tiếp đến lạm phát và chi phí tiêu dùng."
+        "theme": "Chính sách thuế Việt Nam",
+        "what_to_watch": "Tiến độ thực thi Nghị quyết 51/2026/NQ-CP tại các cơ quan thuế địa phương.",
+        "why": "Ảnh hưởng trực tiếp đến quyền lợi của hàng nghìn doanh nghiệp và cá nhân."
+      },
+      {
+        "theme": "An ninh mạng tài chính",
+        "what_to_watch": "Các biện pháp khắc phục lỗ hổng hệ thống từ phía Coinbase và phản ứng của thị trường.",
+        "why": "Rủi ro an ninh mạng trong kỷ nguyên tài chính số đang gia tăng."
+      },
+      {
+        "theme": "Địa chính trị công nghệ",
+        "what_to_watch": "Phản ứng cụ thể từ phía Trung Quốc đối với dự luật hạn chế xuất khẩu chip AI của Mỹ.",
+        "why": "Định hình lại chuỗi cung ứng công nghệ toàn cầu."
       },
       {
         "theme": "Thị trường chứng khoán",
-        "what_to_watch": "Thanh khoản và áp lực margin",
-        "why": "Phản ánh tâm lý nhà đầu tư trước thềm năm mới."
-      },
-      {
-        "theme": "Hạ tầng giao thông",
-        "what_to_watch": "Tiến độ các dự án đường sắt và sân bay",
-        "why": "Động lực tăng trưởng kinh tế dài hạn."
-      },
-      {
-        "theme": "Địa chính trị",
-        "what_to_watch": "Diễn biến xung đột Nga-Ukraine",
-        "why": "Tác động đến an ninh năng lượng và ngoại giao quốc tế."
+        "what_to_watch": "Phản ứng của VN-Index trước áp lực bán ròng từ khối ngoại.",
+        "why": "Phản ánh tâm lý thận trọng của nhà đầu tư cuối năm."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Biến động thị trường tài chính và tiền ảo cuối năm 2026",
-        "why": "Phân tích tác động của đáo hạn quyền chọn và tâm lý thị trường trong kỳ nghỉ lễ."
+        "what_to_watch": "Bitcoin phục hồi trên 50.000 USD nhưng rủi ro thị trường vẫn hiện hữu",
+        "why": "Phản ánh xu hướng giá quan trọng nhất trong 48h qua và các cảnh báo rủi ro từ dữ liệu on-chain."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Đẩy nhanh tiến độ dự án đường sắt tốc độ cao Bắc - Nam",
-        "why": "Dự án trọng điểm quốc gia có quy mô lớn nhất từ trước đến nay, ảnh hưởng trực tiếp đến chiến lược hạ tầng."
+        "what_to_watch": "Chính phủ ban hành chính sách đặc thù về tạm hoãn xuất cảnh và thuế",
+        "why": "Chính sách tác động trực tiếp đến hàng nghìn doanh nghiệp và cá nhân, giải tỏa áp lực hành chính cuối năm."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Ninh Bình ban hành hệ số điều chỉnh giá đất năm 2027",
-        "why": "Cập nhật chính sách đất đai quan trọng ảnh hưởng trực tiếp đến thị trường bất động sản địa phương."
+        "what_to_watch": "Nghiên cứu mới: Ozempic có thể giảm hiệu quả sau mỗi lần ngắt quãng sử dụng",
+        "why": "Cảnh báo quan trọng về hành vi sử dụng thuốc giảm cân phổ biến, ảnh hưởng trực tiếp đến thị trường dược phẩm và sức khỏe người dùng."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Biến động huyết áp liên quan đến rủi ro tử vong cao ở bệnh nhân tiểu đường",
-        "why": "Cung cấp dữ liệu y tế quan trọng có tác động đến quản lý rủi ro sức khỏe cộng đồng và bảo hiểm."
+        "what_to_watch": "Chiến lược dự phòng hạ tầng Cloud cho hệ thống thanh toán 24/7",
+        "why": "Cung cấp hướng dẫn kỹ thuật quan trọng cho các doanh nghiệp vận hành hệ thống thanh toán trong bối cảnh rủi ro gián đoạn cao."
       },
       {
         "theme": "Kinh tế & Tài chính",
-        "what_to_watch": "Chứng khoán Việt Nam giảm điểm mạnh trước thềm năm 2027",
-        "why": "Phản ánh tâm lý thị trường tiêu cực và rủi ro đòn bẩy tài chính cao."
+        "what_to_watch": "Ngân hàng Việt đẩy mạnh chiến lược Go Global và thành lập ngân hàng tại VIFC",
+        "why": "Sự kiện quan trọng về chiến lược mở rộng quy mô và kết nối tài chính quốc tế của các ngân hàng lớn Việt Nam."
       },
       {
         "theme": "Công nghệ & AI",
-        "what_to_watch": "AI thúc đẩy nâng cấp bảo mật lượng tử trong ngành ngân hàng",
-        "why": "Sự giao thoa giữa AI và an ninh mạng là xu hướng công nghệ then chốt năm 2027."
+        "what_to_watch": "AI tự chủ và làn sóng tấn công mạng năm 2026",
+        "why": "Tổng kết xu hướng công nghệ quan trọng nhất năm 2026 với tác động sâu rộng đến an ninh mạng."
       }
     ],
     "source_desk": [
       {
-        "topic": "Kinh tế & Tài chính",
+        "topic": "Chính sách kinh tế",
         "representative_sources": [
           {
-            "title": "VN-Index 'đỏ lửa' phiên Giáng sinh, lùi về vùng thấp nhất hơn 16 tháng",
-            "source": "tuoitre_vn",
-            "url": "https://tuoitre.vn/vn-index-do-lua-phien-giang-sinh-lui-ve-vung-thap-nhat-hon-16-thang-100261224154101525.htm"
-          }
-        ]
-      },
-      {
-        "topic": "Thời sự & Chính trị",
-        "representative_sources": [
-          {
-            "title": "Ukraine nhận 10 tiêm kích F-16 từ Bỉ trong ngày Giáng sinh",
+            "title": "Tạm dừng việc hoãn xuất cảnh đến 30/6/2028 với một số trường hợp nợ thuế",
             "source": "tienphong_vn",
-            "url": "https://tienphong.vn/ukraine-nhan-10-tiem-kich-f-16-tu-bi-trong-ngay-giang-sinh-post1906159.tpo"
+            "url": "https://tienphong.vn/tam-dung-viec-hoan-xuat-canh-den-3062028-voi-mot-so-truong-hop-no-thue-post1906437.tpo"
           }
         ]
       }
     ],
-    "gaps_and_limits": "Thiếu thông tin chi tiết về tác động dài hạn của việc thay đổi thuế VAT đối với các hộ kinh doanh nhỏ lẻ.",
+    "gaps_and_limits": "Thiếu thông tin chi tiết về các phản ứng chính trị quốc tế đối với các lệnh cấm chip mới; cần xác minh thêm về tác động thực tế của việc gỡ bỏ lệnh tạm hoãn xuất cảnh đối với các doanh nghiệp cụ thể.",
     "notable_articles": []
   }
 }
