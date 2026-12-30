@@ -2,12 +2,12 @@
 
 Started: `2026-06-06T18:35:57.362051+00:00`
 Query: `economy OR finance OR market`
-Updated: `2026-12-30T06:59:21.444238+00:00`
+Updated: `2026-12-30T14:58:22.155304+00:00`
 
 ## Totals
 
-- HTTP requests: **1450**
-- Unique URLs: **17789**
+- HTTP requests: **1451**
+- Unique URLs: **17798**
 - URLs with full-ish body: **7324**
 
 ## By API
@@ -15,12 +15,11 @@ Updated: `2026-12-30T06:59:21.444238+00:00`
 | API | runs | fetched | unique URLs | full body |
 |-----|------|---------|-------------|-----------|
 | worldnews | 484 | 14440 | 8151 | 7324 |
-| gnews | 483 | 4830 | 4809 | 0 |
+| gnews | 484 | 4840 | 4818 | 0 |
 | newsdata | 483 | 4830 | 4829 | 0 |
 
 ## Recent runs (last 12)
 
-- `2026-12-27T02:44:02.367498+00:00` **gnews** → 10 fetched, +10 new · OK
 - `2026-12-27T09:52:44.216864+00:00` **newsdata** → 10 fetched, +10 new · OK
 - `2026-12-27T16:48:55.008259+00:00` **worldnews** → 30 fetched, +30 new · OK
 - `2026-12-27T21:15:54.871682+00:00` **gnews** → 10 fetched, +10 new · OK
@@ -32,5 +31,6 @@ Updated: `2026-12-30T06:59:21.444238+00:00`
 - `2026-12-29T18:33:33.273694+00:00` **gnews** → 10 fetched, +10 new · OK
 - `2026-12-30T00:09:45.438033+00:00` **newsdata** → 10 fetched, +10 new · OK
 - `2026-12-30T06:59:21.444238+00:00` **worldnews** → 30 fetched, +30 new · OK
+- `2026-12-30T14:58:22.155304+00:00` **gnews** → 10 fetched, +9 new · OK
 
 _Rotate: worldnews → gnews → newsdata. Standalone — chưa vào Tin48h pipeline._
